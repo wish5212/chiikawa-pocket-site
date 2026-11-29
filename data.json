@@ -1,8 +1,8 @@
 {
   "site_title": "ちいかわぽけっと",
   "query": "ちいかわ",
-  "generated_at": "2026-11-29T13:19:28.642217+09:00",
-  "generated_at_jst": "2026-11-29 13:19 JST",
+  "generated_at": "2026-11-30T04:39:04.709680+09:00",
+  "generated_at_jst": "2026-11-30 04:39 JST",
   "update_interval_hours": 12,
   "sources": [
     {
@@ -14,20 +14,26 @@
     {
       "key": "goods",
       "label": "グッズ",
-      "count": 7,
+      "count": 2,
       "icon": "🎀"
     },
     {
       "key": "collab",
       "label": "コラボ",
-      "count": 1,
+      "count": 6,
       "icon": "🍰"
     },
     {
       "key": "anime",
       "label": "アニメ・映画",
-      "count": 2,
+      "count": 1,
       "icon": "🎬"
+    },
+    {
+      "key": "event",
+      "label": "イベント",
+      "count": 1,
+      "icon": "🌟"
     },
     {
       "key": "other",
@@ -37,6 +43,105 @@
     }
   ],
   "items": [
+    {
+      "title": "『ちいかわ』更新（11/29）。ハチワレはすでに結構怒ってる!? さらに… - 電撃オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iVWpselRUcTFnNWJzanNubVplZ2gzaVhJQVE0MXdoTTQzNGt1ZU1HcmMtQXJTUE1LOGlLYkVMbUV2TjZHM2k0RW9KRGZvLXJLTjdTdU5ITHhTUQ?oc=5",
+      "source": "電撃オンライン",
+      "snippet": "『ちいかわ』更新（11/29）。ハチワレはすでに結構怒ってる!? さらに… 電撃オンライン",
+      "summary": "『ちいかわ』更新（11/29）。ハチワレはすでに結構怒ってる!? さらに… 電撃オンライン",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-11-29T21:14:00+09:00",
+      "published_display": "2026-11-29 21:14 JST"
+    },
+    {
+      "title": "「売り切れ続出」「ぷっくりシール」ちいかわの人気ガチャを回してきた！ - TRILL",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MWmRpbU5McENaWkU0T2pLZi1HeWpWVG1xOHd6Q2ZLdlRGNFU3MlBzNXdsV3ZuYU5LWmNQdWtyLW9wQXhUZ01aT3cyd0FQdk0?oc=5",
+      "source": "TRILL",
+      "snippet": "「売り切れ続出」「ぷっくりシール」ちいかわの人気ガチャを回してきた！ TRILL",
+      "summary": "「売り切れ続出」「ぷっくりシール」ちいかわの人気ガチャを回してきた！ TRILL",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-11-29T18:11:26+09:00",
+      "published_display": "2026-11-29 18:11 JST"
+    },
+    {
+      "title": "「200人以上いる」「100人待っていたよ」ちいかわとくら寿司のコラボにファン殺到、寿司皿100万枚分の当選枠が1日で終了…かわいいだけじゃない、世代も性別も超えて愛される「ちいかわ」の魅力 (集英社オンライン) - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNVNMUTJ0UDVZOFZMLTdCR3dXQUE3QWVVZnZVbWlqRUotWW9ETWw5Q0duQVFiRld5R1M5eUJSOXRKa1J0dHh2WE1yLWVGbjVoZHluX3BjdFpnX1ctTzlsbVBqNzNKMGRKYWpHQThHODBBaHFxVXRKSWc3RWY4eXNkQ0FoNE4ySXp3RHgyOWpn?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "「200人以上いる」「100人待っていたよ」ちいかわとくら寿司のコラボにファン殺到、寿司皿100万枚分の当選枠が1日で終了…かわいいだけじゃない、世代も性別も超えて愛される「ちいかわ」の魅力 (集英社オンライン) Yahoo!ニュース",
+      "summary": "「200人以上いる」「100人待っていたよ」ちいかわとくら寿司のコラボにファン殺到、寿司皿100万枚分の当選枠が1日で終了…かわいいだけじゃない、世代も性別も超えて愛される「ちいかわ」の魅力…",
+      "category_key": "collab",
+      "category_label": "コラボ",
+      "published_at": "2026-11-29T17:21:58+09:00",
+      "published_display": "2026-11-29 17:21 JST"
+    },
+    {
+      "title": "「200人以上いる」「100人待っていたよ」ちいかわとくら寿司のコラボにファン殺到、寿司皿100万枚分の当選枠が1日で終了…かわいいだけじゃない、世代も性別も超えて愛される「ちいかわ」の魅力（集英社オンライン） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1dU1jQXdTRXJoYjBPY0ZKczBIZWpMYkVzSEVORzJxR2RWWTBYb0tGdzU1SXBXcTJTVEVDc0JHeVJmT3dueWdPTXJ0V3hVR1hhTFY3NEJKcnVlMjdBRHduLW9ONUtvUTdqWjZSYmt0WFY4UFFtMGh2UEJ1WlIyZUk?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "「200人以上いる」「100人待っていたよ」ちいかわとくら寿司のコラボにファン殺到、寿司皿100万枚分の当選枠が1日で終了…かわいいだけじゃない、世代も性別も超えて愛される「ちいかわ」の魅力（集英社オンライン） Yahoo!ニュース",
+      "summary": "「200人以上いる」「100人待っていたよ」ちいかわとくら寿司のコラボにファン殺到、寿司皿100万枚分の当選枠が1日で終了…かわいいだけじゃない、世代も性別も超えて愛される「ちいかわ」の魅力（…",
+      "category_key": "collab",
+      "category_label": "コラボ",
+      "published_at": "2026-11-29T17:00:37+09:00",
+      "published_display": "2026-11-29 17:00 JST"
+    },
+    {
+      "title": "「200人以上いる」「100人待っていたよ」くら寿司にファン殺到、寿司皿100万枚分の当選枠が1日で終了…かわいいだけじゃない、世代も性別も超えて愛される「ちいかわ」の魅力 - ｄメニューニュース",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaDlZN2l5NF9jb3RmV3FHanlJSG81MWhwbWlGZ2t1Q0VnWUYwblBubkNRQlZNNzhIb1h2cl9GcnR5bW5vcENMS1hEZU95YUpmcFloZ0M5X0xaOW5jNlNWWVRaR0ZJajlwczBSOUk3X1Eza2t1ckpHQ2pyTWVPNzFTSFI4OC1WSTk4OWNncTNRaElkYVFsOW4tajBDSk9wV1FnZzRoeGZWV0k2M2hzQXZsa3FaR1FSbDNGM1YxdTNHZW9hdEJMbndYSkt1TWI4Y1nSAX9BVV95cUxPRzJDQi00QzE5cmZ2ZHRCa2hhS2FFZTlVS0FqTVhvTmxLei1HY3VzcFZkSV9TemJ2S1IwYXk4d3NfSXdtMTloNUpncjcwdTBSWWMxOW5GdlE2Y2xfU2hjVW9DdndPck0zMFpRNTlwZktjQnlRU1JENjRLWkRNelFN?oc=5",
+      "source": "ｄメニューニュース",
+      "snippet": "「200人以上いる」「100人待っていたよ」くら寿司にファン殺到、寿司皿100万枚分の当選枠が1日で終了…かわいいだけじゃない、世代も性別も超えて愛される「ちいかわ」の魅力 ｄメニューニュース",
+      "summary": "「200人以上いる」「100人待っていたよ」くら寿司にファン殺到、寿司皿100万枚分の当選枠が1日で終了…かわいいだけじゃない、世代も性別も超えて愛される「ちいかわ」の魅力 ｄメニューニュース",
+      "category_key": "collab",
+      "category_label": "コラボ",
+      "published_at": "2026-11-29T17:00:00+09:00",
+      "published_display": "2026-11-29 17:00 JST"
+    },
+    {
+      "title": "くら寿司ちいかわ皿100万枚が1日で終了 世代超え愛される訳 (2026年11月29日掲載) - ライブドアニュース",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZOEFQWkFVeFI3a1VFZ19lQ1ZhVmpsMHE2a3RYQ2pTaTlYWXRKNUszOUkxUkNIcFBDeWZvTEM3dFByR3hySWpUaXFvbV8yOG1wVGo3c0ppc2JfeWhDWFE?oc=5",
+      "source": "ライブドアニュース",
+      "snippet": "くら寿司ちいかわ皿100万枚が1日で終了 世代超え愛される訳 (2026年11月29日掲載) ライブドアニュース",
+      "summary": "くら寿司ちいかわ皿100万枚が1日で終了 世代超え愛される訳 (2026年11月29日掲載) ライブドアニュース",
+      "category_key": "collab",
+      "category_label": "コラボ",
+      "published_at": "2026-11-29T17:00:00+09:00",
+      "published_display": "2026-11-29 17:00 JST"
+    },
+    {
+      "title": "「200人以上いる」「100人待っていたよ」ちいかわとくら寿司のコラボにファン殺到、寿司皿100万枚分の当選枠が1日で終了…かわいいだけじゃない、世代も性別も超えて愛される「ちいかわ」の魅力 - ｄメニューニュース",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcEo0X1NTdGF4MGhpcTFqc3dBLVVLU1RMaWxNNVNzb0VlZXh5VWRTelFEaHhhNzVtMUZ1VUVyMDN6TWMybGZHT3cxQk82cUNjMEcyV0VhaGZ1VDBzTmVpSHotS0lkY21Pb1FmaTNXZmtGaDZwWFhNT3QwZnhVUjduUWlR0gF_QVVfeXFMT0cyQ0ItNEMxOXJmdmR0QmtoYUthRWU5VUtBak1Yb05sS3otR2N1c3BWZElfU3pidktSMGF5OHdzX0l3bTE5aDVKZ3I3MHUwUlljMTluRnZRNmNsX1NoY1VvQ3Z3T3JNMzBaUTU5cGZLY0J5UVNSRDY0S1pETXpRTQ?oc=5",
+      "source": "ｄメニューニュース",
+      "snippet": "「200人以上いる」「100人待っていたよ」ちいかわとくら寿司のコラボにファン殺到、寿司皿100万枚分の当選枠が1日で終了…かわいいだけじゃない、世代も性別も超えて愛される「ちいかわ」の魅力 ｄメニューニュース",
+      "summary": "「200人以上いる」「100人待っていたよ」ちいかわとくら寿司のコラボにファン殺到、寿司皿100万枚分の当選枠が1日で終了…かわいいだけじゃない、世代も性別も超えて愛される「ちいかわ」の魅力…",
+      "category_key": "collab",
+      "category_label": "コラボ",
+      "published_at": "2026-11-29T17:00:00+09:00",
+      "published_display": "2026-11-29 17:00 JST"
+    },
+    {
+      "title": "『ちいかわ』シュワっとシャンメリーのアレルギー表示に誤表記。乳、大豆が抜けていた - 電撃オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56MWZXaWJ6czgwTWU2TUwtWjF1dGdfa2xnLVJKcnduODMzb3hOWDNMcENWMU5ybEI3eE96VU0wc19iZ1hKNW5FSDh1MnZxZXh1bzBJOHI0dUZ4QQ?oc=5",
+      "source": "電撃オンライン",
+      "snippet": "『ちいかわ』シュワっとシャンメリーのアレルギー表示に誤表記。乳、大豆が抜けていた 電撃オンライン",
+      "summary": "『ちいかわ』シュワっとシャンメリーのアレルギー表示に誤表記。乳、大豆が抜けていた 電撃オンライン",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-11-29T16:03:00+09:00",
+      "published_display": "2026-11-29 16:03 JST"
+    },
+    {
+      "title": "関西初上陸！「ちいかわベビーカステラ京都錦店」2026年11月18日錦市場にオープン - 千葉テレビ放送",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4ZG45UklrZlRBZGp3elZiUDhHLXc3SXY4bnR0eHlkdHpnMzhLT21CRGpTQi1yeTNYdUlvemJKTkRRVjR5VldUQm90Zm9sa0J1T1ZzdGJZLVd0SEkxdHYw?oc=5",
+      "source": "千葉テレビ放送",
+      "snippet": "関西初上陸！「ちいかわベビーカステラ京都錦店」2026年11月18日錦市場にオープン 千葉テレビ放送",
+      "summary": "関西初上陸！「ちいかわベビーカステラ京都錦店」2026年11月18日錦市場にオープン 千葉テレビ放送",
+      "category_key": "anime",
+      "category_label": "アニメ・映画",
+      "published_at": "2026-11-29T14:36:19+09:00",
+      "published_display": "2026-11-29 14:36 JST"
+    },
     {
       "title": "「ちいかわベーカリー mini」が大丸東京店に12月18日オープン、限定のお顔パンセットは1,770円 - えんウチ",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUZDBLN2tHYlprYkF4NzFXa1JqOG5uTG9ld3VSeWJxenFQeTlnU21NOUJJZEVOV2ZCVUtMY0JNY1hvLVdKQ25kUFFIYmw2WHhnM3F3YTFUYmxVQ2RGWHgzYVpvazI0bnhQMDkzaGxCSmQ1Ym_SAXhBVV95cUxNLXRpcHRlT3RsdENZT0tFTFg2N3Y3S3JiN2FUc3dDcnNHdV91cjA1aVJuQ0pNWVZvVXFLQlZUQ2RYXzlKNmVLVk8zc01qLTZCNGJLRFpnN0VPWkFWUWJJMFhyQUpyaHA4SkM3dlRSMDBLNzFDNml5amU?oc=5",
@@ -49,6 +154,17 @@
       "published_display": "2026-11-29 13:00 JST"
     },
     {
+      "title": "画像2 / 30＞セブンイレブン×「ちいかわ」フェアが12月3日開幕！“背徳ラーメン”など作中グルメ全12品が登場 - ウォーカープラス",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NVGlCeG5kSURYMWdZbUh0cFljbXJvTzZjNlBHVWxmN3pZdXFieWFoVXhJSGFBMTM1cWhvcHNzaXhZZmhsZjR1aGxPc3Q1RV94Z3JkZERBTHVPQmFwZV9jUVVjandGbU5lUDk1RXVB?oc=5",
+      "source": "ウォーカープラス",
+      "snippet": "画像2 / 30＞セブンイレブン×「ちいかわ」フェアが12月3日開幕！“背徳ラーメン”など作中グルメ全12品が登場 ウォーカープラス",
+      "summary": "画像2 / 30＞セブンイレブン×「ちいかわ」フェアが12月3日開幕！“背徳ラーメン”など作中グルメ全12品が登場 ウォーカープラス",
+      "category_key": "event",
+      "category_label": "イベント",
+      "published_at": "2026-11-29T12:51:57+09:00",
+      "published_display": "2026-11-29 12:51 JST"
+    },
+    {
       "title": "【ちいかわ】くら寿司で話題のお皿を交換してきました - au Webポータル",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KSkNrQ0VJei0zQWZ4d2l5RDRsZTVzTVJicVBSYVpYYUxyQ1J5c0VNYW9wclI5N05zcFFESGV0Wno5aE11SWc3U1VxanJsR0kyYW93TTAwNFRDbFI4NTF5MUU1cnVsa2FVMnZJUGNn?oc=5",
       "source": "au Webポータル",
@@ -58,116 +174,6 @@
       "category_label": "コラボ",
       "published_at": "2026-11-29T12:42:15+09:00",
       "published_display": "2026-11-29 12:42 JST"
-    },
-    {
-      "title": "「ちいかわクリニック」第2弾グッズにワクワク！ボンボンドロップシールや、くりまんじゅうの“ほどよく飲酒する”タンブラーなど - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kd21FUUhFVjZzU19HcHRoMXhVa2R6OUdYSjR2NHdCUmRabHZjdjB2akdvUUVNbld2T2hiNUlUV05Vck9TN0k3akdKSm9KMmxiTGE2TjlfWDQyMlhOT094b0l0dzJFaEoxd2ZEWGJZOXlwb25ZMVdfbnNRWWYxWlk?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "「ちいかわクリニック」第2弾グッズにワクワク！ボンボンドロップシールや、くりまんじゅうの“ほどよく飲酒する”タンブラーなど Yahoo!ニュース",
-      "summary": "「ちいかわクリニック」第2弾グッズにワクワク！ボンボンドロップシールや、くりまんじゅうの“ほどよく飲酒する”タンブラーなど Yahoo!ニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-11-29T12:30:02+09:00",
-      "published_display": "2026-11-29 12:30 JST"
-    },
-    {
-      "title": "『ちいかわ』最新9巻のパラレルワールド編をアニメと読み比べ｜U-NEXTならアニメ見放題と原作漫画のポイント購入が1つのアプリで、31日間無料体験から【11月29日掲載】 | BANGER!!!（バンガー） 映画愛、爆発!!! あなたが観たい、おすすめ映画・ドラマが一発でみつかる - banger.jp",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9yNERJdnZWQnhoajN2OE1hRXhFcUJsMU5CaEtzQXlyTk5iVmhfTWpoaFhFdnEtQ21OQXFta3NIWG9BcVJ5MlVnUzJ3?oc=5",
-      "source": "banger.jp",
-      "snippet": "『ちいかわ』最新9巻のパラレルワールド編をアニメと読み比べ｜U-NEXTならアニメ見放題と原作漫画のポイント購入が1つのアプリで、31日間無料体験から【11月29日掲載】 | BANGER!!!（バンガー） 映画愛、爆発!!! あなたが観たい、おすすめ映画・ドラマが一発でみつかる banger.jp",
-      "summary": "『ちいかわ』最新9巻のパラレルワールド編をアニメと読み比べ｜U-NEXTならアニメ見放題と原作漫画のポイント購入が1つのアプリで、31日間無料体験から【11月29日掲載】 | BANGER!!…",
-      "category_key": "anime",
-      "category_label": "アニメ・映画",
-      "published_at": "2026-11-29T12:25:19+09:00",
-      "published_display": "2026-11-29 12:25 JST"
-    },
-    {
-      "title": "東京駅の大丸に「ちいかわベーカリー mini」12月18日オープン！ - 千葉テレビ放送",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02ang5MjB6Y2lkRzl1Y19GSG5DVW96QVJrQTRWb0tCcWZmdXZsVWpTV2JEWWZFUzYzZWRsT242UlYxdjVQQ01BbENySElsaTQ5VTQ1ZGhFN0ZBZFh5Y1FB?oc=5",
-      "source": "千葉テレビ放送",
-      "snippet": "東京駅の大丸に「ちいかわベーカリー mini」12月18日オープン！ 千葉テレビ放送",
-      "summary": "東京駅の大丸に「ちいかわベーカリー mini」12月18日オープン！ 千葉テレビ放送",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-11-29T10:48:53+09:00",
-      "published_display": "2026-11-29 10:48 JST"
-    },
-    {
-      "title": "東京駅の大丸に「ちいかわベーカリー mini」12月18日オープン！ - ｄメニューニュース",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORWlRSHB3RkpsVlBlRi00MUhabHMtYmxIZEFsaUdjOUJvYnlDVkNWSXBEMmdFb1VSSmxlTUppTXRJTlhtMjFJTnRHTTA4bXdvdHA3TExCeGt4czF1bDdiNVM4czFrZDViQ0g3UFNnTjc5ZnBrYkdBeVVlVzg1M1U3MUowek9Dbl9YS0lSMF9XREl0ZnBmM3JJ0gGcAUFVX3lxTE0wSDdrenFMZEQtaG1OMWxKeEwwTjRPVmVTaml4UFBGTkU5NFJUSU9FOWRJSkJsQ2JYZnBaM214ZjNGbXhEWjkyVHFqYlllTkdpUHltc1REcF9IUEh6STRrZDlfMWVZeE9Qa2paVUhCZEVIZzZOX29LdG50SzMyekFGMDUxaElvMFZ4dUpvVFl1Sk5iNW9sUTFHbEN6UA?oc=5",
-      "source": "ｄメニューニュース",
-      "snippet": "東京駅の大丸に「ちいかわベーカリー mini」12月18日オープン！ ｄメニューニュース",
-      "summary": "東京駅の大丸に「ちいかわベーカリー mini」12月18日オープン！ ｄメニューニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-11-29T10:30:00+09:00",
-      "published_display": "2026-11-29 10:30 JST"
-    },
-    {
-      "title": "セブン‐イレブン×「ちいかわ」コラボが楽しみ！草むしり検定お祝いラーメン、三ツ星オムライスなど作中イメージのフード・グッズを多数展開（インサイド） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWdmZzanE3WVZtVERUWG5aSDg1Mm9uYV9RNlo5QWxMNW5adWxMRnBjMVNESml2dGpGNWxsRW51bXI4cENPMlZvemxmbGd2TW9samhTMmExcHVWSGtwWnJHRFRHcW9ZYnBuT1RCQ0Zlcm83WnRpZjU5UG84dDlMdFE?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "セブン‐イレブン×「ちいかわ」コラボが楽しみ！草むしり検定お祝いラーメン、三ツ星オムライスなど作中イメージのフード・グッズを多数展開（インサイド） Yahoo!ニュース ちいかわ「エニマイくじ」 “シュールすぎる”加湿器にネットざわつく「結構ツボ」「悪夢見そう」「ちいちゃん泣いてるじゃん」【動画あり】 オリコンニュース 食べるのがもったいない！？ 「ちいかわ」まんまる焼きがセブン-イレブン限定発売、付属シールはうさぎの「ファサ…」や「仕事おわったー！！」など全9種 ｄメニューニュース",
-      "summary": "セブン‐イレブン×「ちいかわ」コラボが楽しみ！草むしり検定お祝いラーメン、三ツ星オムライスなど作中イメージのフード・グッズを多数展開（インサイド） Yahoo!ニュース ちいかわ「エニマイくじ…",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-11-29T09:40:02+09:00",
-      "published_display": "2026-11-29 09:40 JST"
-    },
-    {
-      "title": "「ちいかわ」映画興収190億円、海外含め劇場売上220億円超――“働く小さな生き物”はなぜ日本人の財布を開かせたのか - BANGER!!!（バンガー!!!）映画評論・情報サイト",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwWWxZa2duSVFjM0xCbFVoUC1WOWZwazg2eVVpX0FLNEFmRUVjTGN3S0huOUNJRzIxMUh5SGxURXBkUzlleDY2dV9KWQ?oc=5",
-      "source": "BANGER!!!（バンガー!!!）映画評論・情報サイト",
-      "snippet": "「ちいかわ」映画興収190億円、海外含め劇場売上220億円超――“働く小さな生き物”はなぜ日本人の財布を開かせたのか BANGER!!!（バンガー!!!）映画評論・情報サイト",
-      "summary": "「ちいかわ」映画興収190億円、海外含め劇場売上220億円超――“働く小さな生き物”はなぜ日本人の財布を開かせたのか BANGER!!!（バンガー!!!）映画評論・情報サイト",
-      "category_key": "anime",
-      "category_label": "アニメ・映画",
-      "published_at": "2026-11-29T07:38:26+09:00",
-      "published_display": "2026-11-29 07:38 JST"
-    },
-    {
-      "title": "食べるのがもったいない！？ 「ちいかわ」まんまる焼きがセブン-イレブン限定発売、付属シールはうさぎの「ファサ…」や「仕事おわったー！！」など全9種 - インサイド",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PMUhWVE41bWR2Wl9xUE1XX2hGcVVNMldRd09iTF96SWJ0cHdkc2FSM2FTaFVNazNlOUFyd2JLaGFjTFRINWlmem5qZ3llczMtb3NVQTJrQzBMeDUwUlVuUTNVaUdRdTItR0E?oc=5",
-      "source": "インサイド",
-      "snippet": "食べるのがもったいない！？ 「ちいかわ」まんまる焼きがセブン-イレブン限定発売、付属シールはうさぎの「ファサ…」や「仕事おわったー！！」など全9種 インサイド",
-      "summary": "食べるのがもったいない！？ 「ちいかわ」まんまる焼きがセブン-イレブン限定発売、付属シールはうさぎの「ファサ…」や「仕事おわったー！！」など全9種 インサイド",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-11-29T07:30:03+09:00",
-      "published_display": "2026-11-29 07:30 JST"
-    },
-    {
-      "title": "72歳ミュージシャン「プルャ…」 『ちいかわ』Tシャツ姿に反響「可愛すぎて失神もの」「誰？この美女は？」 - 47NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUdG1zNkdRQnZFR2stUm9xU1VKLS1LajI3ZnFCRU9DbnVIRjZ1QUJoWjc2OE1qaXZrNjhpVzlmUlhIckVFNS1WMXVjOA?oc=5",
-      "source": "47NEWS",
-      "snippet": "72歳ミュージシャン「プルャ…」 『ちいかわ』Tシャツ姿に反響「可愛すぎて失神もの」「誰？この美女は？」 47NEWS",
-      "summary": "72歳ミュージシャン「プルャ…」 『ちいかわ』Tシャツ姿に反響「可愛すぎて失神もの」「誰？この美女は？」 47NEWS",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-11-29T07:27:09+09:00",
-      "published_display": "2026-11-29 07:27 JST"
-    },
-    {
-      "title": "週刊ちいかわ恋占い 2026年11月29日（日）～12月5日（土） - au Webポータル",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oQ2NTSVBfTng0LWNHV1NQVm5JeDVfOUlwVzQ1OVNrVXEwTllWczkwTEJXdU9jdHJIclU3NG5OU3hsUWlTdmk4WkloREozYzFqSTV5VTBTY2g5U3lWdUVCWS0tZ21sOTFPWjdFS293?oc=5",
-      "source": "au Webポータル",
-      "snippet": "週刊ちいかわ恋占い 2026年11月29日（日）～12月5日（土） au Webポータル",
-      "summary": "週刊ちいかわ恋占い 2026年11月29日（日）～12月5日（土） au Webポータル",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-11-29T07:12:13+09:00",
-      "published_display": "2026-11-29 07:12 JST"
-    },
-    {
-      "title": "かわいい！【セブン×ちいかわ】冬のコラボフェア開催！限定フード全12品の発売日・価格・限定グッズまとめ｜ほんみや宮崎 - ほんみや宮崎",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVXJCQXAwNGNQRE5PQTZmWUt4Nzk2Zk9JY1poVk5ZSndrLUw2TnBxY3VORHZiVW5Pa1RVakVocWJNRm80dWxOeW5ITm1EdWxSWTk5QW9PQmJQdnhXTGhNVEl2XzFDS0xnUmNvSzBrX0N6LTRwLUY2ZjhxdFBDZGZhWFFtdGo?oc=5",
-      "source": "ほんみや宮崎",
-      "snippet": "かわいい！【セブン×ちいかわ】冬のコラボフェア開催！限定フード全12品の発売日・価格・限定グッズまとめ｜ほんみや宮崎 ほんみや宮崎",
-      "summary": "かわいい！【セブン×ちいかわ】冬のコラボフェア開催！限定フード全12品の発売日・価格・限定グッズまとめ｜ほんみや宮崎 ほんみや宮崎",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-11-29T06:51:58+09:00",
-      "published_display": "2026-11-29 06:51 JST"
     }
   ]
 }
