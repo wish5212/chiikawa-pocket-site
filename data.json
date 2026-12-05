@@ -1,8 +1,8 @@
 {
   "site_title": "ちいかわぽけっと",
   "query": "ちいかわ",
-  "generated_at": "2026-12-05T13:57:56.345206+09:00",
-  "generated_at_jst": "2026-12-05 13:57 JST",
+  "generated_at": "2026-12-06T04:38:08.117850+09:00",
+  "generated_at_jst": "2026-12-06 04:38 JST",
   "update_interval_hours": 12,
   "sources": [
     {
@@ -14,7 +14,7 @@
     {
       "key": "goods",
       "label": "グッズ",
-      "count": 8,
+      "count": 5,
       "icon": "🎀"
     },
     {
@@ -24,46 +24,19 @@
       "icon": "🎬"
     },
     {
+      "key": "event",
+      "label": "イベント",
+      "count": 2,
+      "icon": "🌟"
+    },
+    {
       "key": "other",
       "label": "そのほか",
-      "count": 3,
+      "count": 4,
       "icon": "🌱"
     }
   ],
   "items": [
-    {
-      "title": "「ちいかわ」くりまんじゅう、人気エピソードの“あの姿”がついに商品化 ネット歓喜「ぬい化待ってました」「絶対お迎えする」 - オリコンニュース",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0yZlJpTnB2dmdqbVU2Y2FuMHIxVXFZRTJFb2lINFNGbEhIeHBBcHVjUXhDZWR2dmh2RXlLNWc4U2xaLW5lMjRFRS00blhYMU0?oc=5",
-      "source": "オリコンニュース",
-      "snippet": "「ちいかわ」くりまんじゅう、人気エピソードの“あの姿”がついに商品化 ネット歓喜「ぬい化待ってました」「絶対お迎えする」 オリコンニュース",
-      "summary": "「ちいかわ」くりまんじゅう、人気エピソードの“あの姿”がついに商品化 ネット歓喜「ぬい化待ってました」「絶対お迎えする」 オリコンニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-05T13:25:13+09:00",
-      "published_display": "2026-12-05 13:25 JST"
-    },
-    {
-      "title": "「ちいかわ」くりまんじゅう、人気エピソードの“あの姿”がついに商品化 ネット歓喜「ぬい化待ってました」「絶対お迎えする」 - 徳島新聞デジタル",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TV0I0VXZvZXBtTmllLTdYSm9ZaVFlUUo1MlVNQnRuNzZ1bmFCREx6N3BfU3doSXNqbVNiYm9tdWdOMDEyNHVfTDVKV3dRY1NHM3ZESkJR?oc=5",
-      "source": "徳島新聞デジタル",
-      "snippet": "「ちいかわ」くりまんじゅう、人気エピソードの“あの姿”がついに商品化 ネット歓喜「ぬい化待ってました」「絶対お迎えする」 徳島新聞デジタル",
-      "summary": "「ちいかわ」くりまんじゅう、人気エピソードの“あの姿”がついに商品化 ネット歓喜「ぬい化待ってました」「絶対お迎えする」 徳島新聞デジタル",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-05T13:22:36+09:00",
-      "published_display": "2026-12-05 13:22 JST"
-    },
-    {
-      "title": "「ちいかわ」くりまんじゅう、人気エピソードの“あの姿”がついに商品化 ネット歓喜「ぬい化待ってました」「絶対お迎えする」 - ｄメニューニュース",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOVIySHNUV1haZllYRmN0bFR5WVQ5RmFZeDhWTTVqNTlWc3pvS2JfNkZzMl9yMXNkcjM4NzNKMEo5ZGcwNElHLTFJRXFlUVQ2S1VYZlh6MTFpaG56VHhzblREZHhfQk0wcnQ1LXNlSmRPUnlsRlBFXzRIQjExX0E3MdIBhgFBVV95cUxORkQtaDV4TWxqNlNIaE1MRktSM0pERUZaNjJ2bk9oQVl5d3IzMTlEdnFHTGhScjBMbllFV05nVG5EX3R2LXVtY1ltcFdHV0NpdFZ2azYtX05VXzhYTm50b0h6dFRwT0czQU56bHl5Qk5wcXVEbmdGZkUwNVZTVVRSN3hsb0Nsdw?oc=5",
-      "source": "ｄメニューニュース",
-      "snippet": "「ちいかわ」くりまんじゅう、人気エピソードの“あの姿”がついに商品化 ネット歓喜「ぬい化待ってました」「絶対お迎えする」 ｄメニューニュース",
-      "summary": "「ちいかわ」くりまんじゅう、人気エピソードの“あの姿”がついに商品化 ネット歓喜「ぬい化待ってました」「絶対お迎えする」 ｄメニューニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-05T13:22:00+09:00",
-      "published_display": "2026-12-05 13:22 JST"
-    },
     {
       "title": "【ちいかわ】12月18日発売“新グッズ”にSNSざわつく「大仏に神様…何を信仰すればいいの？」「単品発売もぜひ！」（LASISA） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kQUlHWmZ4bm1ncGVpd1NwX04xcnpNNEpXTjNZeER4bXlEZzFZQmpJVFRwbFZ1SVlfVUt1OXF6aXpxQVAxbDAzeGpBUHM4MGdvX2RhUlpzTmd4MW9MczBTNzMwM3pPTl9HREJNN1oyYUROZVBhaUpQbzVOV2Y4ZVE?oc=5",
@@ -72,96 +45,129 @@
       "summary": "【ちいかわ】12月18日発売“新グッズ”にSNSざわつく「大仏に神様…何を信仰すればいいの？」「単品発売もぜひ！」（LASISA） Yahoo!ニュース",
       "category_key": "goods",
       "category_label": "グッズ",
-      "published_at": "2026-12-05T12:30:00+09:00",
-      "published_display": "2026-12-05 12:30 JST"
+      "published_at": "2026-12-06T00:33:49+09:00",
+      "published_display": "2026-12-06 00:33 JST"
     },
     {
-      "title": "【ちいかわ最新巻発売】「通常版」と「特装版」は何が違う？ 過去作の履修におすすめのコンテンツは？ （Fav-Log by ITmedia） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZLVdDN21TVnRkeTg5VlhrdjVBOFVOam9YYzJjNVpyOEV0TWd2clBzWUVDVk9KampCMk5yVlk1V1VFWnVuNF9nT1pKYXdSMUtXZ1R2NG9JRnpBdjJYZGpVNUJlS1ZzNWZsaUhud1FNWEhfcXp6Mk9WVXBOMzNuUFE?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "【ちいかわ最新巻発売】「通常版」と「特装版」は何が違う？ 過去作の履修におすすめのコンテンツは？ （Fav-Log by ITmedia） Yahoo!ニュース",
-      "summary": "【ちいかわ最新巻発売】「通常版」と「特装版」は何が違う？ 過去作の履修におすすめのコンテンツは？ （Fav-Log by ITmedia） Yahoo!ニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-05T11:15:00+09:00",
-      "published_display": "2026-12-05 11:15 JST"
-    },
-    {
-      "title": "「ちいかわ」 期間限定クリスマスデザインは見逃せない！ブランケットなどのほか、うさぎのライティングアクリルスタンドも - au Webポータル",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SbkRBSnU2aldtTWZIZ0hTVDB1ZU5PYjdKYUNrc1pMU0NaUVZmWm40Um53S043Zjhtb3hFVHVPLXNfcC1SZmgwQVFHbTVWRkdwcFoyMFRTcHVCY2FIMll1MmFtcUNhNktnbmxYZzd3?oc=5",
-      "source": "au Webポータル",
-      "snippet": "「ちいかわ」 期間限定クリスマスデザインは見逃せない！ブランケットなどのほか、うさぎのライティングアクリルスタンドも au Webポータル",
-      "summary": "「ちいかわ」 期間限定クリスマスデザインは見逃せない！ブランケットなどのほか、うさぎのライティングアクリルスタンドも au Webポータル",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-05T11:12:37+09:00",
-      "published_display": "2026-12-05 11:12 JST"
-    },
-    {
-      "title": "「ちいかわ」 期間限定クリスマスデザインは見逃せない！ブランケットなどのほか、うさぎのライティングアクリルスタンドも - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zdjdsTmJDN0FzSE5vZ1FDanRIU0xZQW1TYmdocldpWm8yQTI5bktOTVVqLXN1RHRSekVaWmF4d216MDR2UGFBeTE2Q3ZtUXdZOHZNN0pHZW92WDRkUUdUS29SOWRZb2R2M2tBekVtVFgtSkVCN3NvTWlmYVlCT3c?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "「ちいかわ」 期間限定クリスマスデザインは見逃せない！ブランケットなどのほか、うさぎのライティングアクリルスタンドも Yahoo!ニュース",
-      "summary": "「ちいかわ」 期間限定クリスマスデザインは見逃せない！ブランケットなどのほか、うさぎのライティングアクリルスタンドも Yahoo!ニュース",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-05T11:00:02+09:00",
-      "published_display": "2026-12-05 11:00 JST"
-    },
-    {
-      "title": "紅白決定で再注目『映画ちいかわ 人魚の島のひみつ』サウンドトラック - OTOTOY",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9rV2tFX0s1dUsyRzdLMUNWWGtlaWVQU3FNYWswN3RBbExqUTNBMlEwN2ZwbU1qSnhpQmxyMVB2Q3FOVEk?oc=5",
-      "source": "OTOTOY",
-      "snippet": "紅白決定で再注目『映画ちいかわ 人魚の島のひみつ』サウンドトラック OTOTOY",
-      "summary": "紅白決定で再注目『映画ちいかわ 人魚の島のひみつ』サウンドトラック OTOTOY",
+      "title": "『映画ちいかわ 人魚の島のひみつ』がTikTokトレンド大賞2026エンタメ部門賞（作品編）を受賞！授賞式にちいかわ・ハチワレ・うさぎが登場 - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JbmVuQjdfQ3NlZG9pekFZakJLMUZUUGltTGJVeGRsMnBTTGNFcTdtaHRjQzI4OFhsWGw5TVlpRG11WGg2R1Q3Vk56dWI1MUZ2WGFBa1JDVU0wLXVtSkZEdmtoM25GMTNvUkpJV01ENjVkX1hRaGc?oc=5",
+      "source": "ニコニコニュース",
+      "snippet": "『映画ちいかわ 人魚の島のひみつ』がTikTokトレンド大賞2026エンタメ部門賞（作品編）を受賞！授賞式にちいかわ・ハチワレ・うさぎが登場 ニコニコニュース",
+      "summary": "『映画ちいかわ 人魚の島のひみつ』がTikTokトレンド大賞2026エンタメ部門賞（作品編）を受賞！授賞式にちいかわ・ハチワレ・うさぎが登場 ニコニコニュース",
       "category_key": "anime",
       "category_label": "アニメ・映画",
-      "published_at": "2026-12-05T11:00:00+09:00",
-      "published_display": "2026-12-05 11:00 JST"
+      "published_at": "2026-12-05T23:39:10+09:00",
+      "published_display": "2026-12-05 23:39 JST"
     },
     {
-      "title": "セブン-イレブンから新登場!!『ちいかわコラボ』リニューアルして今年も登場「話題のレジ横商品」を実食（いぬきち） - エキスパート - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd2gzVjZkUk03OFpMY2NYcXBFX0FEVEJxR09VM3hqUEtqcHpQX2hQcnpBM2ItVWlCenNzSVJ6SnROSkNxYUs5N3R6ZURoWXpscGtLZXAzWW9Dd040M1ljQ29za0thZXNXWXRLZWtYUHRoV3VTSXJVMTJLZ2NpNkx2dlVsT1UyS1Vp?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "セブン-イレブンから新登場!!『ちいかわコラボ』リニューアルして今年も登場「話題のレジ横商品」を実食（いぬきち） - エキスパート Yahoo!ニュース",
-      "summary": "セブン-イレブンから新登場!!『ちいかわコラボ』リニューアルして今年も登場「話題のレジ横商品」を実食（いぬきち） - エキスパート Yahoo!ニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-05T09:55:43+09:00",
-      "published_display": "2026-12-05 09:55 JST"
-    },
-    {
-      "title": "ファン仲間と行ったら盛り上がると思う「ちいかわ常設スポット」ランキング！ 2位「ちいかわらんど」、1位は？ - ｄメニューニュース",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSC12V2ZIb2tLMEdrdEFkSzJNZm9tQzJZT0UzYW1nRUtXZTg5MlRnWXZ4N2NJQXZXQmpMV2xsOXRHaURsRmdpVmtTbjU1VU1jbkh2RF9VbXEzYTY0dko1elRqSXJ6QUU4bE1LVjdtcDJUT3NaaGVhZ29pbE95OXliZjdGZ9IBiAFBVV95cUxQcExxN2hzQzI2R1p3QWg0UTdsRkxoaGZYZWRDcUtoQlVyWm9McmhNMjJjX0h5dUpCQ0JjMVk4ZmFxM1BXX2xpdW5iWmpOUEk5Qnp6YmxoYnNUWXB1b1RyWDAzcmNmNkFnSWZYUUJLNTQ3dlBZS3RnODJfZFA0Mk44NlVwbU1fdU42?oc=5",
-      "source": "ｄメニューニュース",
-      "snippet": "ファン仲間と行ったら盛り上がると思う「ちいかわ常設スポット」ランキング！ 2位「ちいかわらんど」、1位は？ ｄメニューニュース",
-      "summary": "ファン仲間と行ったら盛り上がると思う「ちいかわ常設スポット」ランキング！ 2位「ちいかわらんど」、1位は？ ｄメニューニュース",
+      "title": "ぎい (@ningyo_oekaki) on X - X",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15cHVFYVh2X3U1UVdSZzYyQkl5RmtSZ2tDYUluOUVaS08zcG1RNzI2Q3k5a2xqTHJrblhVU2RwZ25xLUtlWDBiN0ZqQWphRWliR0Q0WFB1V0ZMQjIyWmpDUXIzWjBqSWpE?oc=5",
+      "source": "X",
+      "snippet": "ぎい (@ningyo_oekaki) on X X",
+      "summary": "ぎい (@ningyo_oekaki) on X X",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2026-12-05T09:20:00+09:00",
-      "published_display": "2026-12-05 09:20 JST"
+      "published_at": "2026-12-05T23:03:31+09:00",
+      "published_display": "2026-12-05 23:03 JST"
     },
     {
-      "title": "ちいかわにハマった55歳・ドランクドラゴン塚地、セリーヌのバッグに“島二郎”と“報酬袋”「おしゃれー!」「粋です!」 - オリコンニュース",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44dWJsdVJESzNoUmhrMkdxV0ZmUUhhX1lZbFdpQTJncE1ma09OTkY0UERibWp2UXBNNjktV3hwY00waGE3WUVBSDJXQ3p4TElISEtxdnJPSjkzZw?oc=5",
-      "source": "オリコンニュース",
-      "snippet": "ちいかわにハマった55歳・ドランクドラゴン塚地、セリーヌのバッグに“島二郎”と“報酬袋”「おしゃれー!」「粋です!」 オリコンニュース",
-      "summary": "ちいかわにハマった55歳・ドランクドラゴン塚地、セリーヌのバッグに“島二郎”と“報酬袋”「おしゃれー!」「粋です!」 オリコンニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-05T08:26:49+09:00",
-      "published_display": "2026-12-05 08:26 JST"
-    },
-    {
-      "title": "ちいかわにハマった55歳・ドランクドラゴン塚地、セリーヌのバッグに“島二郎”と“報酬袋”「おしゃれー！」「粋です！」 (オリコン) - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNTBLWW1nckhWS2tlYkloeEZiampMQ1dvTEg5RkJvVUtGUHZxdnlKaTR6VzFIVU5mT21yU1ZhdkxiT0VpNm9FcjdBSzZlSnpVNWc0VnJhZXQxTFBiSlozUUxJSVFkbXpxZEctWmtGQXJoZUVFQ2xNcXFIQXNrMkhBV0V4Y3ltQzMtTWpBbmZ3?oc=5",
+      "title": "【ちいかわグッズ】セブン‐イレブンコラボが2026年もきた！めちゃかわノートがもらえる…ってコト！？（くろねこ） - エキスパート - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUlk3bTdTSXZZal9KYzgzaWZMLW9kVnBUSi15M3ZnZDBILVRvZU1sczhYQTFyZkpZR01DVlp0RFNfX3FOWWFCZ3ByanJyUVhITWVURzBmUkw0cWdMT181Y2pnUGtaRmg4WUQzR3ZVcm40NlpyMVBYWmRuNGx1bVZZcS12OVN2U2ct?oc=5",
       "source": "Yahoo!ニュース",
-      "snippet": "ちいかわにハマった55歳・ドランクドラゴン塚地、セリーヌのバッグに“島二郎”と“報酬袋”「おしゃれー！」「粋です！」 (オリコン) Yahoo!ニュース",
-      "summary": "ちいかわにハマった55歳・ドランクドラゴン塚地、セリーヌのバッグに“島二郎”と“報酬袋”「おしゃれー！」「粋です！」 (オリコン) Yahoo!ニュース",
+      "snippet": "【ちいかわグッズ】セブン‐イレブンコラボが2026年もきた！めちゃかわノートがもらえる…ってコト！？（くろねこ） - エキスパート Yahoo!ニュース",
+      "summary": "【ちいかわグッズ】セブン‐イレブンコラボが2026年もきた！めちゃかわノートがもらえる…ってコト！？（くろねこ） - エキスパート Yahoo!ニュース",
       "category_key": "goods",
       "category_label": "グッズ",
-      "published_at": "2026-12-05T08:20:00+09:00",
-      "published_display": "2026-12-05 08:20 JST"
+      "published_at": "2026-12-05T21:12:55+09:00",
+      "published_display": "2026-12-05 21:12 JST"
+    },
+    {
+      "title": "【残念！】ちいかわ×ANAの羽田限定店舗が早期終了へ…12月13日までの予定｜ほんみや宮崎 - ほんみや宮崎",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORTFmWjBCMHNmbkZQTVVGWDZTdlh2NUdzYWlYeG1tSDdETDVfaGowSk5zc05ocUNCREZHdjk4bndHUkx1M3FuMm1XX180QVktSGIzbmJGM2VfdExHOVVYa2dHRXpzMFJZbkt5bGsxdEk1MDN1X3BqaFBPaERfd1JkazZQVEd5WTJCOG9yT09R?oc=5",
+      "source": "ほんみや宮崎",
+      "snippet": "【残念！】ちいかわ×ANAの羽田限定店舗が早期終了へ…12月13日までの予定｜ほんみや宮崎 ほんみや宮崎",
+      "summary": "【残念！】ちいかわ×ANAの羽田限定店舗が早期終了へ…12月13日までの予定｜ほんみや宮崎 ほんみや宮崎",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-05T20:01:55+09:00",
+      "published_display": "2026-12-05 20:01 JST"
+    },
+    {
+      "title": "ちいかわ『紅白』出場発表で「NHKにプライドはないのか」視聴者の疑問…相次ぐキャラ企画で減り続ける「歌唱時間」 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HcldsbDkzVGFuaHFFOHExTFNWeUlKaTJvOU1XNU41MTAyZW5nYk1zNmpkTTRFYlZtWDBVSWxfOGlTek5GSmF5N2N6akpxUnNya3d5WG5MOWNSLVBxcjlEYUNpN3VvcDBaUmxxODJzaml3SjEzNzNQQ240T2tycWs?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "ちいかわ『紅白』出場発表で「NHKにプライドはないのか」視聴者の疑問…相次ぐキャラ企画で減り続ける「歌唱時間」 Yahoo!ニュース",
+      "summary": "ちいかわ『紅白』出場発表で「NHKにプライドはないのか」視聴者の疑問…相次ぐキャラ企画で減り続ける「歌唱時間」 Yahoo!ニュース",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-05T18:20:51+09:00",
+      "published_display": "2026-12-05 18:20 JST"
+    },
+    {
+      "title": "「ちいかわ焼き」冬限定商品の12月販売スケジュールを“カレンダー形式”で公開 - オリコンニュース",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KaFBKYzVtRzc3Smt3d2lNOUZUcEYxWi1yRjJlc0E2WENyUTIxaGxFaHdLVVI2YjdyaEt1bm1rY0o0RlRkcmlMZmNKRWNoeGZlME52cWNIbWQzcm91TTdGQUVRS2FJa19JV3c?oc=5",
+      "source": "オリコンニュース",
+      "snippet": "「ちいかわ焼き」冬限定商品の12月販売スケジュールを“カレンダー形式”で公開 オリコンニュース",
+      "summary": "「ちいかわ焼き」冬限定商品の12月販売スケジュールを“カレンダー形式”で公開 オリコンニュース",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-05T18:19:00+09:00",
+      "published_display": "2026-12-05 18:19 JST"
+    },
+    {
+      "title": "ちいかわ #1〜50【無料ビデオ1週間】 - ABEMA",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40dVJ2RWExTGFxbW5yWGR0Nmc1bUE0SEFwOTU4Y1pvYmNuMmlLQ21ZbE5YMXZ5aTVHc0hUbUVDZzZ0Y1hNQlJnWXB3RkNnOUJ4cnU4Zzc3RkF0b0tSODlYbzRMOG1Bdw?oc=5",
+      "source": "ABEMA",
+      "snippet": "ちいかわ #1〜50【無料ビデオ1週間】 ABEMA",
+      "summary": "ちいかわ #1〜50【無料ビデオ1週間】 ABEMA",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-05T18:17:59+09:00",
+      "published_display": "2026-12-05 18:17 JST"
+    },
+    {
+      "title": "大分空港に「ちいかわジェット」登場 利用促進イベントにあわせ特別に運航 ANA「羽オケ」の演奏も（TOSテレビ大分） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zVGtXakUzTldjQ3BBelp2c291NEU4c1NIZjU2dHNjVFJMQzRiOGZmak9JNVNFY1FUdm5rbzVoSW1oS2p6a3Zuck01d3A1eW1SX0RQXzNUak9KNmU5dV84Rkt3S1RZS0MyTkc1a1pCU05SSHlfcThGZG01QkVTdUU?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "大分空港に「ちいかわジェット」登場 利用促進イベントにあわせ特別に運航 ANA「羽オケ」の演奏も（TOSテレビ大分） Yahoo!ニュース",
+      "summary": "大分空港に「ちいかわジェット」登場 利用促進イベントにあわせ特別に運航 ANA「羽オケ」の演奏も（TOSテレビ大分） Yahoo!ニュース",
+      "category_key": "event",
+      "category_label": "イベント",
+      "published_at": "2026-12-05T18:01:01+09:00",
+      "published_display": "2026-12-05 18:01 JST"
+    },
+    {
+      "title": "大分空港に「ちいかわジェット」登場 利用促進イベントにあわせ特別に運航 ANA「羽オケ」の演奏も - TOSオンライン",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1VWRBcU9rUDZoMkRPY21VOXljckp3bU8tRG5zTnBmcDQtVjFYS1FWYWxyLVUwbE5mZnhvc1RWSVVoUHZsaXk3eFFUMWpTa2h3S0lzYnZZWjJiXzBQ?oc=5",
+      "source": "TOSオンライン",
+      "snippet": "大分空港に「ちいかわジェット」登場 利用促進イベントにあわせ特別に運航 ANA「羽オケ」の演奏も TOSオンライン",
+      "summary": "大分空港に「ちいかわジェット」登場 利用促進イベントにあわせ特別に運航 ANA「羽オケ」の演奏も TOSオンライン",
+      "category_key": "event",
+      "category_label": "イベント",
+      "published_at": "2026-12-05T17:20:00+09:00",
+      "published_display": "2026-12-05 17:20 JST"
+    },
+    {
+      "title": "『ちいかわ』と「セブンイレブン」のコラボフェアが開催決定！ ちいかわたちのその場でもらえる限定グッズが12月3日から数量限定で登場 - eeo",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3Ni0tdTZrdmJhMXBFTWJZQ3FCbVU0ZlAwc1pxV2V1YW1DZ3NDY1RiZzB0a2szU0JhMVpGYXhkVkdhWXFLYXZ3STVWa2xPWWdhLU9BMQ?oc=5",
+      "source": "eeo",
+      "snippet": "『ちいかわ』と「セブンイレブン」のコラボフェアが開催決定！ ちいかわたちのその場でもらえる限定グッズが12月3日から数量限定で登場 eeo",
+      "summary": "『ちいかわ』と「セブンイレブン」のコラボフェアが開催決定！ ちいかわたちのその場でもらえる限定グッズが12月3日から数量限定で登場 eeo",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-05T16:10:47+09:00",
+      "published_display": "2026-12-05 16:10 JST"
+    },
+    {
+      "title": "「ちいかわ」くりまんじゅう、人気エピソードの“あの姿”がついに商品化 ネット歓喜「ぬい化待ってました」「絶対お迎えする」 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41cVNsc1BHdDlfeUNiS2hyWXdDeUNKYmQ1V2RyZ014WGJBQnFST2laMkZSdVFfV1hIUGpubEFBR1AxbHlETVY2d3p3a282SUVnSWpxUWxOYzVZMVZGbG40YzNqOHl6WGxNTktxSzVsREg4TmZiN29oZ3hPbWk5a0k?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "「ちいかわ」くりまんじゅう、人気エピソードの“あの姿”がついに商品化 ネット歓喜「ぬい化待ってました」「絶対お迎えする」 Yahoo!ニュース",
+      "summary": "「ちいかわ」くりまんじゅう、人気エピソードの“あの姿”がついに商品化 ネット歓喜「ぬい化待ってました」「絶対お迎えする」 Yahoo!ニュース",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-05T13:22:36+09:00",
+      "published_display": "2026-12-05 13:22 JST"
     }
   ]
 }
