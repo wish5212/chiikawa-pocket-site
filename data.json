@@ -1,8 +1,8 @@
 {
   "site_title": "ちいかわぽけっと",
   "query": "ちいかわ",
-  "generated_at": "2026-12-06T04:38:08.117850+09:00",
-  "generated_at_jst": "2026-12-06 04:38 JST",
+  "generated_at": "2026-12-06T13:38:11.320647+09:00",
+  "generated_at_jst": "2026-12-06 13:38 JST",
   "update_interval_hours": 12,
   "sources": [
     {
@@ -14,20 +14,20 @@
     {
       "key": "goods",
       "label": "グッズ",
-      "count": 5,
+      "count": 4,
       "icon": "🎀"
+    },
+    {
+      "key": "collab",
+      "label": "コラボ",
+      "count": 1,
+      "icon": "🍰"
     },
     {
       "key": "anime",
       "label": "アニメ・映画",
-      "count": 1,
+      "count": 3,
       "icon": "🎬"
-    },
-    {
-      "key": "event",
-      "label": "イベント",
-      "count": 2,
-      "icon": "🌟"
     },
     {
       "key": "other",
@@ -38,6 +38,83 @@
   ],
   "items": [
     {
+      "title": "AKB48・小栗有以「この時から忘れられなぃ」 “ちいかわ”人気キャラと寄り添うショットに「両想いの可能性が考えられます」 - オリコンニュース",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85STEyVnU4Y25wWFRwbFE4S3p0cDNscU1qMUxJblc0djY5NC1GaWpGcENJYWV4QnNyd1M5WlltX25KMzQ0bkQ3YlhIeTViQXc?oc=5",
+      "source": "オリコンニュース",
+      "snippet": "AKB48・小栗有以「この時から忘れられなぃ」 “ちいかわ”人気キャラと寄り添うショットに「両想いの可能性が考えられます」 オリコンニュース",
+      "summary": "AKB48・小栗有以「この時から忘れられなぃ」 “ちいかわ”人気キャラと寄り添うショットに「両想いの可能性が考えられます」 オリコンニュース",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-06T13:25:52+09:00",
+      "published_display": "2026-12-06 13:25 JST"
+    },
+    {
+      "title": "「あまり知らずに」 映画ちいかわ 人魚の島のひみつ ゆゆさんの映画レビュー（感想・評価） - 映画.com",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10czc1X3VOSFFDUGtoQ3JYNmJMOENkdTNVZ09oTTlZZ3c2RzQ1QVlqX2Q3LUJfZzk0T2pPZW1ic1ZYamRvQ1ltUjBtR0N3eDFOUWs2NDFfQmFWQQ?oc=5",
+      "source": "映画.com",
+      "snippet": "「あまり知らずに」 映画ちいかわ 人魚の島のひみつ ゆゆさんの映画レビュー（感想・評価） 映画.com",
+      "summary": "「あまり知らずに」 映画ちいかわ 人魚の島のひみつ ゆゆさんの映画レビュー（感想・評価） 映画.com",
+      "category_key": "anime",
+      "category_label": "アニメ・映画",
+      "published_at": "2026-12-06T12:33:56+09:00",
+      "published_display": "2026-12-06 12:33 JST"
+    },
+    {
+      "title": "セブン-イレブンから新登場!!『ちいかわコラボ』税込537円でおいしい「話題のお弁当」を実食レビュー（いぬきち） - エキスパート - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVWVyMmo2dVo5WXhkdXhsNHNYQTNfYVFNRERTQ2I2V19iS19vck56cTEwQVlXUjREWHQwdDA5OUlIOW9ZRkNFeEt3a2lFeE9VNGIwRHNqQnI3YlJUaWVhazdvSzBLUnFTTm9pcXdOd0NCZ2dhejJIZ1YzQnVESUZoT3JGNUdzTHhz?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "セブン-イレブンから新登場!!『ちいかわコラボ』税込537円でおいしい「話題のお弁当」を実食レビュー（いぬきち） - エキスパート Yahoo!ニュース",
+      "summary": "セブン-イレブンから新登場!!『ちいかわコラボ』税込537円でおいしい「話題のお弁当」を実食レビュー（いぬきち） - エキスパート Yahoo!ニュース",
+      "category_key": "collab",
+      "category_label": "コラボ",
+      "published_at": "2026-12-06T12:21:10+09:00",
+      "published_display": "2026-12-06 12:21 JST"
+    },
+    {
+      "title": "「ちいかわベーカリー mini」12月18日に大丸東京店地下1階にオープン 限定BOXセットなど販売 : ニュース - アニメハック",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xZFRaTTB3MF9rUVFMTXdSejdjenhFeERKcFRJTlN1MWZFVW1SYWkzbkNjcGRMelpKei1pNlplb3J5YVRnRmRYTFJsNA?oc=5",
+      "source": "アニメハック",
+      "snippet": "「ちいかわベーカリー mini」12月18日に大丸東京店地下1階にオープン 限定BOXセットなど販売 : ニュース アニメハック",
+      "summary": "「ちいかわベーカリー mini」12月18日に大丸東京店地下1階にオープン 限定BOXセットなど販売 : ニュース アニメハック",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-06T12:00:00+09:00",
+      "published_display": "2026-12-06 12:00 JST"
+    },
+    {
+      "title": "ポチ袋を買い出し→ちいかわの隣にあったのは…… まさかの商品に「究極の選択」「もうコラボっちゃえばいいのに」（ねとらぼ） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGSkNMOUkySXdOeFFRTndqZ1lYLS1UZVlOUFBkNjlTdVlTYjZmcGNYb1dqSnF1QTBnODlLUG1LOVJXZk1MNnp0dUNTVWRXa3Z3MnFlRXRXZEtZRncwRFN2VmVBT0h2b0I4cEFzV2JOSlZ6NnNtMkxUWE5oWWk3M2M?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "ポチ袋を買い出し→ちいかわの隣にあったのは…… まさかの商品に「究極の選択」「もうコラボっちゃえばいいのに」（ねとらぼ） Yahoo!ニュース",
+      "summary": "ポチ袋を買い出し→ちいかわの隣にあったのは…… まさかの商品に「究極の選択」「もうコラボっちゃえばいいのに」（ねとらぼ） Yahoo!ニュース",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-06T12:00:00+09:00",
+      "published_display": "2026-12-06 12:00 JST"
+    },
+    {
+      "title": "「これって アレじゃん……」【ちいかわ】冬の体調管理グッズおすすめ3選【2026年12月版】（Fav-Log by ITmedia） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94Sk96MHRFSG1lazFjTG5GVDVZY1U4WUx6a25wOXg5OW12dVVjVFJ0S3IxeklzeVlhT0pTaXNlY3YyOC05WXplbnAzaGtNN2xQY3pHQ3R0eEhKR0JsU00wN0syMjU5X2ZGRkpiNG9sV0tpR0FiS2Nmdk5BU2FwOEE?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "「これって アレじゃん……」【ちいかわ】冬の体調管理グッズおすすめ3選【2026年12月版】（Fav-Log by ITmedia） Yahoo!ニュース",
+      "summary": "「これって アレじゃん……」【ちいかわ】冬の体調管理グッズおすすめ3選【2026年12月版】（Fav-Log by ITmedia） Yahoo!ニュース",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-06T11:15:00+09:00",
+      "published_display": "2026-12-06 11:15 JST"
+    },
+    {
+      "title": "「第77回NHK紅白歌合戦」でちいかわ×紅白の特別企画が決定！ ちいかわたちが、紅白のステージに大集合 - 千葉テレビ放送",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9reGFISm5NREN0dC1PSzc1REhHdms0R3lkb2l0a1ZMZGN6eGlXcFZvZEpTcGVIR2xyNlgwdEZqRkVwYVN3SXVCNVhBa0QyeFhFWG5xd3RzMkRnTzg3VENn?oc=5",
+      "source": "千葉テレビ放送",
+      "snippet": "「第77回NHK紅白歌合戦」でちいかわ×紅白の特別企画が決定！ ちいかわたちが、紅白のステージに大集合 千葉テレビ放送",
+      "summary": "「第77回NHK紅白歌合戦」でちいかわ×紅白の特別企画が決定！ ちいかわたちが、紅白のステージに大集合 千葉テレビ放送",
+      "category_key": "anime",
+      "category_label": "アニメ・映画",
+      "published_at": "2026-12-06T10:56:20+09:00",
+      "published_display": "2026-12-06 10:56 JST"
+    },
+    {
       "title": "【ちいかわ】12月18日発売“新グッズ”にSNSざわつく「大仏に神様…何を信仰すればいいの？」「単品発売もぜひ！」（LASISA） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kQUlHWmZ4bm1ncGVpd1NwX04xcnpNNEpXTjNZeER4bXlEZzFZQmpJVFRwbFZ1SVlfVUt1OXF6aXpxQVAxbDAzeGpBUHM4MGdvX2RhUlpzTmd4MW9MczBTNzMwM3pPTl9HREJNN1oyYUROZVBhaUpQbzVOV2Y4ZVE?oc=5",
       "source": "Yahoo!ニュース",
@@ -45,129 +122,52 @@
       "summary": "【ちいかわ】12月18日発売“新グッズ”にSNSざわつく「大仏に神様…何を信仰すればいいの？」「単品発売もぜひ！」（LASISA） Yahoo!ニュース",
       "category_key": "goods",
       "category_label": "グッズ",
-      "published_at": "2026-12-06T00:33:49+09:00",
-      "published_display": "2026-12-06 00:33 JST"
+      "published_at": "2026-12-06T10:34:00+09:00",
+      "published_display": "2026-12-06 10:34 JST"
     },
     {
-      "title": "『映画ちいかわ 人魚の島のひみつ』がTikTokトレンド大賞2026エンタメ部門賞（作品編）を受賞！授賞式にちいかわ・ハチワレ・うさぎが登場 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JbmVuQjdfQ3NlZG9pekFZakJLMUZUUGltTGJVeGRsMnBTTGNFcTdtaHRjQzI4OFhsWGw5TVlpRG11WGg2R1Q3Vk56dWI1MUZ2WGFBa1JDVU0wLXVtSkZEdmtoM25GMTNvUkpJV01ENjVkX1hRaGc?oc=5",
-      "source": "ニコニコニュース",
-      "snippet": "『映画ちいかわ 人魚の島のひみつ』がTikTokトレンド大賞2026エンタメ部門賞（作品編）を受賞！授賞式にちいかわ・ハチワレ・うさぎが登場 ニコニコニュース",
-      "summary": "『映画ちいかわ 人魚の島のひみつ』がTikTokトレンド大賞2026エンタメ部門賞（作品編）を受賞！授賞式にちいかわ・ハチワレ・うさぎが登場 ニコニコニュース",
+      "title": "「ちいかわ」ダイカットチョコが作れちゃう！トレイとピックがセットになったキット全4種「アニメちいかわ つくっチョ」が楽しい - インサイド",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14RVVxWlV0dXhRYmRFbC03Y1FYYm1KbUMtX1JFNW11Mks1LTBIZE5sVm43b2VCUy1rMTZ4aExBN3VfZ0NKZ0VpXzVVQkFKdXN2aXl3LVZPeDhjZS1zeEZ2Wk1jQldoT3Itcmc?oc=5",
+      "source": "インサイド",
+      "snippet": "「ちいかわ」ダイカットチョコが作れちゃう！トレイとピックがセットになったキット全4種「アニメちいかわ つくっチョ」が楽しい インサイド",
+      "summary": "「ちいかわ」ダイカットチョコが作れちゃう！トレイとピックがセットになったキット全4種「アニメちいかわ つくっチョ」が楽しい インサイド",
       "category_key": "anime",
       "category_label": "アニメ・映画",
-      "published_at": "2026-12-05T23:39:10+09:00",
-      "published_display": "2026-12-05 23:39 JST"
+      "published_at": "2026-12-06T10:15:03+09:00",
+      "published_display": "2026-12-06 10:15 JST"
     },
     {
-      "title": "ぎい (@ningyo_oekaki) on X - X",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15cHVFYVh2X3U1UVdSZzYyQkl5RmtSZ2tDYUluOUVaS08zcG1RNzI2Q3k5a2xqTHJrblhVU2RwZ25xLUtlWDBiN0ZqQWphRWliR0Q0WFB1V0ZMQjIyWmpDUXIzWjBqSWpE?oc=5",
-      "source": "X",
-      "snippet": "ぎい (@ningyo_oekaki) on X X",
-      "summary": "ぎい (@ningyo_oekaki) on X X",
+      "title": "「ちいかわ」めじるしアイテム、欲しいキャラクターランキング - 2位ハチワレ、1位に選ばれたのは? - マイナビニュース",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WazBtbmNjSXR2OFQ3SVNrZy13cm9HOERSYXA1dElGWHNEeTV2Q1pnVE9YMzVOS1ZRbGlTTDl0TUJfbDl0aTBpLUJxWE9rU0Eyc2lPbTY2QlVweUZI?oc=5",
+      "source": "マイナビニュース",
+      "snippet": "「ちいかわ」めじるしアイテム、欲しいキャラクターランキング - 2位ハチワレ、1位に選ばれたのは? マイナビニュース",
+      "summary": "「ちいかわ」めじるしアイテム、欲しいキャラクターランキング - 2位ハチワレ、1位に選ばれたのは? マイナビニュース",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2026-12-05T23:03:31+09:00",
-      "published_display": "2026-12-05 23:03 JST"
+      "published_at": "2026-12-06T09:37:02+09:00",
+      "published_display": "2026-12-06 09:37 JST"
     },
     {
-      "title": "【ちいかわグッズ】セブン‐イレブンコラボが2026年もきた！めちゃかわノートがもらえる…ってコト！？（くろねこ） - エキスパート - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUlk3bTdTSXZZal9KYzgzaWZMLW9kVnBUSi15M3ZnZDBILVRvZU1sczhYQTFyZkpZR01DVlp0RFNfX3FOWWFCZ3ByanJyUVhITWVURzBmUkw0cWdMT181Y2pnUGtaRmg4WUQzR3ZVcm40NlpyMVBYWmRuNGx1bVZZcS12OVN2U2ct?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "【ちいかわグッズ】セブン‐イレブンコラボが2026年もきた！めちゃかわノートがもらえる…ってコト！？（くろねこ） - エキスパート Yahoo!ニュース",
-      "summary": "【ちいかわグッズ】セブン‐イレブンコラボが2026年もきた！めちゃかわノートがもらえる…ってコト！？（くろねこ） - エキスパート Yahoo!ニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-05T21:12:55+09:00",
-      "published_display": "2026-12-05 21:12 JST"
-    },
-    {
-      "title": "【残念！】ちいかわ×ANAの羽田限定店舗が早期終了へ…12月13日までの予定｜ほんみや宮崎 - ほんみや宮崎",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORTFmWjBCMHNmbkZQTVVGWDZTdlh2NUdzYWlYeG1tSDdETDVfaGowSk5zc05ocUNCREZHdjk4bndHUkx1M3FuMm1XX180QVktSGIzbmJGM2VfdExHOVVYa2dHRXpzMFJZbkt5bGsxdEk1MDN1X3BqaFBPaERfd1JkazZQVEd5WTJCOG9yT09R?oc=5",
-      "source": "ほんみや宮崎",
-      "snippet": "【残念！】ちいかわ×ANAの羽田限定店舗が早期終了へ…12月13日までの予定｜ほんみや宮崎 ほんみや宮崎",
-      "summary": "【残念！】ちいかわ×ANAの羽田限定店舗が早期終了へ…12月13日までの予定｜ほんみや宮崎 ほんみや宮崎",
+      "title": "『ちいかわ』勇気をもらえるエール付きのカード付きウエハースが登場！キラキラ輝くメタリックプラカードは全25種類！ - 電撃ホビーウェブ",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmWEFyMVgzX1VhX25MSUFOb2pvbTA5dlg4Q20xOGlRdkRTSUxlb0M5dFY4MzRpUl9OcWNISUpva2tHc3RaYzdpX3k2dUhSZ0to?oc=5",
+      "source": "電撃ホビーウェブ",
+      "snippet": "『ちいかわ』勇気をもらえるエール付きのカード付きウエハースが登場！キラキラ輝くメタリックプラカードは全25種類！ 電撃ホビーウェブ",
+      "summary": "『ちいかわ』勇気をもらえるエール付きのカード付きウエハースが登場！キラキラ輝くメタリックプラカードは全25種類！ 電撃ホビーウェブ",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2026-12-05T20:01:55+09:00",
-      "published_display": "2026-12-05 20:01 JST"
+      "published_at": "2026-12-06T09:30:00+09:00",
+      "published_display": "2026-12-06 09:30 JST"
     },
     {
-      "title": "ちいかわ『紅白』出場発表で「NHKにプライドはないのか」視聴者の疑問…相次ぐキャラ企画で減り続ける「歌唱時間」 - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HcldsbDkzVGFuaHFFOHExTFNWeUlKaTJvOU1XNU41MTAyZW5nYk1zNmpkTTRFYlZtWDBVSWxfOGlTek5GSmF5N2N6akpxUnNya3d5WG5MOWNSLVBxcjlEYUNpN3VvcDBaUmxxODJzaml3SjEzNzNQQ240T2tycWs?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "ちいかわ『紅白』出場発表で「NHKにプライドはないのか」視聴者の疑問…相次ぐキャラ企画で減り続ける「歌唱時間」 Yahoo!ニュース",
-      "summary": "ちいかわ『紅白』出場発表で「NHKにプライドはないのか」視聴者の疑問…相次ぐキャラ企画で減り続ける「歌唱時間」 Yahoo!ニュース",
+      "title": "特別な日に一番行きたい「ちいかわ常設スポット」ランキング！ 2位「ちいかわレストラン」、1位は？ - au Webポータル",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FSUwyeXFzSmlzOThlZjdlMHlrbHdfYlJsZkNaUnA0Tm15WXljVVlTTGJiVnhCZFc4dTFZbzJ1dTlicnFTTDZDVm8wUHlxZFdGRk1NOEg1Z1cxa1JCb3dfLWl0eE5pVDllMlNIb1J3?oc=5",
+      "source": "au Webポータル",
+      "snippet": "特別な日に一番行きたい「ちいかわ常設スポット」ランキング！ 2位「ちいかわレストラン」、1位は？ au Webポータル",
+      "summary": "特別な日に一番行きたい「ちいかわ常設スポット」ランキング！ 2位「ちいかわレストラン」、1位は？ au Webポータル",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2026-12-05T18:20:51+09:00",
-      "published_display": "2026-12-05 18:20 JST"
-    },
-    {
-      "title": "「ちいかわ焼き」冬限定商品の12月販売スケジュールを“カレンダー形式”で公開 - オリコンニュース",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KaFBKYzVtRzc3Smt3d2lNOUZUcEYxWi1yRjJlc0E2WENyUTIxaGxFaHdLVVI2YjdyaEt1bm1rY0o0RlRkcmlMZmNKRWNoeGZlME52cWNIbWQzcm91TTdGQUVRS2FJa19JV3c?oc=5",
-      "source": "オリコンニュース",
-      "snippet": "「ちいかわ焼き」冬限定商品の12月販売スケジュールを“カレンダー形式”で公開 オリコンニュース",
-      "summary": "「ちいかわ焼き」冬限定商品の12月販売スケジュールを“カレンダー形式”で公開 オリコンニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-05T18:19:00+09:00",
-      "published_display": "2026-12-05 18:19 JST"
-    },
-    {
-      "title": "ちいかわ #1〜50【無料ビデオ1週間】 - ABEMA",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40dVJ2RWExTGFxbW5yWGR0Nmc1bUE0SEFwOTU4Y1pvYmNuMmlLQ21ZbE5YMXZ5aTVHc0hUbUVDZzZ0Y1hNQlJnWXB3RkNnOUJ4cnU4Zzc3RkF0b0tSODlYbzRMOG1Bdw?oc=5",
-      "source": "ABEMA",
-      "snippet": "ちいかわ #1〜50【無料ビデオ1週間】 ABEMA",
-      "summary": "ちいかわ #1〜50【無料ビデオ1週間】 ABEMA",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-05T18:17:59+09:00",
-      "published_display": "2026-12-05 18:17 JST"
-    },
-    {
-      "title": "大分空港に「ちいかわジェット」登場 利用促進イベントにあわせ特別に運航 ANA「羽オケ」の演奏も（TOSテレビ大分） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zVGtXakUzTldjQ3BBelp2c291NEU4c1NIZjU2dHNjVFJMQzRiOGZmak9JNVNFY1FUdm5rbzVoSW1oS2p6a3Zuck01d3A1eW1SX0RQXzNUak9KNmU5dV84Rkt3S1RZS0MyTkc1a1pCU05SSHlfcThGZG01QkVTdUU?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "大分空港に「ちいかわジェット」登場 利用促進イベントにあわせ特別に運航 ANA「羽オケ」の演奏も（TOSテレビ大分） Yahoo!ニュース",
-      "summary": "大分空港に「ちいかわジェット」登場 利用促進イベントにあわせ特別に運航 ANA「羽オケ」の演奏も（TOSテレビ大分） Yahoo!ニュース",
-      "category_key": "event",
-      "category_label": "イベント",
-      "published_at": "2026-12-05T18:01:01+09:00",
-      "published_display": "2026-12-05 18:01 JST"
-    },
-    {
-      "title": "大分空港に「ちいかわジェット」登場 利用促進イベントにあわせ特別に運航 ANA「羽オケ」の演奏も - TOSオンライン",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1VWRBcU9rUDZoMkRPY21VOXljckp3bU8tRG5zTnBmcDQtVjFYS1FWYWxyLVUwbE5mZnhvc1RWSVVoUHZsaXk3eFFUMWpTa2h3S0lzYnZZWjJiXzBQ?oc=5",
-      "source": "TOSオンライン",
-      "snippet": "大分空港に「ちいかわジェット」登場 利用促進イベントにあわせ特別に運航 ANA「羽オケ」の演奏も TOSオンライン",
-      "summary": "大分空港に「ちいかわジェット」登場 利用促進イベントにあわせ特別に運航 ANA「羽オケ」の演奏も TOSオンライン",
-      "category_key": "event",
-      "category_label": "イベント",
-      "published_at": "2026-12-05T17:20:00+09:00",
-      "published_display": "2026-12-05 17:20 JST"
-    },
-    {
-      "title": "『ちいかわ』と「セブンイレブン」のコラボフェアが開催決定！ ちいかわたちのその場でもらえる限定グッズが12月3日から数量限定で登場 - eeo",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3Ni0tdTZrdmJhMXBFTWJZQ3FCbVU0ZlAwc1pxV2V1YW1DZ3NDY1RiZzB0a2szU0JhMVpGYXhkVkdhWXFLYXZ3STVWa2xPWWdhLU9BMQ?oc=5",
-      "source": "eeo",
-      "snippet": "『ちいかわ』と「セブンイレブン」のコラボフェアが開催決定！ ちいかわたちのその場でもらえる限定グッズが12月3日から数量限定で登場 eeo",
-      "summary": "『ちいかわ』と「セブンイレブン」のコラボフェアが開催決定！ ちいかわたちのその場でもらえる限定グッズが12月3日から数量限定で登場 eeo",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-05T16:10:47+09:00",
-      "published_display": "2026-12-05 16:10 JST"
-    },
-    {
-      "title": "「ちいかわ」くりまんじゅう、人気エピソードの“あの姿”がついに商品化 ネット歓喜「ぬい化待ってました」「絶対お迎えする」 - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41cVNsc1BHdDlfeUNiS2hyWXdDeUNKYmQ1V2RyZ014WGJBQnFST2laMkZSdVFfV1hIUGpubEFBR1AxbHlETVY2d3p3a282SUVnSWpxUWxOYzVZMVZGbG40YzNqOHl6WGxNTktxSzVsREg4TmZiN29oZ3hPbWk5a0k?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "「ちいかわ」くりまんじゅう、人気エピソードの“あの姿”がついに商品化 ネット歓喜「ぬい化待ってました」「絶対お迎えする」 Yahoo!ニュース",
-      "summary": "「ちいかわ」くりまんじゅう、人気エピソードの“あの姿”がついに商品化 ネット歓喜「ぬい化待ってました」「絶対お迎えする」 Yahoo!ニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-05T13:22:36+09:00",
-      "published_display": "2026-12-05 13:22 JST"
+      "published_at": "2026-12-06T09:20:00+09:00",
+      "published_display": "2026-12-06 09:20 JST"
     }
   ]
 }
