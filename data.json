@@ -1,8 +1,8 @@
 {
   "site_title": "ちいかわぽけっと",
   "query": "ちいかわ",
-  "generated_at": "2026-12-09T07:42:46.640487+09:00",
-  "generated_at_jst": "2026-12-09 07:42 JST",
+  "generated_at": "2026-12-09T17:18:31.608559+09:00",
+  "generated_at_jst": "2026-12-09 17:18 JST",
   "update_interval_hours": 12,
   "sources": [
     {
@@ -14,154 +14,154 @@
     {
       "key": "goods",
       "label": "グッズ",
-      "count": 5,
+      "count": 1,
       "icon": "🎀"
     },
     {
-      "key": "anime",
-      "label": "アニメ・映画",
-      "count": 1,
-      "icon": "🎬"
+      "key": "collab",
+      "label": "コラボ",
+      "count": 2,
+      "icon": "🍰"
     },
     {
       "key": "other",
       "label": "そのほか",
-      "count": 6,
+      "count": 9,
       "icon": "🌱"
     }
   ],
   "items": [
     {
-      "title": "【ちいかわぽけっと】公式グッズ第5弾は12月19日発売！ ラインナップ一挙公開 - アニメージュプラス",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XcWh2SUszc0tKOVA0M192WlZROE85cmNrSHpzN082WVFpYUZ3SjdXMENvTUI4bjdvNVNtZFZSNHpyS2Y1ckM0aUF3SDJtb1I5LVhlc3lXVQ?oc=5",
-      "source": "アニメージュプラス",
-      "snippet": "【ちいかわぽけっと】公式グッズ第5弾は12月19日発売！ ラインナップ一挙公開 アニメージュプラス",
-      "summary": "【ちいかわぽけっと】公式グッズ第5弾は12月19日発売！ ラインナップ一挙公開 アニメージュプラス",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-09T07:32:48+09:00",
-      "published_display": "2026-12-09 07:32 JST"
+      "title": "セブン‐イレブンと「ちいかわ」のコラボは見逃せない！会計前のひと手間で応募用シリアルが2倍に!? - DXマガジン",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZSHJjQ05XdFBuYVo2UGVDZWg0YzdNcm9nS1VWaERYVnRJT2l5RGYxczhoUVBhRDNoZ3RTUHUtQlFOei0wbU14UXNIbUdfdFU?oc=5",
+      "source": "DXマガジン",
+      "snippet": "セブン‐イレブンと「ちいかわ」のコラボは見逃せない！会計前のひと手間で応募用シリアルが2倍に!? DXマガジン",
+      "summary": "セブン‐イレブンと「ちいかわ」のコラボは見逃せない！会計前のひと手間で応募用シリアルが2倍に!? DXマガジン",
+      "category_key": "collab",
+      "category_label": "コラボ",
+      "published_at": "2026-12-09T16:23:02+09:00",
+      "published_display": "2026-12-09 16:23 JST"
     },
     {
-      "title": "「ちいかわ」のラーメンを食べるシーンがフィギュアに！ - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VR01sTms2TEZFWG9wNU9sVmYxSnBnb2U3cHVXeHd4djR4elZobDVDQzB3MVNUc09QUEQ2VGUtM3hBQ282dkxUWmJqcEIxRTl5NzR5cVVqckczZ0pIUDB6Vm1yS1ZWcUFoVkZ0UjdUV20xV3c?oc=5",
-      "source": "ニコニコニュース",
-      "snippet": "「ちいかわ」のラーメンを食べるシーンがフィギュアに！ ニコニコニュース",
-      "summary": "「ちいかわ」のラーメンを食べるシーンがフィギュアに！ ニコニコニュース",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-09T07:03:17+09:00",
-      "published_display": "2026-12-09 07:03 JST"
-    },
-    {
-      "title": "12月9日(水)の「ちいかわ占い」 - めざましmedia",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rYnFBRTJndTIxVVF6T2l1dGZYVFNLUzVPejdiS0FvSzNxbFpMTG5OMU5CUkV0a2pJbkxVRF9TSVZJRFVVOTJ4ejRUYTBaY3dYYlR3?oc=5",
-      "source": "めざましmedia",
-      "snippet": "12月9日(水)の「ちいかわ占い」 めざましmedia",
-      "summary": "12月9日(水)の「ちいかわ占い」 めざましmedia",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-09T07:00:00+09:00",
-      "published_display": "2026-12-09 07:00 JST"
-    },
-    {
-      "title": "2026年「映画興収ランキングTOP10」ちいかわは何位？“国宝”級の特大ヒットが不在、苦戦の「邦画実写」で分かれた明暗 - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xOFFBUndEMi0tNGxRSzE5TmxLLXJwSGllNWI4ZVV3TjNlbEt0YmFEVWN3cEk3LUhBYS13RVp6V3B2U3ZlRjFsb1dnUHdXM2hzSzdLVURaWEFRcnVSdlk0dy14bFBFb3pkaWk3RE9Xd2hMRUFBMlVRRFJGVXcteTg?oc=5",
+      "title": "【日本代表】森保一監督「ベストリーダー賞」ちいかわ、SixTONESとDIMEトレンド大賞（日刊スポーツ） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UNEc3N2d5VDdKRWMzaGRoNXZhMUhGWXFxZVY4RFlteERLMVFmekZ0d3Q0TVd3UllVeVFFdTJYTF96cG5HOGdibHpsVU91T0JudXV1SEJuazNvSTZmeEFPUlVHNGw2UVpCUUdjUmFvTlU4eXpMdTlseXdxZFZXakk?oc=5",
       "source": "Yahoo!ニュース",
-      "snippet": "2026年「映画興収ランキングTOP10」ちいかわは何位？“国宝”級の特大ヒットが不在、苦戦の「邦画実写」で分かれた明暗 Yahoo!ニュース",
-      "summary": "2026年「映画興収ランキングTOP10」ちいかわは何位？“国宝”級の特大ヒットが不在、苦戦の「邦画実写」で分かれた明暗 Yahoo!ニュース",
-      "category_key": "anime",
-      "category_label": "アニメ・映画",
-      "published_at": "2026-12-09T06:20:02+09:00",
-      "published_display": "2026-12-09 06:20 JST"
-    },
-    {
-      "title": "画像・写真 | 【あすから】セブン-イレブン×ちいかわ、限定オリジナルチャーム登場 対象飲料を2本同時購入するともらえる 3枚目 - オリコンニュース",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QZVFzbjE2N3NpaHlRdUViTjJ2anQtekF5SndsdXFmc1ctN0hVMVBWX084Z3RyNWdnTjByZl9nX0FFa1FnX3NXanl4ekY2VmdBcG9oVy04U1JNQQ?oc=5",
-      "source": "オリコンニュース",
-      "snippet": "画像・写真 | 【あすから】セブン-イレブン×ちいかわ、限定オリジナルチャーム登場 対象飲料を2本同時購入するともらえる 3枚目 オリコンニュース",
-      "summary": "画像・写真 | 【あすから】セブン-イレブン×ちいかわ、限定オリジナルチャーム登場 対象飲料を2本同時購入するともらえる 3枚目 オリコンニュース",
+      "snippet": "【日本代表】森保一監督「ベストリーダー賞」ちいかわ、SixTONESとDIMEトレンド大賞（日刊スポーツ） Yahoo!ニュース",
+      "summary": "【日本代表】森保一監督「ベストリーダー賞」ちいかわ、SixTONESとDIMEトレンド大賞（日刊スポーツ） Yahoo!ニュース",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2026-12-08T22:45:29+09:00",
-      "published_display": "2026-12-08 22:45 JST"
+      "published_at": "2026-12-09T16:16:44+09:00",
+      "published_display": "2026-12-09 16:16 JST"
     },
     {
-      "title": "「やっと買える！」ハニーズの「ちいかわキーチェーンウォッチ」がかわいい！「まるでマスコットみたい」「クリスマスギフトにほしい」 - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4ySHMzY1l0TlFDLWFORE5MMTlsOXVLNlgyWGVPZlY3UEl2dTlhQU1UVE9PUHRoanZmSXZTTk9uamhkdTV6eGJfbVd6YjN5MGJxZ0h1T3RaNjFuUXF6dTZlMDdrUkp3NUlLVnVOeF81dk5KZVJITFJCd1JCWlFDMXM?oc=5",
+      "title": "贈賞式に登場した（左から）ハチワレ、ちいかわ、うさぎ（撮影・松尾 知香） - スポニチ Sponichi Annex",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMV91YXFtTVJtb1VjQ1c4S19jOFhNaHg0RmJ5a0VHRzdvS3dhTkM4LWdYbHYwVTRDaGdyX3JWbEpXNmRlRTB4M0UyY0FoclFQWmplbUswM2hyUkNfXy1tOXNCd3NGZ3MybjVkRWtiWTZQSk1MQlh3Z3poTmxIMjdaRHNPM1FZU3FNaUJHMXZQUmhERUVXS3c?oc=5",
+      "source": "スポニチ Sponichi Annex",
+      "snippet": "贈賞式に登場した（左から）ハチワレ、ちいかわ、うさぎ（撮影・松尾 知香） スポニチ Sponichi Annex",
+      "summary": "贈賞式に登場した（左から）ハチワレ、ちいかわ、うさぎ（撮影・松尾 知香） スポニチ Sponichi Annex",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-09T16:03:20+09:00",
+      "published_display": "2026-12-09 16:03 JST"
+    },
+    {
+      "title": "ちいかわが授賞式会場に登場！ ハチワレと降壇順を譲り合う うさぎはターン披露（日刊スポーツ） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56Y2dKMDZhSG05TGJlRDBnM1Q3YU9FQmZiQmhXclp0dDE0ZnFTVTJDVnpxSDBiNFE3eGliTldTRnFRZmZkVXRONzZwZnF1ZGxGdlhXbTRwY2xhTUZ6T0J5R0xQa3pQbmtKbVg4allwTHVWRFhha2ZqeVlZbXhJc1E?oc=5",
       "source": "Yahoo!ニュース",
-      "snippet": "「やっと買える！」ハニーズの「ちいかわキーチェーンウォッチ」がかわいい！「まるでマスコットみたい」「クリスマスギフトにほしい」 Yahoo!ニュース",
-      "summary": "「やっと買える！」ハニーズの「ちいかわキーチェーンウォッチ」がかわいい！「まるでマスコットみたい」「クリスマスギフトにほしい」 Yahoo!ニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-08T22:30:00+09:00",
-      "published_display": "2026-12-08 22:30 JST"
-    },
-    {
-      "title": "ちいかわ好きさんが再販待っていた！ハニーズに「ちいかわマスコットみたいなキーチェーンウォッチ」が再登場！クリスマスギフトにも - LIMO | くらしとお金の経済メディア",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfQlJQZEFVYy1rUmVhWVdoSjNPVm03UUJvbVZBYjgxclhid2NrR1hYYUNfNE5ZUXhrMk1tRVZMMEppME9ycGhrUzFoa3A?oc=5",
-      "source": "LIMO | くらしとお金の経済メディア",
-      "snippet": "ちいかわ好きさんが再販待っていた！ハニーズに「ちいかわマスコットみたいなキーチェーンウォッチ」が再登場！クリスマスギフトにも LIMO | くらしとお金の経済メディア",
-      "summary": "ちいかわ好きさんが再販待っていた！ハニーズに「ちいかわマスコットみたいなキーチェーンウォッチ」が再登場！クリスマスギフトにも LIMO | くらしとお金の経済メディア",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-08T22:30:00+09:00",
-      "published_display": "2026-12-08 22:30 JST"
-    },
-    {
-      "title": "【本日10時から】セブンでちいかわ限定チャーム！対象ドリンク2本で1個、全6種類｜ほんみや宮崎 - ほんみや宮崎",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcHRqMVhXaTRIUjZHMDR2bHdyMURKVlp5Q2Vvb0tyMW0wUW5INkhfSlFmdXBzY3kybkpTNS1NQ2hDNHRYZmJXTGh1VUxJcXZwZVZtSGdVWUV6UjRFNnV1N0o0cWNJY3VuNlJyenFfaWVZWWtrRHZMdGtBSEl0YjQ2NlJFMA?oc=5",
-      "source": "ほんみや宮崎",
-      "snippet": "【本日10時から】セブンでちいかわ限定チャーム！対象ドリンク2本で1個、全6種類｜ほんみや宮崎 ほんみや宮崎",
-      "summary": "【本日10時から】セブンでちいかわ限定チャーム！対象ドリンク2本で1個、全6種類｜ほんみや宮崎 ほんみや宮崎",
+      "snippet": "ちいかわが授賞式会場に登場！ ハチワレと降壇順を譲り合う うさぎはターン披露（日刊スポーツ） Yahoo!ニュース",
+      "summary": "ちいかわが授賞式会場に登場！ ハチワレと降壇順を譲り合う うさぎはターン披露（日刊スポーツ） Yahoo!ニュース",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2026-12-08T21:02:13+09:00",
-      "published_display": "2026-12-08 21:02 JST"
+      "published_at": "2026-12-09T16:00:01+09:00",
+      "published_display": "2026-12-09 16:00 JST"
     },
     {
-      "title": "「ちいかわぽけっと」公式グッズ第5弾が12月19日発売 白雪姫＆サーカスモチーフの新商品が登場（リアルサウンド） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45VUZTRm5mMUx4dURyQkNGUF9ERmhsam1VYXo0dnlmcExTT2Vfa0RnX2JVR3YzT1dXWHhDbm41UUdQZmFkN2RJX0UxOE96TzdVQlR3V2h5UmM2VFQwVTFEcF9EcVpnaXMtV2NFc00xVlh1ZmJIdWIxaW80VFAzaWs?oc=5",
+      "title": "玉川徹氏 生のちいかわに大興奮「可愛い！」 「どうしても会いたくて」プレゼンター志願 - スポニチ Sponichi Annex",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNzRhNUlKb2lUTHdXekZ5dG10aGdVSU9TbW1GOTQ3eE42cXc5ZGt3a3p3M3NxTEh3VzFEaVdJVko5MmhFdTNkUjFKS0hZOGNfME9mT1ktbE9rUWoyMmp0dlJGS3JYMVRmdUpSZ0xMeDIxV1J5eEVVWjVmaFMyR3FhRkZCd1ZRaHJNMjVXY1NndlZRQVJNYUE?oc=5",
+      "source": "スポニチ Sponichi Annex",
+      "snippet": "玉川徹氏 生のちいかわに大興奮「可愛い！」 「どうしても会いたくて」プレゼンター志願 スポニチ Sponichi Annex",
+      "summary": "玉川徹氏 生のちいかわに大興奮「可愛い！」 「どうしても会いたくて」プレゼンター志願 スポニチ Sponichi Annex",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-09T16:00:00+09:00",
+      "published_display": "2026-12-09 16:00 JST"
+    },
+    {
+      "title": "ちいかわが授賞式会場に登場！ ハチワレと降壇順を譲り合う うさぎはターン披露 - ｄメニューニュース",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRW12YUtKYmRVbjRwTTRoYW4xeFJLRWIyRzl2WTREQ0pWaGRPVFhLa2c2TmRUbWg2YU9ZcG5pMkpWbFNSX3M5Ujd1S1hZUWFFWmJtVXhKZGVRZzZ2aFg3amI1MWdsY2Q4Ymh1eHZRaVhjZW5ma3NKa19QazZVUXdIVzhHQW9EbHJWalVGTXB0UHBSUWlTMmJEY2VYZEZrb1nSAaQBQVVfeXFMTWlMeXp6OFF4dW53bDFjdXE5N09GVHRiYlliM0MyOW54a0lxcDE5WEd6b093S1N6STFQd3JMSW5rWVdySkYwX000MWtkdjBYZ2x5SUE2YlhzTEhCakZhM2F1Z2k0dG53Z3ZTd0lqenRYZG1xR1dGdDZtenJKNG9DdnZ3WTVaajl2Rm1nSHhfT1hJakxjYzBmREM1MnY0OW1teXZuRDI?oc=5",
+      "source": "ｄメニューニュース",
+      "snippet": "ちいかわが授賞式会場に登場！ ハチワレと降壇順を譲り合う うさぎはターン披露 ｄメニューニュース",
+      "summary": "ちいかわが授賞式会場に登場！ ハチワレと降壇順を譲り合う うさぎはターン披露 ｄメニューニュース",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-09T16:00:00+09:00",
+      "published_display": "2026-12-09 16:00 JST"
+    },
+    {
+      "title": "玉川徹氏 生のちいかわに大興奮「可愛い！」 「どうしても会いたくて」プレゼンター志願 - ｄメニューニュース",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMlRIbHVlSE92TVB3UnNUNDlVcmJuWDFBaHJ6enF4REw0UXZpdjJCdU1GY1FuRXpZSlpmRjg4WVpzaHUxVXJpR2JtdkN5S0lvUUtkZ2s5YnJDR0d3b0Vfd3dDUzRlRS1kemw5Ri1vcnFpOGxzQmlRSkJ0ZjgzLXNhSmtvNjVfc29lQm1mV0Myb1gteW5raW9v0gGcAUFVX3lxTE1tU0xlVzdNUUhvNFNKczNtZXA4YXpQM0NCTlg0Zktkdmt4azVKODU0Nk1Wc0lXWHBabWJ2Y091SmNJNWkyTFFDS3Nib01aemVwaVlsZndwMUl4OHI1R1VtRk5ER2tseWZtTDlnZzhKdTVHY3ZKR3pOejVraVQxYmdDV3NKaW1RLWxWckNjUkdSeDlTSExkOHVRTTN5bw?oc=5",
+      "source": "ｄメニューニュース",
+      "snippet": "玉川徹氏 生のちいかわに大興奮「可愛い！」 「どうしても会いたくて」プレゼンター志願 ｄメニューニュース",
+      "summary": "玉川徹氏 生のちいかわに大興奮「可愛い！」 「どうしても会いたくて」プレゼンター志願 ｄメニューニュース",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-09T16:00:00+09:00",
+      "published_display": "2026-12-09 16:00 JST"
+    },
+    {
+      "title": "【ヤフコメで話題】「ちいかわの映画・グッズ人気が際立つ」「既存IPに頼らない独自企画の成功」 - ちいかわ現象と今後の展開に注目 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4c05RaFRvQ18teFV2WThTN0Vfbk1rNFBoeE5xcDBwc2JOYzYzWTVzd1dYdlByRzR6aHBpWWR3LVBzY3lnbGVCa192RjgtSTdueWI0MWZlNHBHdEx1TTBtVXlldzRVRUg0Rk9KczBNZjRSVHZReVd6MnI4SGtIbk0?oc=5",
       "source": "Yahoo!ニュース",
-      "snippet": "「ちいかわぽけっと」公式グッズ第5弾が12月19日発売 白雪姫＆サーカスモチーフの新商品が登場（リアルサウンド） Yahoo!ニュース",
-      "summary": "「ちいかわぽけっと」公式グッズ第5弾が12月19日発売 白雪姫＆サーカスモチーフの新商品が登場（リアルサウンド） Yahoo!ニュース",
+      "snippet": "【ヤフコメで話題】「ちいかわの映画・グッズ人気が際立つ」「既存IPに頼らない独自企画の成功」 - ちいかわ現象と今後の展開に注目 Yahoo!ニュース",
+      "summary": "【ヤフコメで話題】「ちいかわの映画・グッズ人気が際立つ」「既存IPに頼らない独自企画の成功」 - ちいかわ現象と今後の展開に注目 Yahoo!ニュース",
       "category_key": "goods",
       "category_label": "グッズ",
-      "published_at": "2026-12-08T21:02:06+09:00",
-      "published_display": "2026-12-08 21:02 JST"
+      "published_at": "2026-12-09T15:28:35+09:00",
+      "published_display": "2026-12-09 15:28 JST"
     },
     {
-      "title": "緊迫感ゼロのほっこり食事シーン！ゴブリンが運んだ意外な豪華ランチに反響「ちいかわ」191話（ABEMA TIMES） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zRDlFU1YtUnNUUDR2M0JmdFhEamFWYzk1QjJCZnB0bGZMNE5adlo1TFZLNGtHWmVpMXVLb3BHdDFIZjFseVZZeDVmM1R6TjhFZDR0WGRGS2JmNXVBVmxqUUVCbzluNU0tNFdGOWgtM1h5SzRaU2xiVVR4WDdRYzg?oc=5",
+      "title": "【ちいかわパーク】ちいかわ、ハチワレ、うさぎ、モモンガに加え、くりまんじゅう、ラッコ、シーサー、古本屋が新登場する特別グリーティングが12月26日より開催 - ファミ通",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84YkNaU2RVSS04TW9sYldvXzA4a2pydFo4NlRocUUtUk5xdjktSkIzZ3lfUVdNSDk5eEk4ZDBMYjNKRnNES3VyOHJWZ3lGa3dlZmZUUnBoYw?oc=5",
+      "source": "ファミ通",
+      "snippet": "【ちいかわパーク】ちいかわ、ハチワレ、うさぎ、モモンガに加え、くりまんじゅう、ラッコ、シーサー、古本屋が新登場する特別グリーティングが12月26日より開催 ファミ通",
+      "summary": "【ちいかわパーク】ちいかわ、ハチワレ、うさぎ、モモンガに加え、くりまんじゅう、ラッコ、シーサー、古本屋が新登場する特別グリーティングが12月26日より開催 ファミ通",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-09T15:25:00+09:00",
+      "published_display": "2026-12-09 15:25 JST"
+    },
+    {
+      "title": "【セブン】見つけたら買い「ちいかわ」コラボの中華まん、ごまあん・チーズカレー・ピザの3色を食べ比べ！（LASISA） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JUXQyTjdQai1wT3VuYjdkQVoyUHI5RUF5TUVHMi1tTGVkNm4tYkw3blFVRUdSM214MktjWkdSVmxzMWpfY1JvMDgxQWo5SzB1MmlhYmV0MVBzb3VNcGdpSnRqT3VCQU00Q0xvaS1iMzIxWWtPbVlQTnJCWDJjVk0?oc=5",
       "source": "Yahoo!ニュース",
-      "snippet": "緊迫感ゼロのほっこり食事シーン！ゴブリンが運んだ意外な豪華ランチに反響「ちいかわ」191話（ABEMA TIMES） Yahoo!ニュース",
-      "summary": "緊迫感ゼロのほっこり食事シーン！ゴブリンが運んだ意外な豪華ランチに反響「ちいかわ」191話（ABEMA TIMES） Yahoo!ニュース",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-08T20:48:15+09:00",
-      "published_display": "2026-12-08 20:48 JST"
+      "snippet": "【セブン】見つけたら買い「ちいかわ」コラボの中華まん、ごまあん・チーズカレー・ピザの3色を食べ比べ！（LASISA） Yahoo!ニュース",
+      "summary": "【セブン】見つけたら買い「ちいかわ」コラボの中華まん、ごまあん・チーズカレー・ピザの3色を食べ比べ！（LASISA） Yahoo!ニュース",
+      "category_key": "collab",
+      "category_label": "コラボ",
+      "published_at": "2026-12-09T15:15:00+09:00",
+      "published_display": "2026-12-09 15:15 JST"
     },
     {
-      "title": "緊迫感ゼロのほっこり食事シーン！ゴブリンが運んだ意外な豪華ランチに反響「ちいかわ」191話 - ABEMA TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FQWJoeTdIU1NtRkllVFprZmtTQ0lXMmhXd3otVFFFYUJxeGpkLWFUMzNGY1pkTVRPeGlfQ01YaFMtckFtS3ZjQkdpZk8xeS1yOHpaaw?oc=5",
-      "source": "ABEMA TIMES",
-      "snippet": "緊迫感ゼロのほっこり食事シーン！ゴブリンが運んだ意外な豪華ランチに反響「ちいかわ」191話 ABEMA TIMES",
-      "summary": "緊迫感ゼロのほっこり食事シーン！ゴブリンが運んだ意外な豪華ランチに反響「ちいかわ」191話 ABEMA TIMES",
+      "title": "ちいかわパークのグリーティング くりまんじゅう、ラッコ、シーサー、古本屋が仲間入り - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mSUcxZ2ZVSXU1eElTMTdGRmQxaW9OZDlSbnprNGR3d3JrTGNLR2hpNEZ0WlFDV3JOWDl3ZW94YXpWdXduYnY4dWxDMWg?oc=5",
+      "source": "ナタリー",
+      "snippet": "ちいかわパークのグリーティング くりまんじゅう、ラッコ、シーサー、古本屋が仲間入り ナタリー",
+      "summary": "ちいかわパークのグリーティング くりまんじゅう、ラッコ、シーサー、古本屋が仲間入り ナタリー",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2026-12-08T20:47:00+09:00",
-      "published_display": "2026-12-08 20:47 JST"
+      "published_at": "2026-12-09T14:54:00+09:00",
+      "published_display": "2026-12-09 14:54 JST"
     },
     {
-      "title": "『ちいかわぽけっと』公式グッズ第5弾が12月19日発売、全国5都市でPOP UP STORE開催 - マイナビニュース",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sYWJLZVdwQ1ZHejI2TjNwNnoxajZNQlN4V3lDUkd4RnlHaG53cldhSzJIaFRuWWw3UXRicGtvSXdnNVZob1NHNnhPS0FETGdVdjZaZFpCRkpJSmp4?oc=5",
-      "source": "マイナビニュース",
-      "snippet": "『ちいかわぽけっと』公式グッズ第5弾が12月19日発売、全国5都市でPOP UP STORE開催 マイナビニュース",
-      "summary": "『ちいかわぽけっと』公式グッズ第5弾が12月19日発売、全国5都市でPOP UP STORE開催 マイナビニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-08T18:43:09+09:00",
-      "published_display": "2026-12-08 18:43 JST"
+      "title": "ちいかわパークのグリーティングエリアに新キャラ登場、8キャラクターが入れ替わりで - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9pWjBaMHJrczNiOHhzWng2bGRMa3BLQmJsRFdPU1VPa1BxTTRJWnlDOVRuYnhWdlZwcTZQcENxUkM2V21QeDFCU1NSYUU?oc=5",
+      "source": "ナタリー",
+      "snippet": "ちいかわパークのグリーティングエリアに新キャラ登場、8キャラクターが入れ替わりで ナタリー",
+      "summary": "ちいかわパークのグリーティングエリアに新キャラ登場、8キャラクターが入れ替わりで ナタリー",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-09T13:45:00+09:00",
+      "published_display": "2026-12-09 13:45 JST"
     }
   ]
 }
