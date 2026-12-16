@@ -1,8 +1,8 @@
 {
   "site_title": "ちいかわぽけっと",
   "query": "ちいかわ",
-  "generated_at": "2026-12-14T11:48:14.460668+09:00",
-  "generated_at_jst": "2026-12-14 11:48 JST",
+  "generated_at": "2026-12-16T14:20:09.905413+09:00",
+  "generated_at_jst": "2026-12-16 14:20 JST",
   "update_interval_hours": 12,
   "sources": [
     {
@@ -14,166 +14,160 @@
     {
       "key": "goods",
       "label": "グッズ",
-      "count": 5,
+      "count": 2,
       "icon": "🎀"
     },
     {
       "key": "collab",
       "label": "コラボ",
-      "count": 2,
+      "count": 1,
       "icon": "🍰"
     },
     {
       "key": "anime",
       "label": "アニメ・映画",
-      "count": 1,
+      "count": 5,
       "icon": "🎬"
-    },
-    {
-      "key": "event",
-      "label": "イベント",
-      "count": 1,
-      "icon": "🌟"
     },
     {
       "key": "other",
       "label": "そのほか",
-      "count": 3,
+      "count": 4,
       "icon": "🌱"
     }
   ],
   "items": [
     {
-      "title": "ちいかわ・アンパンマン・サンリオのひなあられ 栗山米菓が12月14日発売 - にいがた経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE41OWczQ0lDaE1xYi1vUWNVdWotdkdfZUYxSUVrQ2V4TE1UbjMtc19vbzRaM3h0b3lZTHJBeTFlc0tlV1Az?oc=5",
-      "source": "にいがた経済新聞",
-      "snippet": "ちいかわ・アンパンマン・サンリオのひなあられ 栗山米菓が12月14日発売 にいがた経済新聞",
-      "summary": "ちいかわ・アンパンマン・サンリオのひなあられ 栗山米菓が12月14日発売 にいがた経済新聞",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-14T11:32:24+09:00",
-      "published_display": "2026-12-14 11:32 JST"
-    },
-    {
-      "title": "マクドナルド「鬼滅の刃」3980円で抽選販売 ちいかわ・ポケモン騒動との違い - coki",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wWEdNZDRaSEdtYy1VSGV6Y3RyVHFUSUw2REI4U3NoY0RhU0l6eFduZVUzLXlONjF4YzhqQ082YXRhUU0zZ0dNZ3pldnltOXc?oc=5",
-      "source": "coki",
-      "snippet": "マクドナルド「鬼滅の刃」3980円で抽選販売 ちいかわ・ポケモン騒動との違い coki",
-      "summary": "マクドナルド「鬼滅の刃」3980円で抽選販売 ちいかわ・ポケモン騒動との違い coki",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-14T11:15:46+09:00",
-      "published_display": "2026-12-14 11:15 JST"
-    },
-    {
-      "title": "「一推しはうさぎ」横山ルリカ、ちいかわアフタヌーンティーを満喫「ちいかわクリスマス、めっちゃ可愛いですね」 - au Webポータル",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93cjk4RDBLSkxmMjJ0MWcxcVFBNlFTODlKV2wxMm9NR3cyNk5NOUtCZTVVSFhTMzc0NGJ4WDB4cjMwQndpcHlIRTB6TFNlRTNBdlNNU3ptZFZWTTd1NzdON1V1LUplSFJSaWhFT1Fn?oc=5",
-      "source": "au Webポータル",
-      "snippet": "「一推しはうさぎ」横山ルリカ、ちいかわアフタヌーンティーを満喫「ちいかわクリスマス、めっちゃ可愛いですね」 au Webポータル",
-      "summary": "「一推しはうさぎ」横山ルリカ、ちいかわアフタヌーンティーを満喫「ちいかわクリスマス、めっちゃ可愛いですね」 au Webポータル",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-14T10:45:00+09:00",
-      "published_display": "2026-12-14 10:45 JST"
-    },
-    {
-      "title": "「一推しはうさぎ」横山ルリカ、ちいかわアフタヌーンティーを満喫「ちいかわクリスマス、めっちゃ可愛いですね」 - ｄメニューニュース",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUGFqVTBpWWRlVENFYjE2czNsR1J4WUNPT29IV2xTdFpxNEFheGE5MklWT1NwREpWWUVyb3R1ZVM0bnFkS3JxNm9uRlFrdGd1dElHWTNQOU9SNGlEOWMxMy16Q1FHcHZuWkhJaU12NnRfWUEtcmNrSzB5MHhoVk9WSl9vWTZxWUlhT1RpbFB1YWl2VUJXVkZZTUJjU2pIYmc1bmtxbjdES3dKN1FqTVhhVGZscGktaElQNHpzUU84TUtEdDEzenpEQ3J3Y1EybFFmaUxoSFZaMldXZWs2ZzA3NTFNWdIBkwFBVV95cUxQXzg5Z29SN2ItdURRcVNlZExPeTZIaUE1dUUybWJzeFNoc1pwXy03ZjZQc1cyTU5vMUxKUjN0dkV4MFhsTU9HU0M0eG55elZBOFdRWkxtNFFjc2lGV0xWRFFMT19YeW10cjlEejBfX081UEJFdHFKQzBHVWlseFo2bFJ3MlVjUUZMQnRUMF8ySG5Mc0k?oc=5",
-      "source": "ｄメニューニュース",
-      "snippet": "「一推しはうさぎ」横山ルリカ、ちいかわアフタヌーンティーを満喫「ちいかわクリスマス、めっちゃ可愛いですね」 ｄメニューニュース",
-      "summary": "「一推しはうさぎ」横山ルリカ、ちいかわアフタヌーンティーを満喫「ちいかわクリスマス、めっちゃ可愛いですね」 ｄメニューニュース",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-14T10:45:00+09:00",
-      "published_display": "2026-12-14 10:45 JST"
-    },
-    {
-      "title": "エバーランド 「ちいかわ」とコラボイベント - 聯合ニュース",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mWVNXU0gwc1M2YUNZMXpfaS1oM2J0eEJDRkt0SWxZT1pfY2FFX2MxSUprUFJXbmJoMkdmMkdXSnVOc09rMjJxcG1TZEpwSkk4WWtVUHdzdXFrZXREMFlITGZTQVZfUWhVRkFQY21hSmx3SzU1M0E?oc=5",
-      "source": "聯合ニュース",
-      "snippet": "エバーランド 「ちいかわ」とコラボイベント 聯合ニュース",
-      "summary": "エバーランド 「ちいかわ」とコラボイベント 聯合ニュース",
+      "title": "【ちいかわ×セブン‐イレブン】コラボ恵方巻や豪華海鮮恵方巻などが登場 - 食品産業新聞社ニュースWEB",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VMXJyWDJtTzdtYWRFVHJSWUJrOHlKa1BLMF92RjgyQUd0UTdLRGpHb1FqdVl0R3h6aDVGWk9hR2pYVFM1WWdoVmQ1QjFLTGR3S2RoMzdB?oc=5",
+      "source": "食品産業新聞社ニュースWEB",
+      "snippet": "【ちいかわ×セブン‐イレブン】コラボ恵方巻や豪華海鮮恵方巻などが登場 食品産業新聞社ニュースWEB",
+      "summary": "【ちいかわ×セブン‐イレブン】コラボ恵方巻や豪華海鮮恵方巻などが登場 食品産業新聞社ニュースWEB",
       "category_key": "collab",
       "category_label": "コラボ",
-      "published_at": "2026-12-14T10:06:54+09:00",
-      "published_display": "2026-12-14 10:06 JST"
+      "published_at": "2026-12-16T14:15:00+09:00",
+      "published_display": "2026-12-16 14:15 JST"
     },
     {
-      "title": "12月21日(月)オープン！「ちいかわもぐもぐ本舗 鎌倉店」限定おみやげ菓子や雑貨、アパレルグッズのご紹介 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmRTM2elcwbzR3MkhySmxDWXlnbDdxbXJwb1dya19YQnJnN0Y3TzIyUzRCUDEzVENKTkg1N0hFU3QwRjRCNVIyS2VBMkZCbW9Cd1dzeFE3T3QtaWRsek5lMWljczhwUFFycXc?oc=5",
-      "source": "PR TIMES",
-      "snippet": "12月21日(月)オープン！「ちいかわもぐもぐ本舗 鎌倉店」限定おみやげ菓子や雑貨、アパレルグッズのご紹介 PR TIMES",
-      "summary": "12月21日(月)オープン！「ちいかわもぐもぐ本舗 鎌倉店」限定おみやげ菓子や雑貨、アパレルグッズのご紹介 PR TIMES",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-14T10:00:02+09:00",
-      "published_display": "2026-12-14 10:00 JST"
+      "title": "【ちいかわ経済圏・体験ビジネス編】入場券完売が示す新たな商機 「ちいかわ」に集まる上場企業 - kabu-ir.com",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10MDIwYndDOXVDWWw5ZXF2UjJ5d0hSSDd5UWN6WnEzUGRMR3U1V0VoX09mUXM5Ql9OenE5YldDandKZnVFa0VmTzJJNVp6QThMdGduSA?oc=5",
+      "source": "kabu-ir.com",
+      "snippet": "【ちいかわ経済圏・体験ビジネス編】入場券完売が示す新たな商機 「ちいかわ」に集まる上場企業 kabu-ir.com",
+      "summary": "【ちいかわ経済圏・体験ビジネス編】入場券完売が示す新たな商機 「ちいかわ」に集まる上場企業 kabu-ir.com",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-16T14:00:00+09:00",
+      "published_display": "2026-12-16 14:00 JST"
     },
     {
-      "title": "くら寿司、今期純利益は73％減の5億円予想。前期は「ちいかわ」コラボ中止で特損4.5億円、配当15円は維持 - ハフポスト",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxZkljZUtHcGVjTHJPSkFMUHZaR29BVHdJcmJuSWZHTVVFRjNwenBZZjNkb0oyYWhoTGJPWl80RXUtbXdRZDBST1VValdDLU14aV9MQTFUSzRjVWZadGdoQVpQWWhnWEFZTjh2RTN0XzdldldwZGFsQw?oc=5",
-      "source": "ハフポスト",
-      "snippet": "くら寿司、今期純利益は73％減の5億円予想。前期は「ちいかわ」コラボ中止で特損4.5億円、配当15円は維持 ハフポスト",
-      "summary": "くら寿司、今期純利益は73％減の5億円予想。前期は「ちいかわ」コラボ中止で特損4.5億円、配当15円は維持 ハフポスト",
-      "category_key": "collab",
-      "category_label": "コラボ",
-      "published_at": "2026-12-14T09:51:49+09:00",
-      "published_display": "2026-12-14 09:51 JST"
+      "title": "ちいかわ＆ハチワレ＆うさぎが揃って授賞式登場！うさぎがなぜか2人に距離を置かれる 『第39回小学館DIME トレンド大賞』発表・贈賞式（オリコン） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWY0NIWUtiM1lnVVdZcWJ0N0prZGxRWlU3ZkM0YnpBQXFuaW42R0xjaUZlREFRVHQ3UVpHMEozdnRVWGdUTm1zZHphZG5xRVU2S1hJNHB2bUllUUFxRWFnNFpLYUZZS1VxLVdPT01CTWltbTJhVGlSN0ZuWXZ4UGc?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "ちいかわ＆ハチワレ＆うさぎが揃って授賞式登場！うさぎがなぜか2人に距離を置かれる 『第39回小学館DIME トレンド大賞』発表・贈賞式（オリコン） Yahoo!ニュース",
+      "summary": "ちいかわ＆ハチワレ＆うさぎが揃って授賞式登場！うさぎがなぜか2人に距離を置かれる 『第39回小学館DIME トレンド大賞』発表・贈賞式（オリコン） Yahoo!ニュース",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-16T13:56:41+09:00",
+      "published_display": "2026-12-16 13:56 JST"
     },
     {
-      "title": "「ちいかわ」バレンタインがまぐちポーチが可愛い過ぎる！ハート＆リボンを身に着けたハチワレたち全9種の新作プライズ - インサイド",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LN3JQU2hPcGVMYlE4QlhIcE1MZTdzSm8wRDdJSVY3Y3gzc0g5WGxLRGp6YUttbXh0TFFFZEw0djJZd1BVVXktUVhpSk5RYm9IMWoxbVNyaEhZLXBQMVJHODVTMjdGam5sOHc?oc=5",
-      "source": "インサイド",
-      "snippet": "「ちいかわ」バレンタインがまぐちポーチが可愛い過ぎる！ハート＆リボンを身に着けたハチワレたち全9種の新作プライズ インサイド",
-      "summary": "「ちいかわ」バレンタインがまぐちポーチが可愛い過ぎる！ハート＆リボンを身に着けたハチワレたち全9種の新作プライズ インサイド",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-14T09:50:02+09:00",
-      "published_display": "2026-12-14 09:50 JST"
-    },
-    {
-      "title": "【奈良市】今年もやってくる！ 大人気「ちいかわ」の期間限定ショップが12月18日から1月4日までにオープンします！近鉄百貨店 奈良店にて - 号外NET 奈良市",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qZU5mY2NtMG1yZFhSY2RzeUNyUGhKc0ZfRE1UdlItX3NKTDlsRXNqdkpXUGpwdGlvVzNGcmE2bjRnT3RYcE9nWjJRQXZmUXdtSnF3V0N6TVcwTjQ?oc=5",
-      "source": "号外NET 奈良市",
-      "snippet": "【奈良市】今年もやってくる！ 大人気「ちいかわ」の期間限定ショップが12月18日から1月4日までにオープンします！近鉄百貨店 奈良店にて 号外NET 奈良市",
-      "summary": "【奈良市】今年もやってくる！ 大人気「ちいかわ」の期間限定ショップが12月18日から1月4日までにオープンします！近鉄百貨店 奈良店にて 号外NET 奈良市",
-      "category_key": "event",
-      "category_label": "イベント",
-      "published_at": "2026-12-14T08:46:40+09:00",
-      "published_display": "2026-12-14 08:46 JST"
-    },
-    {
-      "title": "粧美堂からちいかわの新作雑貨が発売！ミルキーカラーのファーがかわいい全4アイテムをチェック - ｄメニューニュース",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CdndSOVFrQWlTcDdzb28xNFhtNWFvN0VqdlU2X0tJMHp6b2VsRjlqaGhBWW1yYnFpQy1fMllwZTRyeHdpUG5mWkt2aE83b0dwNVRMSVRHSjBaRTN0a2VKdUNzczdmQjN6T28wSEhfbVlaQUpURjZF0gF8QVVfeXFMT2d3ZVBxR2hlUktVMFE3V3E2YjItMWVEa2hMX3pwTTVnUWwyOXNpXzA3U0lGa2xUa2VpdTlScWpxb2JkQThRY3FyS19LQXc3aFZhbHNjOUVtRU1PSnZ3eVBiNGY1M3hZakpmOThXRWgtVENPQmI0dGhoWjFLZA?oc=5",
-      "source": "ｄメニューニュース",
-      "snippet": "粧美堂からちいかわの新作雑貨が発売！ミルキーカラーのファーがかわいい全4アイテムをチェック ｄメニューニュース",
-      "summary": "粧美堂からちいかわの新作雑貨が発売！ミルキーカラーのファーがかわいい全4アイテムをチェック ｄメニューニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-14T08:06:39+09:00",
-      "published_display": "2026-12-14 08:06 JST"
-    },
-    {
-      "title": "粧美堂からちいかわの新作雑貨が発売！ミルキーカラーのファーがかわいい全4アイテムをチェック - 千葉テレビ放送株式会社",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RMXpHSWk3UG5NNTNsdk9LeTlYMlJyUHJldnlXTXdjU2FId3RyTXltS1lqejg0QmgzbDE2dUdGcG1HQUt6Zjd2RDdqNDVXalhQRkFnVVR0NllsaEdxWjhJ?oc=5",
-      "source": "千葉テレビ放送株式会社",
-      "snippet": "粧美堂からちいかわの新作雑貨が発売！ミルキーカラーのファーがかわいい全4アイテムをチェック 千葉テレビ放送株式会社",
-      "summary": "粧美堂からちいかわの新作雑貨が発売！ミルキーカラーのファーがかわいい全4アイテムをチェック 千葉テレビ放送株式会社",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-14T08:06:33+09:00",
-      "published_display": "2026-12-14 08:06 JST"
-    },
-    {
-      "title": "『ちいかわ』ナガノ氏が描くこち亀／デジモン新プロジェクト始動【12／13よく読まれたアニメ＆ゲームニュース】 - オリコンニュース",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpWEF3dG5CbXpTQllwYmNEM0hyOWdYdGN3RGVLR0psMmNNelVXNnRjODU1bC1CRnF3N3hRN083TGZ3NFpBWFVHOHV0Wl9Nd2t3bjlVbFFacUwwdVdPNkJrQXI4MFVla2FGYkE?oc=5",
-      "source": "オリコンニュース",
-      "snippet": "『ちいかわ』ナガノ氏が描くこち亀／デジモン新プロジェクト始動【12／13よく読まれたアニメ＆ゲームニュース】 オリコンニュース",
-      "summary": "『ちいかわ』ナガノ氏が描くこち亀／デジモン新プロジェクト始動【12／13よく読まれたアニメ＆ゲームニュース】 オリコンニュース",
+      "title": "映画『ちいかわ』北米公開が決定 英語吹替版も制作、2027年4月に上映 - KAI-YOU",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hQmg0ZlI3SEl4UGdRNTV0UzdxNzJiX3JMdThVNEZfTi1QbTNXdXRfaUpoQzFPb3VoaXVaTkNSbDJoREJjcTR2Vw?oc=5",
+      "source": "KAI-YOU",
+      "snippet": "映画『ちいかわ』北米公開が決定 英語吹替版も制作、2027年4月に上映 KAI-YOU",
+      "summary": "映画『ちいかわ』北米公開が決定 英語吹替版も制作、2027年4月に上映 KAI-YOU",
       "category_key": "anime",
       "category_label": "アニメ・映画",
-      "published_at": "2026-12-14T07:50:00+09:00",
-      "published_display": "2026-12-14 07:50 JST"
+      "published_at": "2026-12-16T13:34:00+09:00",
+      "published_display": "2026-12-16 13:34 JST"
+    },
+    {
+      "title": "【 山下美月 】 「ちいかわクリスマスマーケット」当選に喜び 初エッセイ本出版のサプライズ祝福やイルミネーションなど冬満喫ショット公開 - TBS NEWS DIG",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9abjYxeERhSEcxYnQ5eWZiTl84QWY5Z1E3VHc4Y3h3SlRxVlR3TE1zam5ISk5QaXd3bFBvRGh1NFByV1RkMHBlelhXWkVYMklEbFhYQ1Q0dw?oc=5",
+      "source": "TBS NEWS DIG",
+      "snippet": "【 山下美月 】 「ちいかわクリスマスマーケット」当選に喜び 初エッセイ本出版のサプライズ祝福やイルミネーションなど冬満喫ショット公開 TBS NEWS DIG",
+      "summary": "【 山下美月 】 「ちいかわクリスマスマーケット」当選に喜び 初エッセイ本出版のサプライズ祝福やイルミネーションなど冬満喫ショット公開 TBS NEWS DIG",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-16T13:07:00+09:00",
+      "published_display": "2026-12-16 13:07 JST"
+    },
+    {
+      "title": "『ちいかわ』ナガノさん新映画特典イラスト、ハチワレの“猫らしさ”が話題「ネコでは無いはず」「もしかしてネコ」議論沸騰！ - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lZGlnb085cV9FNmUtd1B0V0JSU1Nhdk4zajJtWjhKYk54akUyOG8ydFMwX0RUTkV3SXhPNGF3NGRXS1p3cmNiLVRZd001UHByeFI1czI3QlZGMVdub0EyVmh1LTlnWE10VEs5V0pfV1pwZG83VDRocHdjVVF6U0k?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "『ちいかわ』ナガノさん新映画特典イラスト、ハチワレの“猫らしさ”が話題「ネコでは無いはず」「もしかしてネコ」議論沸騰！ Yahoo!ニュース",
+      "summary": "『ちいかわ』ナガノさん新映画特典イラスト、ハチワレの“猫らしさ”が話題「ネコでは無いはず」「もしかしてネコ」議論沸騰！ Yahoo!ニュース",
+      "category_key": "anime",
+      "category_label": "アニメ・映画",
+      "published_at": "2026-12-16T13:01:08+09:00",
+      "published_display": "2026-12-16 13:01 JST"
+    },
+    {
+      "title": "『ちいかわ』ナガノさん新映画特典イラスト、ハチワレの“猫らしさ”が話題「ネコでは無いはず」「もしかしてネコ」議論沸騰！ - ｄメニューニュース",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRThwQTZ4T25Dc2lMeFEzWnk2M1J4VTQzdkEyd0FXTnJDcllFZXhLNFNmblRHa2hBeUhKUlNSWHNoWVpQN2xNaDRjT3N2ZTVpbk84MEVic3kwZk5PLTJRRTFpRUU3d0ZMYWFhM08teWN6eWZxTm1aTV94SjJzNFI3SGFleE1ySjlheHNaMjAxT2VqYXJpNEJkRXRCWmZ4TlpO0gGmAUFVX3lxTE5fcW56clV3OEpISVN1d1l4VEpEUGZIOUc0R3ZiZzZYMUxfYkhKdFpIb0U4a2lBN1JCVkNTaThPV3RfSGI4dWJWM2NGdWREVlhfMjdSVUUwVWYwbE9FdkJkTTN1UmNRYlpHWXRjWWxhWG1LZnFEZHJfQUtXSF8xSVo1LU05WGVJX2JuY3BHVzR2b1dwWGE1bzNHV1hqM2hIbDBNdzNKN0E?oc=5",
+      "source": "ｄメニューニュース",
+      "snippet": "『ちいかわ』ナガノさん新映画特典イラスト、ハチワレの“猫らしさ”が話題「ネコでは無いはず」「もしかしてネコ」議論沸騰！ ｄメニューニュース",
+      "summary": "『ちいかわ』ナガノさん新映画特典イラスト、ハチワレの“猫らしさ”が話題「ネコでは無いはず」「もしかしてネコ」議論沸騰！ ｄメニューニュース",
+      "category_key": "anime",
+      "category_label": "アニメ・映画",
+      "published_at": "2026-12-16T12:46:00+09:00",
+      "published_display": "2026-12-16 12:46 JST"
+    },
+    {
+      "title": "「猫じゃん」「この角度初めて見た」『映画ちいかわ』なんかすごいハチワレのイラスト公開! 第12弾特典「ヒミツにしようなんて許さライト」登場 - マイナビニュース",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JVVZNUndaYllIVm9xWW9ZcE95cGxEY0hCb0RqcnBfeUNzajZiOTk2bWItelZGcS1MU2ZPNTNoZlVVV3E5TmpYMmlIWndhaURhZWdBZGN2MTBMY1Nr?oc=5",
+      "source": "マイナビニュース",
+      "snippet": "「猫じゃん」「この角度初めて見た」『映画ちいかわ』なんかすごいハチワレのイラスト公開! 第12弾特典「ヒミツにしようなんて許さライト」登場 マイナビニュース",
+      "summary": "「猫じゃん」「この角度初めて見た」『映画ちいかわ』なんかすごいハチワレのイラスト公開! 第12弾特典「ヒミツにしようなんて許さライト」登場 マイナビニュース",
+      "category_key": "anime",
+      "category_label": "アニメ・映画",
+      "published_at": "2026-12-16T12:27:24+09:00",
+      "published_display": "2026-12-16 12:27 JST"
+    },
+    {
+      "title": "マック×鬼滅の刃＆ミスド福袋＆ちいかわグッズも！2026年12月後半トレンド - いこーよニュース",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1M1FoYnhtRk5BbEtDQy1Gd2dBbDdXUkticzFlTG1QTm1hWlJrOVhFR1dNZkxaNDltTkN6V2NTZkhHYjRuOVZpVGhTQ1o5bjNXaVE?oc=5",
+      "source": "いこーよニュース",
+      "snippet": "マック×鬼滅の刃＆ミスド福袋＆ちいかわグッズも！2026年12月後半トレンド いこーよニュース",
+      "summary": "マック×鬼滅の刃＆ミスド福袋＆ちいかわグッズも！2026年12月後半トレンド いこーよニュース",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-16T12:01:22+09:00",
+      "published_display": "2026-12-16 12:01 JST"
+    },
+    {
+      "title": "「ちいかわ」ハチワレ、猫じゃないはずが…!? “ヒミツにしようなんて許さライト”の光を追いかけるイラスト公開で「ねこでは無い筈」「やっぱりねこじゃねーか！！！」とツッコミ続出（アニメ！アニメ！） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xanBnOWJMb0xaV2dhYW0zTUthODVjdDlwdGthc3hsOTVDd1hRVGktR2R1eFZsc1h0R2J5RmFYZ3hOQUk1TEV1MjZvTVQ0WDdmZHowMjlpYTRDbm04YkhrUEhRb3hSNVdwNmk0LVBGRVNaeTBzcFMtYTcxNmR5bE0?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "「ちいかわ」ハチワレ、猫じゃないはずが…!? “ヒミツにしようなんて許さライト”の光を追いかけるイラスト公開で「ねこでは無い筈」「やっぱりねこじゃねーか！！！」とツッコミ続出（アニメ！アニメ！） Yahoo!ニュース",
+      "summary": "「ちいかわ」ハチワレ、猫じゃないはずが…!? “ヒミツにしようなんて許さライト”の光を追いかけるイラスト公開で「ねこでは無い筈」「やっぱりねこじゃねーか！！！」とツッコミ続出（アニメ！アニメ！…",
+      "category_key": "anime",
+      "category_label": "アニメ・映画",
+      "published_at": "2026-12-16T12:01:13+09:00",
+      "published_display": "2026-12-16 12:01 JST"
+    },
+    {
+      "title": "『ちいかわ』ナガノ氏が描く『こち亀』大原部長の絵にネットざわつく「解像度高い（笑）」 - 毎日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xVURYNU44b0tmbUJJUU9wNVdJNGUzUUN6ZUNVeENzSzVkdjA5ejJBZTEzNEtKbnp5NTNsQ0o2dTMtYXJFMzRQUG1VbERSOS1kS2VYZnJOVFZ3QmpUM1B0RUY5T0lkUEpQ?oc=5",
+      "source": "毎日新聞",
+      "snippet": "『ちいかわ』ナガノ氏が描く『こち亀』大原部長の絵にネットざわつく「解像度高い（笑）」 毎日新聞",
+      "summary": "『ちいかわ』ナガノ氏が描く『こち亀』大原部長の絵にネットざわつく「解像度高い（笑）」 毎日新聞",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-16T11:50:00+09:00",
+      "published_display": "2026-12-16 11:50 JST"
+    },
+    {
+      "title": "『ちいかわ』ナガノ氏が描く『こち亀』大原部長の絵にネットざわつく「解像度高い（笑）」 - ｄメニューニュース",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTzNtT0F5Q1BfdEF4UkZlYjlrSmVpTUdjYmFSdExyQXZZTzc0V3ZMdU9BV052SDRTXzJFNl9jaVliVXdUcTJ2SXdBRlROMzlCSFh3ZDc5dERGdjVWb3JuOHY0X0o5cE9ZcXRyOGl0WVQtRUppd0pObDlpSDRfcHJoQnlhVjJVMGEwdXdlVnp6VzExUGRqUkI5WndrTGgzeXNtUkt2aWdlUEtSb1BsTk5hbFRoRWtiMDdHT3J0SC16NHFoRWFYNDdtajBGUUZGOGJFMmlXOXhn0gGGAUFVX3lxTE5vcjI1ekFCSDdTem5nR1NCNy1XWF9CX0RQd1VaSXpGMnViX2p4aHdxUXNyQ2hEVDNxR3hOSkNoajU3UHZybmxTSFFnMnplRG5lTXdfUnhZWFo2a3h3aFRHMXA3R2lEYy12UWNDdzI4Y3YxUWJoaUQ0VnpZaU13YVZUcTlJZkVB?oc=5",
+      "source": "ｄメニューニュース",
+      "snippet": "『ちいかわ』ナガノ氏が描く『こち亀』大原部長の絵にネットざわつく「解像度高い（笑）」 ｄメニューニュース",
+      "summary": "『ちいかわ』ナガノ氏が描く『こち亀』大原部長の絵にネットざわつく「解像度高い（笑）」 ｄメニューニュース",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-16T11:50:00+09:00",
+      "published_display": "2026-12-16 11:50 JST"
     }
   ]
 }
