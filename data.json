@@ -1,8 +1,8 @@
 {
   "site_title": "ちいかわぽけっと",
   "query": "ちいかわ",
-  "generated_at": "2026-12-17T12:45:00.866674+09:00",
-  "generated_at_jst": "2026-12-17 12:45 JST",
+  "generated_at": "2026-12-18T02:24:06.919369+09:00",
+  "generated_at_jst": "2026-12-18 02:24 JST",
   "update_interval_hours": 12,
   "sources": [
     {
@@ -14,160 +14,154 @@
     {
       "key": "goods",
       "label": "グッズ",
-      "count": 6,
+      "count": 5,
       "icon": "🎀"
     },
     {
-      "key": "collab",
-      "label": "コラボ",
-      "count": 1,
-      "icon": "🍰"
-    },
-    {
-      "key": "anime",
-      "label": "アニメ・映画",
-      "count": 1,
-      "icon": "🎬"
+      "key": "event",
+      "label": "イベント",
+      "count": 4,
+      "icon": "🌟"
     },
     {
       "key": "other",
       "label": "そのほか",
-      "count": 4,
+      "count": 3,
       "icon": "🌱"
     }
   ],
   "items": [
     {
-      "title": "惑星になった「ちいかわ」がインパクト抜群！ぬいとお出かけできるショルダーバッグと、 うさぎ(TIME) のTシャツが12月18日発売 - インサイド",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04NG9aeTF5OU0zdlZpdFdYY3NGYXg0bFg1TldKWUZNM0wybjRjZy1TbGNPSnk5YjJJQTNDbU1ySVgzOEUzRnVURjhCNV9mdGZUZWlMaUhVZ0g0N3h2bVQzQWFQSUZ3MHc?oc=5",
-      "source": "インサイド",
-      "snippet": "惑星になった「ちいかわ」がインパクト抜群！ぬいとお出かけできるショルダーバッグと、 うさぎ(TIME) のTシャツが12月18日発売 インサイド",
-      "summary": "惑星になった「ちいかわ」がインパクト抜群！ぬいとお出かけできるショルダーバッグと、 うさぎ(TIME) のTシャツが12月18日発売 インサイド",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-17T12:40:03+09:00",
-      "published_display": "2026-12-17 12:40 JST"
-    },
-    {
-      "title": "ついに東京駅でも買える！ 【ちいかわベーカリー mini】12/18大丸東京店に初出店。限定お顔パンセットや食パンが登場 - 朝日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wa0xMSVd5UkJfbnpUMVlfVHhrSXRQUF9DT0pNMGZJVHpGT2stb1pqaG11TmlrdDBBaGdzWmZBMXNhSjNZZE8zMS1kMDIzaVRYNTFmbG90cw?oc=5",
-      "source": "朝日新聞",
-      "snippet": "ついに東京駅でも買える！ 【ちいかわベーカリー mini】12/18大丸東京店に初出店。限定お顔パンセットや食パンが登場 朝日新聞",
-      "summary": "ついに東京駅でも買える！ 【ちいかわベーカリー mini】12/18大丸東京店に初出店。限定お顔パンセットや食パンが登場 朝日新聞",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-17T12:10:00+09:00",
-      "published_display": "2026-12-17 12:10 JST"
-    },
-    {
-      "title": "ちいかわのプラキット、初心者が作ってみた！ 名場面を再現できる「ちいかわと自転車」「ハチワレと自転車」制作レビュー - 推し楽",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uNFphM3lwbGdwWWU5V09lN3BLQ1dnRUF1cnE3bXJaRmdpOTg5a29mUmxWWHRJTzJLRkVtYlNiLVRRVlRDeWZUUTJtRk40anl1TjEyZ1JYdkxhTWNOYnFNNWltMWNhZ0c1VlJ5VlRGVnF6bWs?oc=5",
-      "source": "推し楽",
-      "snippet": "ちいかわのプラキット、初心者が作ってみた！ 名場面を再現できる「ちいかわと自転車」「ハチワレと自転車」制作レビュー 推し楽",
-      "summary": "ちいかわのプラキット、初心者が作ってみた！ 名場面を再現できる「ちいかわと自転車」「ハチワレと自転車」制作レビュー 推し楽",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-17T12:05:10+09:00",
-      "published_display": "2026-12-17 12:05 JST"
-    },
-    {
-      "title": "ちいかわのプラキット、初心者が作ってみた！ 名場面を再現できる「ちいかわと自転車」「ハチワレと自転車」制作レビュー - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zRXYwTE9ZVEZLV1FPWGNEcXluUzhqZVg0cTBwdnF1SkJudG5QT3g2UHc5UUhNM0oxRlowbHFCV2FzVExyNGo2VE0tWkl4X0N4Q0pzSW9CcVJCZDk5QVFObQ?oc=5",
-      "source": "Infoseek",
-      "snippet": "ちいかわのプラキット、初心者が作ってみた！ 名場面を再現できる「ちいかわと自転車」「ハチワレと自転車」制作レビュー Infoseek",
-      "summary": "ちいかわのプラキット、初心者が作ってみた！ 名場面を再現できる「ちいかわと自転車」「ハチワレと自転車」制作レビュー Infoseek",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-17T12:00:00+09:00",
-      "published_display": "2026-12-17 12:00 JST"
-    },
-    {
-      "title": "【ちいかわ】2970円の新作タオルハンカチが明日発売！「1枚で？」価格に驚く声も…一方「神！！」フェイラー勢歓喜（LASISA） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YWDQyNGVKeFB6RER4RDNuVk9WUF9XOWFNZUxFVXRYRnplTmpUN1BFYVFyOGxUSE1RNDhzSlY3aEU4ZWIyLW5rQ2pudk13T0hhdG1uZHc5eGRGSVl5Slp0ZHY3TklyTXI4M2pWVGRJNS1GcUhLRHc5SnZTWjAtbkU?oc=5",
+      "title": "「ちいかわクリニック」巾着ポーチがカプセルトイに！ペットボトルも入るBIGサイズ、ナースたちの「おだいじにね。」など全5種 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YRUFKME8tSnQyaHRUT3BjNjV2VXRmWXYtbE5SQ3N4RlRYamU2dGRESWl6ZG9lcm1SMU5hSEJJblQxdGM3Q1FZUjRhM1ZjVWFsWlU5dUJodG1ZTUJVY3AwMUhmNXFwbFRoazRCcTdCZW81RlhQUXU0VENhRVdjZ28?oc=5",
       "source": "Yahoo!ニュース",
-      "snippet": "【ちいかわ】2970円の新作タオルハンカチが明日発売！「1枚で？」価格に驚く声も…一方「神！！」フェイラー勢歓喜（LASISA） Yahoo!ニュース",
-      "summary": "【ちいかわ】2970円の新作タオルハンカチが明日発売！「1枚で？」価格に驚く声も…一方「神！！」フェイラー勢歓喜（LASISA） Yahoo!ニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-17T11:45:00+09:00",
-      "published_display": "2026-12-17 11:45 JST"
-    },
-    {
-      "title": "「ポケモン」と『ちいかわ』で新年のあいさつをしよう LINEより「あけおめスタンプ2027」登場（リアルサウンド） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LMDdJb29MeFFfUmg5MEJtUmY2QXN3UGV0NVozU2FkX3I3VHJ5c21uNzllMUdpTklIMms5Q0RmTVlULUJlZ1ltdEJXTWl5TkZLQU5HMHZfMlZZZ0RYMV92djEwRTFZV2RxM3d0QnNKVVh1SXJfcUJxRU83ZmN5eW8?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "「ポケモン」と『ちいかわ』で新年のあいさつをしよう LINEより「あけおめスタンプ2027」登場（リアルサウンド） Yahoo!ニュース",
-      "summary": "「ポケモン」と『ちいかわ』で新年のあいさつをしよう LINEより「あけおめスタンプ2027」登場（リアルサウンド） Yahoo!ニュース",
+      "snippet": "「ちいかわクリニック」巾着ポーチがカプセルトイに！ペットボトルも入るBIGサイズ、ナースたちの「おだいじにね。」など全5種 Yahoo!ニュース",
+      "summary": "「ちいかわクリニック」巾着ポーチがカプセルトイに！ペットボトルも入るBIGサイズ、ナースたちの「おだいじにね。」など全5種 Yahoo!ニュース",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2026-12-17T11:40:58+09:00",
-      "published_display": "2026-12-17 11:40 JST"
+      "published_at": "2026-12-18T00:30:58+09:00",
+      "published_display": "2026-12-18 00:30 JST"
     },
     {
-      "title": "セブン‐イレブン、『ちいかわ』コラボ恵方巻2種の予約を12月21日から開始 - AppBank",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zaWdvZ1d4WW13S19PaUk3VUJlZmU3MnI5c1YzNThvNFBJcEdHbnE1WGZhZG11QjZ2ZWxOSjRiNWFBanRnbTBlRnZTN1Q5bHp5emNQNDAtUGgzUk5zR0w3RU15TW5iMmFWWUE?oc=5",
-      "source": "AppBank",
-      "snippet": "セブン‐イレブン、『ちいかわ』コラボ恵方巻2種の予約を12月21日から開始 AppBank",
-      "summary": "セブン‐イレブン、『ちいかわ』コラボ恵方巻2種の予約を12月21日から開始 AppBank",
-      "category_key": "collab",
-      "category_label": "コラボ",
-      "published_at": "2026-12-17T10:58:36+09:00",
-      "published_display": "2026-12-17 10:58 JST"
-    },
-    {
-      "title": "優しくなったうさぎの表情が可愛い！「ちいかわ」から、「合格するよ」お守りセットや ラバーストラップキーホルダー全8種など新商品続々 - au Webポータル",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KalJNdzQ1QkVzV0p6WVR1YmhydFp0RlhsME1wTURrMTItbXR2aGlVY19WbW96UnNlbmZ4TU0yejk5MTkxTGZOazNlWGNGa09IUlExcm1zX3NDb05WZk1VVE54MHg5QmhBR0JydGJn?oc=5",
+      "title": "「ちいかわクリニック」巾着ポーチがカプセルトイに！ペットボトルも入るBIGサイズ、ナースたちの「おだいじにね。」など全5種 - au Webポータル",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3WEkwLVZqcjN1eGJ1ZkNDUlIxM1hHTUdMMS1RT2NMNnZwM1RMRERLd09kUXhNUFI3bkRoUkRsSFlGSTRCb0NMS2xtNEkwRFB3eS1zcGFvSmpDczBiNmVzRWowX3NOcmxQR2hUeG13?oc=5",
       "source": "au Webポータル",
-      "snippet": "優しくなったうさぎの表情が可愛い！「ちいかわ」から、「合格するよ」お守りセットや ラバーストラップキーホルダー全8種など新商品続々 au Webポータル",
-      "summary": "優しくなったうさぎの表情が可愛い！「ちいかわ」から、「合格するよ」お守りセットや ラバーストラップキーホルダー全8種など新商品続々 au Webポータル",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-17T09:27:50+09:00",
-      "published_display": "2026-12-17 09:27 JST"
-    },
-    {
-      "title": "【ちいかわグルメ】セブンイレブンの「捕まっちゃった！ ハチワレのトルティーヤ巻き巻き」を食べた結果 - ガジェット通信",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HNnFWbXBEWXdwVldBel9vX2JhenZhWUM0UG9GR0dMMmZnTUNVVm4zb2pwZTRxMmljV1huN195cEQwQVJWSHNWMEg3bw?oc=5",
-      "source": "ガジェット通信",
-      "snippet": "【ちいかわグルメ】セブンイレブンの「捕まっちゃった！ ハチワレのトルティーヤ巻き巻き」を食べた結果 ガジェット通信",
-      "summary": "【ちいかわグルメ】セブンイレブンの「捕まっちゃった！ ハチワレのトルティーヤ巻き巻き」を食べた結果 ガジェット通信",
+      "snippet": "「ちいかわクリニック」巾着ポーチがカプセルトイに！ペットボトルも入るBIGサイズ、ナースたちの「おだいじにね。」など全5種 au Webポータル",
+      "summary": "「ちいかわクリニック」巾着ポーチがカプセルトイに！ペットボトルも入るBIGサイズ、ナースたちの「おだいじにね。」など全5種 au Webポータル",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2026-12-17T09:00:38+09:00",
-      "published_display": "2026-12-17 09:00 JST"
+      "published_at": "2026-12-18T00:26:43+09:00",
+      "published_display": "2026-12-18 00:26 JST"
     },
     {
-      "title": "2位『ちいかわ』3位『ドラゴンボール』300名が選ぶ【一番くじが出たら引きたくなるアニメ】1位に「どの景品が当たっても楽しめる」 - TRILL",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xRXpXUlphZnNGd0x5MFhwWGtWYWJwWmVTZmhRVHFmSnk2cHpqS3JxVnU0eUhHam1DaXJSbUNnUzhoUWM0cXJ0Zlp3dWRvY0U?oc=5",
-      "source": "TRILL",
-      "snippet": "2位『ちいかわ』3位『ドラゴンボール』300名が選ぶ【一番くじが出たら引きたくなるアニメ】1位に「どの景品が当たっても楽しめる」 TRILL",
-      "summary": "2位『ちいかわ』3位『ドラゴンボール』300名が選ぶ【一番くじが出たら引きたくなるアニメ】1位に「どの景品が当たっても楽しめる」 TRILL",
-      "category_key": "anime",
-      "category_label": "アニメ・映画",
-      "published_at": "2026-12-17T08:35:00+09:00",
-      "published_display": "2026-12-17 08:35 JST"
-    },
-    {
-      "title": "そごう大宮店に「ちいかわ」ポップアップストア 18日から期間限定 ハチワレ、うさぎのかわいいグッズが勢ぞろい ステッカーもらえる 混雑予想で整理券配布（埼玉新聞） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GSnl4dE5uc2JXV01UUjRTYWZkVktpekUxeEFlMGptamNtajNtSjMtMGI5elQ4S3dFRnJpN3RfOFh3aXZiUndrWml2d2lpNDNBMzhMd1NLS1RDWm1Ra3JySVFWa0FlcUlyLWpPUjIxTGZaTHFBaFJlbW1sQldOX2M?oc=5",
+      "title": "「ディズニー」「ちいかわ」をカスタマイズ！新チャームブランド「Cha-muuu」誕生、ポップアップイベント開催も（インサイド） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xOWJlb2NuX1l2aWZ2dTY3ZnQxd0RENm9IVXg5RG9VNkc3QmZ2MGNHU0VBLXRPeThWWkQ2eEtVenNYRzhUR0lUNkc2Y21IQm00OURkeTc3a2tGQU1JRmhxc2dkVlNMX0dlSlF6WUxjcElZdUJxOFJwRHo4ODJtWVE?oc=5",
       "source": "Yahoo!ニュース",
-      "snippet": "そごう大宮店に「ちいかわ」ポップアップストア 18日から期間限定 ハチワレ、うさぎのかわいいグッズが勢ぞろい ステッカーもらえる 混雑予想で整理券配布（埼玉新聞） Yahoo!ニュース",
-      "summary": "そごう大宮店に「ちいかわ」ポップアップストア 18日から期間限定 ハチワレ、うさぎのかわいいグッズが勢ぞろい ステッカーもらえる 混雑予想で整理券配布（埼玉新聞） Yahoo!ニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-17T08:20:54+09:00",
-      "published_display": "2026-12-17 08:20 JST"
+      "snippet": "「ディズニー」「ちいかわ」をカスタマイズ！新チャームブランド「Cha-muuu」誕生、ポップアップイベント開催も（インサイド） Yahoo!ニュース",
+      "summary": "「ディズニー」「ちいかわ」をカスタマイズ！新チャームブランド「Cha-muuu」誕生、ポップアップイベント開催も（インサイド） Yahoo!ニュース",
+      "category_key": "event",
+      "category_label": "イベント",
+      "published_at": "2026-12-18T00:20:02+09:00",
+      "published_display": "2026-12-18 00:20 JST"
     },
     {
-      "title": "そごう大宮店に「ちいかわ」ポップアップストア 18日から期間限定 ハチワレ、うさぎのかわいいグッズが勢ぞろい ステッカーもらえる 混雑予想で整理券配布 - 47NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxWXg1X0hfUVVWYV9vTU9fSFVQX2w4cDFISnZTSE8tSHdHcnVubkk0RlI4WEhtVEVkSUZQak5rQVctcXFMa3JTQkJqQQ?oc=5",
-      "source": "47NEWS",
-      "snippet": "そごう大宮店に「ちいかわ」ポップアップストア 18日から期間限定 ハチワレ、うさぎのかわいいグッズが勢ぞろい ステッカーもらえる 混雑予想で整理券配布 47NEWS",
-      "summary": "そごう大宮店に「ちいかわ」ポップアップストア 18日から期間限定 ハチワレ、うさぎのかわいいグッズが勢ぞろい ステッカーもらえる 混雑予想で整理券配布 47NEWS",
+      "title": "カフェラテのカップに〈ちいかわ〉たちがずらり！セブン〈ちいかわポーチ〉がかわいい。〈中華まん型ケース付きエコバッグ〉は1540円（LIMO） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Kc1BzQU96T2dyVmZscHdUbHRBR2ZCTUxIdTNLU2JzdkJieFlHcVA4Ym1pVHJmNEIxeDk3aEV5SndiZVBWZzFrbGQ3OFRxSkZUU05FVzMtUkV6dGFuS3hqYWtpaUtNN2FGYjREb24ybmhRTVQ2V1RoZHM2SEVNXzA?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "カフェラテのカップに〈ちいかわ〉たちがずらり！セブン〈ちいかわポーチ〉がかわいい。〈中華まん型ケース付きエコバッグ〉は1540円（LIMO） Yahoo!ニュース",
+      "summary": "カフェラテのカップに〈ちいかわ〉たちがずらり！セブン〈ちいかわポーチ〉がかわいい。〈中華まん型ケース付きエコバッグ〉は1540円（LIMO） Yahoo!ニュース",
       "category_key": "goods",
       "category_label": "グッズ",
-      "published_at": "2026-12-17T08:13:00+09:00",
-      "published_display": "2026-12-17 08:13 JST"
+      "published_at": "2026-12-17T23:10:00+09:00",
+      "published_display": "2026-12-17 23:10 JST"
+    },
+    {
+      "title": "中華まん型ケース付きエコバッグがかわいい！セブン『ちいかわ』コラボグッズ第2弾は1540円から。カップ形ポーチも - LIMO | くらしとお金の経済メディア",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vMHYxaUlhd1lWZGN5ZV9HakloOTlvNlRjenpsQWQ3NFFxZnFlZHpEaU1LQVA0TWtBSG82YVVSS2owLU9nczZLejUzc0c?oc=5",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "snippet": "中華まん型ケース付きエコバッグがかわいい！セブン『ちいかわ』コラボグッズ第2弾は1540円から。カップ形ポーチも LIMO | くらしとお金の経済メディア",
+      "summary": "中華まん型ケース付きエコバッグがかわいい！セブン『ちいかわ』コラボグッズ第2弾は1540円から。カップ形ポーチも LIMO | くらしとお金の経済メディア",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-17T23:10:00+09:00",
+      "published_display": "2026-12-17 23:10 JST"
+    },
+    {
+      "title": "『ちいかわぽけっと』2027さっぽろ雪まつりに雪像が登場！限定ノベルティやグッズ販売も | アニメニュース | アニメフリークス - ABEMA TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TT2dMVW1Zc2VQQjhtYUQwVTRpLTdVM1lhNUJ5dUlUZGZnYm5ZejByS1B4V3JiR0QxOThMOVdLZUNIWUxsWlpCSzYxWktjb1RndFRORA?oc=5",
+      "source": "ABEMA TIMES",
+      "snippet": "『ちいかわぽけっと』2027さっぽろ雪まつりに雪像が登場！限定ノベルティやグッズ販売も | アニメニュース | アニメフリークス ABEMA TIMES",
+      "summary": "『ちいかわぽけっと』2027さっぽろ雪まつりに雪像が登場！限定ノベルティやグッズ販売も | アニメニュース | アニメフリークス ABEMA TIMES",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-17T22:00:00+09:00",
+      "published_display": "2026-12-17 22:00 JST"
+    },
+    {
+      "title": "「エニマイくじ ちいかわ」全賞ラインナップを紹介！ ラスト賞は“あのこ”の動く豪華グッズ♪（ぴあ） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwVjBURTZaNGhHRlVYWG9xc2tCWGNPVVJRSmxhQTFZd1VxRjM2NVJWdURyWkFEeHQ3bjdiZGQ4QUhybklxUnZpSEFiYWN6bzBkOGw2ZzNrN0hfRlhoMHY2SGF6ZkJ1bmFaakdlRk1QY2JyMXd1eXV5QkxkUTdxb1U?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "「エニマイくじ ちいかわ」全賞ラインナップを紹介！ ラスト賞は“あのこ”の動く豪華グッズ♪（ぴあ） Yahoo!ニュース",
+      "summary": "「エニマイくじ ちいかわ」全賞ラインナップを紹介！ ラスト賞は“あのこ”の動く豪華グッズ♪（ぴあ） Yahoo!ニュース",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-17T21:30:31+09:00",
+      "published_display": "2026-12-17 21:30 JST"
+    },
+    {
+      "title": "セブンで対象のクリスマスチキンを2500円以上買うと……数量限定で入れてもらえるのは「ちいかわ」の「特別なバーレル」 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TTVFUd2NNOUtGRm5sNkh3cDFpa09kT2g3Y1NkdnVUUS1UM19EQ0FfSWZvTFItMWZZdzVvLVRfdGNodTl4NEZwOFhrY3Z4RGZrMVg4WW1qdGRRbzRJQXhaRE56Q1A1bnh5NEZYU0JVaXJXTG1GWEtMSENvV2ZBc0k?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "セブンで対象のクリスマスチキンを2500円以上買うと……数量限定で入れてもらえるのは「ちいかわ」の「特別なバーレル」 Yahoo!ニュース",
+      "summary": "セブンで対象のクリスマスチキンを2500円以上買うと……数量限定で入れてもらえるのは「ちいかわ」の「特別なバーレル」 Yahoo!ニュース",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-17T21:04:00+09:00",
+      "published_display": "2026-12-17 21:04 JST"
+    },
+    {
+      "title": "「2027さっぽろ雪まつり」にちいかわ・ハチワレ・うさぎの雪像が登場！スマホアプリ『ちいかわぽけっと』限定グッズの発売も決定！ - 札幌速報",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5McWJkX19nc1doRXNzOHFCZGppelZBS3hqOUs1NlRrMWZxYXdhbWxubkN6MnpLOXd1SWd5OVNaZndyT1ktX0pjanNzQm1adVg1ZHFqMU1tT3V2X29tcUtTWV93?oc=5",
+      "source": "札幌速報",
+      "snippet": "「2027さっぽろ雪まつり」にちいかわ・ハチワレ・うさぎの雪像が登場！スマホアプリ『ちいかわぽけっと』限定グッズの発売も決定！ 札幌速報",
+      "summary": "「2027さっぽろ雪まつり」にちいかわ・ハチワレ・うさぎの雪像が登場！スマホアプリ『ちいかわぽけっと』限定グッズの発売も決定！ 札幌速報",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-17T21:00:00+09:00",
+      "published_display": "2026-12-17 21:00 JST"
+    },
+    {
+      "title": "ちいかわ雪像がさっぽろ雪まつりに登場！スタンプラリーで缶バッジ、2027年2月4日から - いこーよニュース",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91TFFmaHZXNjZHbXcycERqSm9hWUFoNVVHSFBGbE5YNGFOc2NFaDRjSHdIOFNzZ0ZWeC1tQnNZTE8tLU41UmI3Y3NPN2w4bVFQbVE?oc=5",
+      "source": "いこーよニュース",
+      "snippet": "ちいかわ雪像がさっぽろ雪まつりに登場！スタンプラリーで缶バッジ、2027年2月4日から いこーよニュース",
+      "summary": "ちいかわ雪像がさっぽろ雪まつりに登場！スタンプラリーで缶バッジ、2027年2月4日から いこーよニュース",
+      "category_key": "event",
+      "category_label": "イベント",
+      "published_at": "2026-12-17T20:42:15+09:00",
+      "published_display": "2026-12-17 20:42 JST"
+    },
+    {
+      "title": "『ちいかわぽけっと』が2027さっぽろ雪まつりに出展！雪遊びするちいかわ・ハチワレ・うさぎの雪像が登場 - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02U2tPSGczZlBkZjh6cFhyQ1FDdndEZ0lJV3NnX0thU0hud190Uzdnc2E1S1R3aGRNZjZLNm0wQ3RQcGEybmJOcVpLOGJMejN4NEVUMm45TGprTHVMc0tRSnU0MUV0dU9idWZnVk9lRXQ3LXM?oc=5",
+      "source": "ニコニコニュース",
+      "snippet": "『ちいかわぽけっと』が2027さっぽろ雪まつりに出展！雪遊びするちいかわ・ハチワレ・うさぎの雪像が登場 ニコニコニュース",
+      "summary": "『ちいかわぽけっと』が2027さっぽろ雪まつりに出展！雪遊びするちいかわ・ハチワレ・うさぎの雪像が登場 ニコニコニュース",
+      "category_key": "event",
+      "category_label": "イベント",
+      "published_at": "2026-12-17T20:33:25+09:00",
+      "published_display": "2026-12-17 20:33 JST"
+    },
+    {
+      "title": "ちいかわ・ハチワレ・うさぎの雪像が「さっぽろ雪まつり」に登場決定で「道民歓喜!!!」の声 冬衣装のキャラの姿も大反響 (関連動画) - WEBザテレビジョン",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iRVlhUmtjM2ZzaEtWLXZtQ3FFLTIyV3ZsdEQwc0prbV91WTVXTHpuVVlpUlZlVndnUExfZ1dpYkdDYWRQYS1xS251cWdUd1NtSG1Ka3poU205UUNDamc?oc=5",
+      "source": "WEBザテレビジョン",
+      "snippet": "ちいかわ・ハチワレ・うさぎの雪像が「さっぽろ雪まつり」に登場決定で「道民歓喜!!!」の声 冬衣装のキャラの姿も大反響 (関連動画) WEBザテレビジョン",
+      "summary": "ちいかわ・ハチワレ・うさぎの雪像が「さっぽろ雪まつり」に登場決定で「道民歓喜!!!」の声 冬衣装のキャラの姿も大反響 (関連動画) WEBザテレビジョン",
+      "category_key": "event",
+      "category_label": "イベント",
+      "published_at": "2026-12-17T20:17:11+09:00",
+      "published_display": "2026-12-17 20:17 JST"
     }
   ]
 }
