@@ -1,8 +1,8 @@
 {
   "site_title": "ちいかわぽけっと",
   "query": "ちいかわ",
-  "generated_at": "2026-12-21T11:55:55.461322+09:00",
-  "generated_at_jst": "2026-12-21 11:55 JST",
+  "generated_at": "2026-12-22T05:30:50.145937+09:00",
+  "generated_at_jst": "2026-12-22 05:30 JST",
   "update_interval_hours": 12,
   "sources": [
     {
@@ -26,132 +26,38 @@
     {
       "key": "anime",
       "label": "アニメ・映画",
-      "count": 1,
+      "count": 5,
       "icon": "🎬"
-    },
-    {
-      "key": "event",
-      "label": "イベント",
-      "count": 2,
-      "icon": "🌟"
     },
     {
       "key": "other",
       "label": "そのほか",
-      "count": 6,
+      "count": 4,
       "icon": "🌱"
     }
   ],
   "items": [
     {
-      "title": "“ヤーッ!!”さすまたでグミを“討伐”！「ちいかわ」遊び心あふれる新作お菓子がキュート - インサイド",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rTFd4QVdYQTZXN1g4ZXQ4ZHlzM3FiTDJ3UzhiRUFwWHZXT09EeDF1VFlCNnV0NXpsZEdBTG5iX3Rwbk9TempuSWlxRTlmQXpoT2RYMEhqNmlId0JSWVEyTVE0SVdHSWFYaFE?oc=5",
-      "source": "インサイド",
-      "snippet": "“ヤーッ!!”さすまたでグミを“討伐”！「ちいかわ」遊び心あふれる新作お菓子がキュート インサイド",
-      "summary": "“ヤーッ!!”さすまたでグミを“討伐”！「ちいかわ」遊び心あふれる新作お菓子がキュート インサイド",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-21T11:30:02+09:00",
-      "published_display": "2026-12-21 11:30 JST"
-    },
-    {
-      "title": "“ヤーッ!!”さすまたでグミを“討伐”！「ちいかわ」遊び心あふれる新作お菓子がキュート - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5bDc3QmJZYjJPUWJjM1ZvT2NBRmIzMWxvQlBXRkQ4OWdRZFptTVI4eWlmMlMzQkd4SUVDTU1FX3R3dTU3Q0VMc21UcGtZQWRmOGRsTGY5eExyQ1R0X3FN?oc=5",
-      "source": "Infoseek",
-      "snippet": "“ヤーッ!!”さすまたでグミを“討伐”！「ちいかわ」遊び心あふれる新作お菓子がキュート Infoseek",
-      "summary": "“ヤーッ!!”さすまたでグミを“討伐”！「ちいかわ」遊び心あふれる新作お菓子がキュート Infoseek",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-21T11:30:02+09:00",
-      "published_display": "2026-12-21 11:30 JST"
-    },
-    {
-      "title": "次の「ちいかわ相場」に乗り遅れるな！映画、景品、コスメ、お菓子まで、キャラクター経済圏で監視すべき20社 - note",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MVXVrRFFWc0lRZUJyaEI3VWI2X3pqM3ppUk9HMTZ5LUlzVjlmeU92cHBhdTlZTklLd2ZDamhQTDdSSGxraXJOdWJSRUF1aHF0SUZBbjFrREpkS1E?oc=5",
-      "source": "note",
-      "snippet": "次の「ちいかわ相場」に乗り遅れるな！映画、景品、コスメ、お菓子まで、キャラクター経済圏で監視すべき20社 note",
-      "summary": "次の「ちいかわ相場」に乗り遅れるな！映画、景品、コスメ、お菓子まで、キャラクター経済圏で監視すべき20社 note",
+      "title": "作品賞・アニメ部門「映画ちいかわ 人魚の島のひみつ」の「ちいかわ」、全身で喜びを表現…報知映画賞（スポーツ報知） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90THladkx0ZkJuaDJyU2RXelAzTjZMeHVlRy1WcF9SVTYzVXVkeENrNnduQUlwMlV6X3JwUGZNUk9xLXhUeHdoMFV2dmZHOGVDcEZ0SWFhUDE4UWJLVUkwSEptLWJuRk5pWlcyUHFvNHlIVFB5OGgwb0JhckJRTk0?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "作品賞・アニメ部門「映画ちいかわ 人魚の島のひみつ」の「ちいかわ」、全身で喜びを表現…報知映画賞（スポーツ報知） Yahoo!ニュース",
+      "summary": "作品賞・アニメ部門「映画ちいかわ 人魚の島のひみつ」の「ちいかわ」、全身で喜びを表現…報知映画賞（スポーツ報知） Yahoo!ニュース",
       "category_key": "anime",
       "category_label": "アニメ・映画",
-      "published_at": "2026-12-21T11:30:00+09:00",
-      "published_display": "2026-12-21 11:30 JST"
+      "published_at": "2026-12-22T05:04:08+09:00",
+      "published_display": "2026-12-22 05:04 JST"
     },
     {
-      "title": "「ちいかわ」焼肉・お寿司・カニのマスコットが12月下旬より順次登場！うさぎは寿司職人姿に - Excite エキサイト",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mdGkwVjNvUThUOWU3R2JTYVZIY2twQkRlSmFzWGJkQVhlUzg5MFZmcWhnLUhVRGFwVEFJUExyQXVya2dxR1dQUjQ3aFJmaVE2STJFSjZHeVAzX0wwbUhQaFZTbzhkR1VHT3pMM1ZoZw?oc=5",
-      "source": "Excite エキサイト",
-      "snippet": "「ちいかわ」焼肉・お寿司・カニのマスコットが12月下旬より順次登場！うさぎは寿司職人姿に Excite エキサイト",
-      "summary": "「ちいかわ」焼肉・お寿司・カニのマスコットが12月下旬より順次登場！うさぎは寿司職人姿に Excite エキサイト",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-21T11:27:00+09:00",
-      "published_display": "2026-12-21 11:27 JST"
-    },
-    {
-      "title": "焼き肉なちいかわ、カニなハチワレ、寿司職人なうさぎ…「ちいかわ」ごちそうマスコットが12月下旬にプライズ展開！ - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41UkJEWWp3Y19hTE5lWjA4alU1aE9JcUhiOHhQR185Znd5X1JjeVlkTHNpbHJKUnhMRmdoMlVrdGljMHMwSUp4VXlBeXZ6WURFNVlQUXNNemVBSTNFQkRr?oc=5",
-      "source": "Infoseek",
-      "snippet": "焼き肉なちいかわ、カニなハチワレ、寿司職人なうさぎ…「ちいかわ」ごちそうマスコットが12月下旬にプライズ展開！ Infoseek",
-      "summary": "焼き肉なちいかわ、カニなハチワレ、寿司職人なうさぎ…「ちいかわ」ごちそうマスコットが12月下旬にプライズ展開！ Infoseek",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-21T10:40:02+09:00",
-      "published_display": "2026-12-21 10:40 JST"
-    },
-    {
-      "title": "『ちいかわ』の「ヒートカーラー」登場！ USB充電式＆オートオフ機能付きで便利 - クランクイン！",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ibDlVeWJadDFYVVRMZmRuWGdFQWpfWks5bDBJajd0UE50bUM3Nzhiank1dndaUjBQUHVvN3Y0T21qdG5ULVg4a284NVZSbzBQVzBWWWs0bw?oc=5",
-      "source": "クランクイン！",
-      "snippet": "『ちいかわ』の「ヒートカーラー」登場！ USB充電式＆オートオフ機能付きで便利 クランクイン！",
-      "summary": "『ちいかわ』の「ヒートカーラー」登場！ USB充電式＆オートオフ機能付きで便利 クランクイン！",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-21T10:31:00+09:00",
-      "published_display": "2026-12-21 10:31 JST"
-    },
-    {
-      "title": "『ちいかわ』の「ヒートカーラー」登場！ USB充電式＆オートオフ機能付きで便利 - au Webポータル",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13RjhjTHRQZ2dtS0FuTUZRbE1XYjRfcUs4NTlxNWpJQ2RfVlh6TnBBV0lvME04ZC1KRjdiUm5Yc0l3OVBpQWJmRWhpUWNSYkZnVEhHTFZYYWlOYWltU1NSZ2QzcjNYTE05cktOSG5n?oc=5",
-      "source": "au Webポータル",
-      "snippet": "『ちいかわ』の「ヒートカーラー」登場！ USB充電式＆オートオフ機能付きで便利 au Webポータル",
-      "summary": "『ちいかわ』の「ヒートカーラー」登場！ USB充電式＆オートオフ機能付きで便利 au Webポータル",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-21T10:31:00+09:00",
-      "published_display": "2026-12-21 10:31 JST"
-    },
-    {
-      "title": "「ちいかわ」がマカロン風のミラーチャームに！本物みたいな質感がポイントの全4種（インサイド） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yZmRSblhjWWdOOUZoQ0tOa3ZZV2ozcmQ2X0hZSjNWUVdQb0VJRlBJUFVHa3NoOUk5STFEZmpIeGlsTndNT2NpVmQtVElxNkgzWnVBbFhZLU5VdEwybEhJTzNyaU5INTRRYmIxQlZVZnMyYjRKUGFlR2FkM3RCSDA?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "「ちいかわ」がマカロン風のミラーチャームに！本物みたいな質感がポイントの全4種（インサイド） Yahoo!ニュース",
-      "summary": "「ちいかわ」がマカロン風のミラーチャームに！本物みたいな質感がポイントの全4種（インサイド） Yahoo!ニュース",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-21T10:25:02+09:00",
-      "published_display": "2026-12-21 10:25 JST"
-    },
-    {
-      "title": "社内システムに「ちいかわ」と命名…人気キャラの名前、職場だけなら使っていい？（弁護士ドットコムニュース） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FeDE5NlFqZDVQUDUwcVJBNllNVFl3Tk9LaTh6WkFkMUg2Nnh0eHV1NTlfS1ZEZ0V4Y1lwX01CTnRBQ1JNYS1Kcnh5RktXOVN6ZmhQVTFMekpCdExzZElOUmF1eXlhbkxzMWV0ZlZLWS1PTEZwRHVhdk9lM3lyNlE?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "社内システムに「ちいかわ」と命名…人気キャラの名前、職場だけなら使っていい？（弁護士ドットコムニュース） Yahoo!ニュース",
-      "summary": "社内システムに「ちいかわ」と命名…人気キャラの名前、職場だけなら使っていい？（弁護士ドットコムニュース） Yahoo!ニュース",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-21T10:00:00+09:00",
-      "published_display": "2026-12-21 10:00 JST"
-    },
-    {
-      "title": "事前入店予約は必須！【ちいかわもぐもぐ本舗】12/21鎌倉にグランドオープン、大仏モチーフなど限定アイテム続々 - 朝日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50Vmk1VmtNaXVXN2lLSVlpMU1OMjJwcHRMUG1xTUVrMVZqMk9JTVRJZ2JFN0ZDdUhkck1SSm1TOWRfMTF3QS1qek1DNW9CYl9scnRmSnpCY1ZSWHhzeVVUeXAzQQ?oc=5",
-      "source": "朝日新聞",
-      "snippet": "事前入店予約は必須！【ちいかわもぐもぐ本舗】12/21鎌倉にグランドオープン、大仏モチーフなど限定アイテム続々 朝日新聞",
-      "summary": "事前入店予約は必須！【ちいかわもぐもぐ本舗】12/21鎌倉にグランドオープン、大仏モチーフなど限定アイテム続々 朝日新聞",
-      "category_key": "event",
-      "category_label": "イベント",
-      "published_at": "2026-12-21T09:50:27+09:00",
-      "published_display": "2026-12-21 09:50 JST"
+      "title": "【YouTube】報知映画賞にちいかわたちが登場！広瀬すず＆浜辺美波もメロメロ【ショート報知】 - スポーツ報知",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Xc3FYTEllMGtRR3RkMVFHY1BKQXk1NHQ5My1aY2xMQzdGVlVIRnZjX0FSTmR6c2FHSy0tWHJPdWE2dUZLNDkyM1dqQzZvZlpJMXBtd0JhNkZVRkcwQXFMQ3VB?oc=5",
+      "source": "スポーツ報知",
+      "snippet": "【YouTube】報知映画賞にちいかわたちが登場！広瀬すず＆浜辺美波もメロメロ【ショート報知】 スポーツ報知",
+      "summary": "【YouTube】報知映画賞にちいかわたちが登場！広瀬すず＆浜辺美波もメロメロ【ショート報知】 スポーツ報知",
+      "category_key": "anime",
+      "category_label": "アニメ・映画",
+      "published_at": "2026-12-22T00:56:00+09:00",
+      "published_display": "2026-12-22 00:56 JST"
     },
     {
       "title": "ちいかわコラボや豪華海鮮恵方巻も！7NOWの事前予約なら1本50円引きに。セブンの恵方巻は12月21日予約開始 - ｄメニューニュース",
@@ -161,19 +67,107 @@
       "summary": "ちいかわコラボや豪華海鮮恵方巻も！7NOWの事前予約なら1本50円引きに。セブンの恵方巻は12月21日予約開始 ｄメニューニュース",
       "category_key": "collab",
       "category_label": "コラボ",
-      "published_at": "2026-12-21T09:26:08+09:00",
-      "published_display": "2026-12-21 09:26 JST"
+      "published_at": "2026-12-21T23:25:40+09:00",
+      "published_display": "2026-12-21 23:25 JST"
     },
     {
-      "title": "ちいかわ・ハチワレ・うさぎがさっぽろ雪まつりで雪像に……缶バッジはスタンプラリー、ポストカードは「ふれあい画面」で（LIMO） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VejRKVjVMQWpvM1dSSjFDOHpoSFgyLWY2NW1ZZ21NYkJBNXhPeXdVV2F2RGVmOWNxVlhQbDk5aXA5NklwNF83cFRfelJDVWwxNHlFUnRoY3pjX09uTHRZcy1lNVJMWWVxS1pBS1A5dnNqSHhVWjV3NU1oTnlBSDQ?oc=5",
+      "title": "左からハチワレ、ちいかわ [画像・動画ギャラリー 4/17] - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TS0U0TjRaOTVEWHNpTGFVQXZ5WDFQdTcxUGJPaHRlYzVOWmlQSUdhMU1TQW9nZTlBTUdFVXk4ZEwtQXBCZmphZnRpeHZ0aExoNTd4aDZzWEpiX1lLbDByVw?oc=5",
+      "source": "ナタリー",
+      "snippet": "左からハチワレ、ちいかわ [画像・動画ギャラリー 4/17] ナタリー",
+      "summary": "左からハチワレ、ちいかわ [画像・動画ギャラリー 4/17] ナタリー",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-21T21:47:03+09:00",
+      "published_display": "2026-12-21 21:47 JST"
+    },
+    {
+      "title": "左からハチワレ、ちいかわ、プロデューサーの今福太郎、うさぎ [画像・動画ギャラリー 13/17] - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yTl9raTRDVzV4dEtGVl80QWNlam0tMFRyY1V2WXdJckd2TU9MVTJGY25zclpxcVJjLV95ZmpIQU9UTW5EM20tZ0x3Njg3OHRSOUJ1c0xBbEUxYVhSVXFRVQ?oc=5",
+      "source": "ナタリー",
+      "snippet": "左からハチワレ、ちいかわ、プロデューサーの今福太郎、うさぎ [画像・動画ギャラリー 13/17] ナタリー",
+      "summary": "左からハチワレ、ちいかわ、プロデューサーの今福太郎、うさぎ [画像・動画ギャラリー 13/17] ナタリー",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-21T21:39:17+09:00",
+      "published_display": "2026-12-21 21:39 JST"
+    },
+    {
+      "title": "「ちいかわ」お寿司になったキーホルダーが、ガチャガチャの森で12月25日再入荷！たまごのハチワレなど、お品書きプレート付きのカプセルトイ - ｄメニューニュース",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdE5lYXJ3WkxsMXJoOUlzVVRjNTRHMUNEOFU3VEo0cmtIX0wtV2pockxTbEF6aTZxQWk5Z0hYZlA5dnZ6NjBJdkZFOXJoSE51dktkMHptUGxUNjN3RmNzemQ1cDNOQWZEYmg5OXpsN3JmVi1YRUFjeVhibTFRQk4wY3NqQTl3R3BnVW1LMXpLUEV6LVphV2NtVUl2RTMwUEZjTS1rX2JZQlZTSk1XQ2ZsYThUakN0TExqTG5KNVduSzRIQk53QzI3TkwteGZzeHVvbzQyS0ZscE_SAYcBQVVfeXFMTktuUDNmY1FBMTAtcXNNeVNXWDA3SjVBOTNRUzNZY2gzSWtVOWE5MmJxWnBlSUVBWVYzaTJiUm5yOXJ0ZXpRYXRtNmxVajNMc3JSX1htY0RBTC0za3E5dnV1ekZWeXBtT1J6eW02M1NLamkyNEdYdzNlY0dYOWE1OV93N0FvNkI4?oc=5",
+      "source": "ｄメニューニュース",
+      "snippet": "「ちいかわ」お寿司になったキーホルダーが、ガチャガチャの森で12月25日再入荷！たまごのハチワレなど、お品書きプレート付きのカプセルトイ ｄメニューニュース",
+      "summary": "「ちいかわ」お寿司になったキーホルダーが、ガチャガチャの森で12月25日再入荷！たまごのハチワレなど、お品書きプレート付きのカプセルトイ ｄメニューニュース",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-21T21:27:48+09:00",
+      "published_display": "2026-12-21 21:27 JST"
+    },
+    {
+      "title": "ステージを降りる際にちいかわを待ってあげるハチワレ（右） [画像・動画ギャラリー 8/17] - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RLUlibTRhcW5sT3lrRk9kbzZmSlIzYzBYWXNsbDZWYWQ4UUI0SXYyWGJXRFBQLTBvdkx2WV90TE9qeFdFM05OUE9jdURjY2JZZmxtd295dG9zbGN3SXVrTg?oc=5",
+      "source": "ナタリー",
+      "snippet": "ステージを降りる際にちいかわを待ってあげるハチワレ（右） [画像・動画ギャラリー 8/17] ナタリー",
+      "summary": "ステージを降りる際にちいかわを待ってあげるハチワレ（右） [画像・動画ギャラリー 8/17] ナタリー",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-21T20:33:23+09:00",
+      "published_display": "2026-12-21 20:33 JST"
+    },
+    {
+      "title": "「映画ちいかわ」のフェイスマスコットがカプセルトイで再登場！お顔がのび～るもっちり素材のハチワレ、セイレーンなど全5種 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZSm5TYTVscUtyM0J3QUhXUkhrWlNnU0Q0dm1fRUJheUNHVXBHenhWQjMzMURoby13bzdZbmJ4N3RObzNyaUFmamxLWEtNNzNTbWliSkI2OTVvczMxNk15MHc0NXRGZFBfNV9JMWdsS2owOEZzZGROME40RU9Cc0E?oc=5",
       "source": "Yahoo!ニュース",
-      "snippet": "ちいかわ・ハチワレ・うさぎがさっぽろ雪まつりで雪像に……缶バッジはスタンプラリー、ポストカードは「ふれあい画面」で（LIMO） Yahoo!ニュース",
-      "summary": "ちいかわ・ハチワレ・うさぎがさっぽろ雪まつりで雪像に……缶バッジはスタンプラリー、ポストカードは「ふれあい画面」で（LIMO） Yahoo!ニュース",
-      "category_key": "event",
-      "category_label": "イベント",
-      "published_at": "2026-12-21T08:16:00+09:00",
-      "published_display": "2026-12-21 08:16 JST"
+      "snippet": "「映画ちいかわ」のフェイスマスコットがカプセルトイで再登場！お顔がのび～るもっちり素材のハチワレ、セイレーンなど全5種 Yahoo!ニュース",
+      "summary": "「映画ちいかわ」のフェイスマスコットがカプセルトイで再登場！お顔がのび～るもっちり素材のハチワレ、セイレーンなど全5種 Yahoo!ニュース",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-21T20:20:03+09:00",
+      "published_display": "2026-12-21 20:20 JST"
+    },
+    {
+      "title": "「映画ちいかわ」のフェイスマスコットがカプセルトイで再登場！お顔がのび～るもっちり素材のハチワレ、セイレーンなど全5種 - インサイド",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZZlo3dnljQ19xR29xczVtVzRUeTZxaWkxOTFwRFpDYU91U2Y1ZnRGOURNWmZsNXBHeVp3czVZQjlnOTBDMExldGluWlhTZDRZRk51ZDZzYklZUy0yczkzWjFOMFBlRlFZeUE?oc=5",
+      "source": "インサイド",
+      "snippet": "「映画ちいかわ」のフェイスマスコットがカプセルトイで再登場！お顔がのび～るもっちり素材のハチワレ、セイレーンなど全5種 インサイド",
+      "summary": "「映画ちいかわ」のフェイスマスコットがカプセルトイで再登場！お顔がのび～るもっちり素材のハチワレ、セイレーンなど全5種 インサイド",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-21T20:20:03+09:00",
+      "published_display": "2026-12-21 20:20 JST"
+    },
+    {
+      "title": "【報知映画賞】「ちいかわ」がアニメ作品賞、プロデューサーがナガノの深いコミットに感謝（映画ナタリー） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rQWtqWV8tRGdTYjkxOUxnb1JnYlZXRGwyN1FWRnJ6aXgwWGRjWTBGREs3ekwtSDEwTEdESlg0SkFRWWVaNDdJTWZRTE5JS2NaWmJMM1dQRWt5MkdPcDJkN1RWNVFXNjkzNWkxd2RLMDdjV1hRbHhNMndlQURwLUE?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "【報知映画賞】「ちいかわ」がアニメ作品賞、プロデューサーがナガノの深いコミットに感謝（映画ナタリー） Yahoo!ニュース 映画「ちいかわ」が報知映画賞アニメ部門受賞 ちいかわ、ハチワレ、うさぎが喜びの舞 日刊スポーツ 作品賞・アニメ部門「映画ちいかわ 人魚の島のひみつ」の「ちいかわ」、全身で喜びを表現…報知映画賞 読売新聞",
+      "summary": "【報知映画賞】「ちいかわ」がアニメ作品賞、プロデューサーがナガノの深いコミットに感謝（映画ナタリー） Yahoo!ニュース 映画「ちいかわ」が報知映画賞アニメ部門受賞 ちいかわ、ハチワレ、うさ…",
+      "category_key": "anime",
+      "category_label": "アニメ・映画",
+      "published_at": "2026-12-21T19:48:10+09:00",
+      "published_display": "2026-12-21 19:48 JST"
+    },
+    {
+      "title": "【報知映画賞】「ちいかわ」がアニメ作品賞、プロデューサーがナガノの深いコミットに感謝 (映画ナタリー) - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbzNyWnViWDVMR2swdmpubzk5US1PYlhNeEFJQW1Pc2xpNGFuc3N4VXhReUdBT2lSS3ExTjdzZmVoLUhqc3dTeDRUNWxBMkRRNmhlUWtuNlgzajIwTGxUdWdBMHoxWU5tNmVpMm40M0lzcXBoTVdfXzFCNU9WWkdKTGJXQ2xBejJYT1BaaXFn?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "【報知映画賞】「ちいかわ」がアニメ作品賞、プロデューサーがナガノの深いコミットに感謝 (映画ナタリー) Yahoo!ニュース",
+      "summary": "【報知映画賞】「ちいかわ」がアニメ作品賞、プロデューサーがナガノの深いコミットに感謝 (映画ナタリー) Yahoo!ニュース",
+      "category_key": "anime",
+      "category_label": "アニメ・映画",
+      "published_at": "2026-12-21T19:48:10+09:00",
+      "published_display": "2026-12-21 19:48 JST"
+    },
+    {
+      "title": "【報知映画賞】「ちいかわ」がアニメ作品賞、プロデューサーがナガノの深いコミットに感謝 - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzMU1KZUEtVmotNzR0S2lhTUZ4M1lYa0U0N3JLeG91eFh2LWluTlV3Z2N1YlRiempYeHBRVGxUaEloSDVUTlRSWElTbw?oc=5",
+      "source": "ナタリー",
+      "snippet": "【報知映画賞】「ちいかわ」がアニメ作品賞、プロデューサーがナガノの深いコミットに感謝 ナタリー",
+      "summary": "【報知映画賞】「ちいかわ」がアニメ作品賞、プロデューサーがナガノの深いコミットに感謝 ナタリー",
+      "category_key": "anime",
+      "category_label": "アニメ・映画",
+      "published_at": "2026-12-21T19:47:00+09:00",
+      "published_display": "2026-12-21 19:47 JST"
     }
   ]
 }
