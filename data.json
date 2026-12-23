@@ -1,8 +1,8 @@
 {
   "site_title": "ちいかわぽけっと",
   "query": "ちいかわ",
-  "generated_at": "2026-12-23T03:26:11.067307+09:00",
-  "generated_at_jst": "2026-12-23 03:26 JST",
+  "generated_at": "2026-12-23T12:52:14.087392+09:00",
+  "generated_at_jst": "2026-12-23 12:52 JST",
   "update_interval_hours": 12,
   "sources": [
     {
@@ -14,160 +14,154 @@
     {
       "key": "goods",
       "label": "グッズ",
-      "count": 5,
+      "count": 6,
       "icon": "🎀"
-    },
-    {
-      "key": "collab",
-      "label": "コラボ",
-      "count": 2,
-      "icon": "🍰"
     },
     {
       "key": "anime",
       "label": "アニメ・映画",
-      "count": 3,
+      "count": 1,
       "icon": "🎬"
     },
     {
       "key": "other",
       "label": "そのほか",
-      "count": 2,
+      "count": 5,
       "icon": "🌱"
     }
   ],
   "items": [
     {
-      "title": "「ちいかわラーメン 豚」、上海で正式開業 - NNAアジア",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1KVmlmRTZIdHhFNkh0Nm5uT05DaExKNVFFLTczU1JRcXJzLXRZZDZIakl3R194alhvUUk5ak0wempYNkpadHc?oc=5",
-      "source": "NNAアジア",
-      "snippet": "「ちいかわラーメン 豚」、上海で正式開業 NNAアジア",
-      "summary": "「ちいかわラーメン 豚」、上海で正式開業 NNAアジア",
+      "title": "『ちいかわ』正月から配布の新特典にネットざわつく「3万種類はエグい」 - オリコンニュース",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rbDdOVjRtVmxyVnU5SjJNMFlVTTU4MDFja3pBaC1lWU9uemFaaFhoT2xRZGJ3cWJyMFJhT1RTSmxaYi0xRWQ4Q1FJNS1YVEtlSFRIMXVNTFpKckdhX3Z0WA?oc=5",
+      "source": "オリコンニュース",
+      "snippet": "『ちいかわ』正月から配布の新特典にネットざわつく「3万種類はエグい」 オリコンニュース",
+      "summary": "『ちいかわ』正月から配布の新特典にネットざわつく「3万種類はエグい」 オリコンニュース",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2026-12-23T00:01:25+09:00",
-      "published_display": "2026-12-23 00:01 JST"
+      "published_at": "2026-12-23T11:50:00+09:00",
+      "published_display": "2026-12-23 11:50 JST"
     },
     {
-      "title": "【札幌】ちいかわベーカリーSAPPORO POP UP SHOP開催！北海道限定メニュー＆グッズ紹介 - Scketto",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOOFpZZHh3Q09VSDd0S21yYXdxOFJTdmY2dEZzMnJQVXl1VkpZYUpuRkhqdTUteVI3ZUZIVlpWcUdMZld1ZUxtTXRlRVRwUlZU?oc=5",
-      "source": "Scketto",
-      "snippet": "【札幌】ちいかわベーカリーSAPPORO POP UP SHOP開催！北海道限定メニュー＆グッズ紹介 Scketto",
-      "summary": "【札幌】ちいかわベーカリーSAPPORO POP UP SHOP開催！北海道限定メニュー＆グッズ紹介 Scketto",
+      "title": "「ちいかわベーカリー」ポップアップショップが北海道で初開催へ！限定メニューや銘菓コラボなど販売、オリジナルステッカー配布 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jYnlaSTNFYnh3a2hZSy1fTE81YlhfV0hNTXZMVXFCOWh2eGlObXZMdTlFeHNuczcxczh5cmIxSnRDcWwyWUlBVXNCbXhiQWtCYWE0RjZseXVHSXlXcnp6V1RXTlFTT0dtOGNEeTUyMzJ1N3lfc2lMNl8yY21XR2c?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "「ちいかわベーカリー」ポップアップショップが北海道で初開催へ！限定メニューや銘菓コラボなど販売、オリジナルステッカー配布 Yahoo!ニュース",
+      "summary": "「ちいかわベーカリー」ポップアップショップが北海道で初開催へ！限定メニューや銘菓コラボなど販売、オリジナルステッカー配布 Yahoo!ニュース",
       "category_key": "goods",
       "category_label": "グッズ",
-      "published_at": "2026-12-22T20:19:03+09:00",
-      "published_display": "2026-12-22 20:19 JST"
+      "published_at": "2026-12-23T11:30:03+09:00",
+      "published_display": "2026-12-23 11:30 JST"
     },
     {
-      "title": "「ほんと悪夢ですごい」 セブンの“ちいかわコラボメニュー”が話題！ 「おいしすぎて一気飲み」「パッケージがかわいすぎる」【実食レビュー】（ねとらぼ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0UVAzLWd4TklxNmQ4WnlKOThaSWx1VDZnRE1jN0NPS3o4dF9nWUVGTnVHTEJVZndLZVllMVluZDIza0hHNExUVmFJSnR6TnBGaDZQbHdaZDZnX2w5M1hUVlhBYjI2SUZoV19aVmRBWWtYTDh4VTZLRnlLQ1BIZXM?oc=5",
+      "title": "「ちいかわベーカリー」ポップアップショップが北海道で初開催へ！限定メニューや銘菓コラボなど販売、オリジナルステッカー配布 - Infoseek",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Da3plcWNDbmc0bVYxYVVYSXpmSjI5Z2F2ZnFDRjBSMl9nYnhhYXhsdGlPWEJkQmZaNjltaFJydkttdWh3akhGNmZvakdpMVdLNy1WU2dfOWtMTE5ua21Z?oc=5",
+      "source": "Infoseek",
+      "snippet": "「ちいかわベーカリー」ポップアップショップが北海道で初開催へ！限定メニューや銘菓コラボなど販売、オリジナルステッカー配布 Infoseek",
+      "summary": "「ちいかわベーカリー」ポップアップショップが北海道で初開催へ！限定メニューや銘菓コラボなど販売、オリジナルステッカー配布 Infoseek",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-23T11:30:03+09:00",
+      "published_display": "2026-12-23 11:30 JST"
+    },
+    {
+      "title": "【漫画】映画『ちいかわ』上映中←隣の人が“奇行”連発！ 「それだけはやめて」と感じた行動が衝撃的【作者インタビュー】 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yY01yOVN3ejd5Szg2Nk10Z0cyczg2dEh5cXFWemVldUFBZnk5ZWV2NjVsRG9MSU5GcEdTeHR3dzltZmxLSWowN3pqTm9LeEVnWmE4NU1jVGpONm5iWHNHZGhkT0tWRG8tM0FmS1BUNFg5bHRjRVZ1M1h5UVdiR1U?oc=5",
       "source": "Yahoo!ニュース",
-      "snippet": "「ほんと悪夢ですごい」 セブンの“ちいかわコラボメニュー”が話題！ 「おいしすぎて一気飲み」「パッケージがかわいすぎる」【実食レビュー】（ねとらぼ） Yahoo!ニュース",
-      "summary": "「ほんと悪夢ですごい」 セブンの“ちいかわコラボメニュー”が話題！ 「おいしすぎて一気飲み」「パッケージがかわいすぎる」【実食レビュー】（ねとらぼ） Yahoo!ニュース",
-      "category_key": "collab",
-      "category_label": "コラボ",
-      "published_at": "2026-12-22T19:40:00+09:00",
-      "published_display": "2026-12-22 19:40 JST"
+      "snippet": "【漫画】映画『ちいかわ』上映中←隣の人が“奇行”連発！ 「それだけはやめて」と感じた行動が衝撃的【作者インタビュー】 Yahoo!ニュース",
+      "summary": "【漫画】映画『ちいかわ』上映中←隣の人が“奇行”連発！ 「それだけはやめて」と感じた行動が衝撃的【作者インタビュー】 Yahoo!ニュース",
+      "category_key": "anime",
+      "category_label": "アニメ・映画",
+      "published_at": "2026-12-23T11:10:00+09:00",
+      "published_display": "2026-12-23 11:10 JST"
     },
     {
-      "title": "「ほんと悪夢ですごい」 セブンの“ちいかわコラボメニュー”が話題！ 「おいしすぎて一気飲み」「パッケージがかわいすぎる」【実食レビュー】 (ねとらぼ) - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSmo5SWlsNXc0eDI5eWlTVmE0QmlNeGFHSFZ2MWNDOV9oY0FYTVlGOGp1emhyNnVrVkk2aDZLdEl5ZjRieWM3RDJfa2JWUGxwaW5VNUNtTlFSMGJLcmozUkxnSXhjOFh4MVBfM3BUSmpGa3dMa2cxQzM5SHRVMjlDTW83UDBIS1pZdXpxaDhn?oc=5",
+      "title": "ちいかわやすみっコたちの「めじるしキーホルダー」が家で作れる! 学研からムック本登場 - マイナビニュース",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03N29BQkprZURGakRIX2V6aHJjS1hvZFRIU3M5VEpvSHRCTEEtRS1id296RjBfOXNRN2NnUmtrdzJ4bUY5Sk5WdmxCdHQ5UjV2ZlpEM0Mtbnc4YkdK?oc=5",
+      "source": "マイナビニュース",
+      "snippet": "ちいかわやすみっコたちの「めじるしキーホルダー」が家で作れる! 学研からムック本登場 マイナビニュース",
+      "summary": "ちいかわやすみっコたちの「めじるしキーホルダー」が家で作れる! 学研からムック本登場 マイナビニュース",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-23T10:47:12+09:00",
+      "published_display": "2026-12-23 10:47 JST"
+    },
+    {
+      "title": "『ちいかわ』むちゃでかシリコンライト新登場！ 高さ約30cmのインパクトある大きさ - クランクイン！",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2ZkJGNnRrckhLNGM2TjVaRGN2U0wtR3d5ZTllcmgzd2twMkgxZ01HQ2NnUTNiSi1CUWI1N1lJRlRQUWlCRkFWYVA5YktPRnBTQUxZZw?oc=5",
+      "source": "クランクイン！",
+      "snippet": "『ちいかわ』むちゃでかシリコンライト新登場！ 高さ約30cmのインパクトある大きさ クランクイン！",
+      "summary": "『ちいかわ』むちゃでかシリコンライト新登場！ 高さ約30cmのインパクトある大きさ クランクイン！",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-23T10:19:00+09:00",
+      "published_display": "2026-12-23 10:19 JST"
+    },
+    {
+      "title": "『ちいかわ』むちゃでかシリコンライト新登場！ 高さ約30cmのインパクトある大きさ（クランクイン！） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8teWJQU2IxYU02Q05LWXQ2RE5ueWFHU2d0T1NHTjc0LU9YMnk2X1FQZHR5dTBsQ044N09XZVRDTWxodUtXYXpvOUJ2bVBiWXVYT3F2RXJjQngwcGM5NjNyUEdWR2hpMXhrVTE4M3FLSmRVYnhLeEhrSzVIMlAyTmM?oc=5",
       "source": "Yahoo!ニュース",
-      "snippet": "「ほんと悪夢ですごい」 セブンの“ちいかわコラボメニュー”が話題！ 「おいしすぎて一気飲み」「パッケージがかわいすぎる」【実食レビュー】 (ねとらぼ) Yahoo!ニュース",
-      "summary": "「ほんと悪夢ですごい」 セブンの“ちいかわコラボメニュー”が話題！ 「おいしすぎて一気飲み」「パッケージがかわいすぎる」【実食レビュー】 (ねとらぼ) Yahoo!ニュース",
-      "category_key": "collab",
-      "category_label": "コラボ",
-      "published_at": "2026-12-22T19:40:00+09:00",
-      "published_display": "2026-12-22 19:40 JST"
+      "snippet": "『ちいかわ』むちゃでかシリコンライト新登場！ 高さ約30cmのインパクトある大きさ（クランクイン！） Yahoo!ニュース",
+      "summary": "『ちいかわ』むちゃでかシリコンライト新登場！ 高さ約30cmのインパクトある大きさ（クランクイン！） Yahoo!ニュース",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-23T10:19:00+09:00",
+      "published_display": "2026-12-23 10:19 JST"
     },
     {
-      "title": "ダイソーにちいかわラッピングシリーズ 全7種が110円で登場 (2026年12月22日掲載) - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnOVVNN0dDMG85NlZsUkNicVBwQzRsQWJlM3JPN3dNWmdMUkxRZnRfTjF6TGpEQmFGRzZpanowY1ZCTnZjOTN0cldDWDFKbEF3OUplczhVQ1c2RFB0UXc?oc=5",
+      "title": "『ちいかわ』むちゃでかシリコンライト新登場！ 高さ約30cmのインパクトある大きさ - ライブドアニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsUkpQVHBfNnVERU50bFFlYXFoYVdpOWhoSzc5TFppS0NKbWxTa2dGYTd3YThRWExfdGFzRl9WbHM2dkVqcmFRQ01vUjFxLV81NkhZTVI0Tjl5NXppdDhJ?oc=5",
       "source": "ライブドアニュース",
-      "snippet": "ダイソーにちいかわラッピングシリーズ 全7種が110円で登場 (2026年12月22日掲載) ライブドアニュース",
-      "summary": "ダイソーにちいかわラッピングシリーズ 全7種が110円で登場 (2026年12月22日掲載) ライブドアニュース",
+      "snippet": "『ちいかわ』むちゃでかシリコンライト新登場！ 高さ約30cmのインパクトある大きさ ライブドアニュース",
+      "summary": "『ちいかわ』むちゃでかシリコンライト新登場！ 高さ約30cmのインパクトある大きさ ライブドアニュース",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2026-12-22T19:35:00+09:00",
-      "published_display": "2026-12-22 19:35 JST"
+      "published_at": "2026-12-23T10:19:00+09:00",
+      "published_display": "2026-12-23 10:19 JST"
     },
     {
-      "title": "【映画ちいかわ】「約3万種あるの！？」「何度でも見に行くよ」特典13～17弾が一挙解禁！元旦からフィナーレまで (LASISA) - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQczlMcjVrdGJaT1NUVVY0dWRSZ20zVkp5TG9PT2hXZEpJcFRtWldTTzI1U2k0NU80WjRObzloWXRHSUQ4NV9nXzExcFZ4N3NOYUZYNGxjZGZMa3hlQW0xYnMybFBsa3NIdVF5NnV6MnBVMFRWX1RXTzN1VE1seGVka2I5R2VZbUhteEJYbkN3?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "【映画ちいかわ】「約3万種あるの！？」「何度でも見に行くよ」特典13～17弾が一挙解禁！元旦からフィナーレまで (LASISA) Yahoo!ニュース",
-      "summary": "【映画ちいかわ】「約3万種あるの！？」「何度でも見に行くよ」特典13～17弾が一挙解禁！元旦からフィナーレまで (LASISA) Yahoo!ニュース",
-      "category_key": "anime",
-      "category_label": "アニメ・映画",
-      "published_at": "2026-12-22T19:32:08+09:00",
-      "published_display": "2026-12-22 19:32 JST"
-    },
-    {
-      "title": "ダイソー『ちいかわ』新商品が登場！ ギフトラッピンググッズ7種類を展開 - クランクイン！",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxMHZXQ01mdmoyazRRQUQtbXItbzRhUzl2bDc3cGNfaXRqU1hZbHVUak5nM21DN3IydXdrcDJuZzlrZUx0bUN0VVhUSTRMNmE5RGthM25nVlUyMGQ3VXVkSUJmelF4UHZFRjlDbw?oc=5",
-      "source": "クランクイン！",
-      "snippet": "ダイソー『ちいかわ』新商品が登場！ ギフトラッピンググッズ7種類を展開 クランクイン！",
-      "summary": "ダイソー『ちいかわ』新商品が登場！ ギフトラッピンググッズ7種類を展開 クランクイン！",
+      "title": "『ちいかわ』『ハチワレ』『うさぎ』が大きなルームライトに！存在感たっぷりの「むちゃでかシリコンライト」3種を新発売 - 千葉テレビ放送株式会社",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SYVVjempmZFRIWUREVlJVdEhKVTVqVmJ6THRQa01DaUtCLVdRbXVWc0FVckpnSXF3dEx1MFRBSnNId19MV2pjemJ4UE1iclpIdHl3YmREb1VKLUFqbkNB?oc=5",
+      "source": "千葉テレビ放送株式会社",
+      "snippet": "『ちいかわ』『ハチワレ』『うさぎ』が大きなルームライトに！存在感たっぷりの「むちゃでかシリコンライト」3種を新発売 千葉テレビ放送株式会社",
+      "summary": "『ちいかわ』『ハチワレ』『うさぎ』が大きなルームライトに！存在感たっぷりの「むちゃでかシリコンライト」3種を新発売 千葉テレビ放送株式会社",
       "category_key": "goods",
       "category_label": "グッズ",
-      "published_at": "2026-12-22T19:13:00+09:00",
-      "published_display": "2026-12-22 19:13 JST"
+      "published_at": "2026-12-23T10:02:57+09:00",
+      "published_display": "2026-12-23 10:02 JST"
     },
     {
-      "title": "ダイソー『ちいかわ』新商品が登場！ ギフトラッピンググッズ7種類を展開（クランクイン！） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56UDFfS3FOci1xYTVPSGY4dmJ1eEwtSmZWY0RRbjhTTXB1blRKdlN1U053TXhHdGt3UE9tMk5sSnZrcUNYVk9RdzUzYzJ6RTJWZWxSaHZqOURQamNaRXFpc3VvZ0lRSWp6dzYtY2JtY1MxTWJHUXpOLS1za2hfU0k?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "ダイソー『ちいかわ』新商品が登場！ ギフトラッピンググッズ7種類を展開（クランクイン！） Yahoo!ニュース",
-      "summary": "ダイソー『ちいかわ』新商品が登場！ ギフトラッピンググッズ7種類を展開（クランクイン！） Yahoo!ニュース",
+      "title": "『ちいかわ』『ハチワレ』『うさぎ』が 大きなルームライトに！ 存在感たっぷりの「むちゃでかシリコンライト」3種を新発売 - アットプレス",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3V2ZOc0NFaWFyN0tOZGtfR2lXQmV5THBNUmkyVGdQWlhGNEJJS0NfdHRmVllUaWlKXy1QMzJRT0JyajdoNGx5S3FzelNIdw?oc=5",
+      "source": "アットプレス",
+      "snippet": "『ちいかわ』『ハチワレ』『うさぎ』が 大きなルームライトに！ 存在感たっぷりの「むちゃでかシリコンライト」3種を新発売 アットプレス",
+      "summary": "『ちいかわ』『ハチワレ』『うさぎ』が 大きなルームライトに！ 存在感たっぷりの「むちゃでかシリコンライト」3種を新発売 アットプレス",
       "category_key": "goods",
       "category_label": "グッズ",
-      "published_at": "2026-12-22T19:13:00+09:00",
-      "published_display": "2026-12-22 19:13 JST"
+      "published_at": "2026-12-23T10:00:00+09:00",
+      "published_display": "2026-12-23 10:00 JST"
     },
     {
-      "title": "ダイソー『ちいかわ』新商品が登場！ ギフトラッピンググッズ7種類を展開 (クランクイン！) - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVWpGanpacWNvSlZMX0xCQmNGTHNrQ3BNQWdSNjZuRnQxYVoyWG5HT3l3b3R4VmxEQkdvb1lVbk41Z2FrWWtfMnNyZTh6c1F1Y3RrVDVGZUxfek80MW02MHBMOXhBd2RWNlJxOG5UbVEwb2NCUTNnZ3E1d0w4eHBXanhzRVN4dlZnLXBWbTN3?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "ダイソー『ちいかわ』新商品が登場！ ギフトラッピンググッズ7種類を展開 (クランクイン！) Yahoo!ニュース",
-      "summary": "ダイソー『ちいかわ』新商品が登場！ ギフトラッピンググッズ7種類を展開 (クランクイン！) Yahoo!ニュース",
+      "title": "「ちいかわ」おかおポーチ（ともだちたくさん！編）やボンボンドロップシールなど、新商品が1月8日よりちいかわマーケットにて発売！ - インサイド",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmc01IUUtWRmloT0FGMC1NMXBNX1UxMUVTV1RBSUtURm9KZlZYcm5JSmRXdXkyTEN4Ukc5bEo5RnhDdVRTVHJzd2tVX2IzVGNqWlFBd3JVNjIwMXV4QU1jdmQwUTZVdmNWUGc?oc=5",
+      "source": "インサイド",
+      "snippet": "「ちいかわ」おかおポーチ（ともだちたくさん！編）やボンボンドロップシールなど、新商品が1月8日よりちいかわマーケットにて発売！ インサイド",
+      "summary": "「ちいかわ」おかおポーチ（ともだちたくさん！編）やボンボンドロップシールなど、新商品が1月8日よりちいかわマーケットにて発売！ インサイド",
       "category_key": "goods",
       "category_label": "グッズ",
-      "published_at": "2026-12-22T19:13:00+09:00",
-      "published_display": "2026-12-22 19:13 JST"
+      "published_at": "2026-12-23T09:50:02+09:00",
+      "published_display": "2026-12-23 09:50 JST"
     },
     {
-      "title": "ダイソー『ちいかわ』新商品が登場！ ギフトラッピンググッズ7種類を展開 - クランクイン！",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Gc2ZyNGdfU1c5UVpFb0luUjE1RHRITmdVUzJUU0tiVDFYTXJ3ZHRzNkE0MklPMGZRbzM3TG9PLW5SNFgwaEJkdFpyODQ5TnYzUzZPZQ?oc=5",
-      "source": "クランクイン！",
-      "snippet": "ダイソー『ちいかわ』新商品が登場！ ギフトラッピンググッズ7種類を展開 クランクイン！",
-      "summary": "ダイソー『ちいかわ』新商品が登場！ ギフトラッピンググッズ7種類を展開 クランクイン！",
+      "title": "「ちいかわ」おかおポーチ（ともだちたくさん！編）やボンボンドロップシールなど、新商品が1月8日よりちいかわマーケットにて発売！ - ｄメニューニュース",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMWVmVm5aRThYSFVoNU96d01uVEJqVUpJZVF0eDdiNzFzZzcwRHpwVEQ2QXlNYk5ReERGRk91cjNJaW84U2ppbEhfc1lLejcwVWhTU3ViQndCemVqeEpRRlNyaF85MHh3Mmx3NVNWRkZsY25ZaTBoLVdXN0VYc3hPSEJEUWxDU3JSdkdpZHJiVnlhNFVleE1jeE4zOGRSSF9BLTY1b1FQZVZTczg2T19UVkNHbEhaTnA4ODNqMVhCOHVCbWhjTEJjd2Z5WW9TRDhKdXUtMTFUb9IBhwFBVV95cUxOTDg1cmNBYWxyUTltQ3ZlVGtZcW1rbmFoREhRZHBjTnYzd2tqcWdHN0NiMFQtWDdMY0h1dHZiTjRaU3ljcVlSX25TcmxYNE90TEl3NE4xTXNWWDNDSmRjXzh6TmM3X0VieU5ZZWstdVlrdm5EcnFJdG9KRjNsMjFHRHVsVW00cGc?oc=5",
+      "source": "ｄメニューニュース",
+      "snippet": "「ちいかわ」おかおポーチ（ともだちたくさん！編）やボンボンドロップシールなど、新商品が1月8日よりちいかわマーケットにて発売！ ｄメニューニュース",
+      "summary": "「ちいかわ」おかおポーチ（ともだちたくさん！編）やボンボンドロップシールなど、新商品が1月8日よりちいかわマーケットにて発売！ ｄメニューニュース",
       "category_key": "goods",
       "category_label": "グッズ",
-      "published_at": "2026-12-22T19:13:00+09:00",
-      "published_display": "2026-12-22 19:13 JST"
-    },
-    {
-      "title": "「映画ちいかわ」チャームフィギュア、アクスタ、コマフィルム…入場者特典がモリモリ!! 第17弾まで一挙発表、フィナーレまで駆け抜ける！ - アニメ！アニメ！",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YNmZkeFNJZFA4NVlJeTJST0VyQURHaG4tUGlfb25uMUI5US1qLXFwWlc2ajlDT3VTeHlhYU00RTB0ZTBadlN4Yk1YSzB3YjRiUnpTNTNGYzVYLU14ZUFTbC1B?oc=5",
-      "source": "アニメ！アニメ！",
-      "snippet": "「映画ちいかわ」チャームフィギュア、アクスタ、コマフィルム…入場者特典がモリモリ!! 第17弾まで一挙発表、フィナーレまで駆け抜ける！ アニメ！アニメ！",
-      "summary": "「映画ちいかわ」チャームフィギュア、アクスタ、コマフィルム…入場者特典がモリモリ!! 第17弾まで一挙発表、フィナーレまで駆け抜ける！ アニメ！アニメ！",
-      "category_key": "anime",
-      "category_label": "アニメ・映画",
-      "published_at": "2026-12-22T19:00:03+09:00",
-      "published_display": "2026-12-22 19:00 JST"
-    },
-    {
-      "title": "「映画ちいかわ」チャームフィギュア、アクスタ、コマフィルム…入場者特典がモリモリ!! 第17弾まで一挙発表、フィナーレまで駆け抜ける！ (アニメ！アニメ！) - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdW1oUzdhdmxrUTJUNm9nbWM5R2dVNk9ONGlzTzhiRjFBaTZTSlhLbUM1TFE5RnhsbFFMUVhhLTBNODYzNldUeEk1WU1pc1ZoR2FNZXVfRFhQMEYyN2hkZFYyVUJlbzhvOHRQUHYteHFFU2prc2tJTzZPWmdub3Z6Rzd3ZWwtdDdPMWtJRmRn?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "「映画ちいかわ」チャームフィギュア、アクスタ、コマフィルム…入場者特典がモリモリ!! 第17弾まで一挙発表、フィナーレまで駆け抜ける！ (アニメ！アニメ！) Yahoo!ニュース",
-      "summary": "「映画ちいかわ」チャームフィギュア、アクスタ、コマフィルム…入場者特典がモリモリ!! 第17弾まで一挙発表、フィナーレまで駆け抜ける！ (アニメ！アニメ！) Yahoo!ニュース",
-      "category_key": "anime",
-      "category_label": "アニメ・映画",
-      "published_at": "2026-12-22T19:00:03+09:00",
-      "published_display": "2026-12-22 19:00 JST"
+      "published_at": "2026-12-23T09:50:00+09:00",
+      "published_display": "2026-12-23 09:50 JST"
     }
   ]
 }
