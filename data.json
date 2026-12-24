@@ -1,8 +1,8 @@
 {
   "site_title": "ちいかわぽけっと",
   "query": "ちいかわ",
-  "generated_at": "2026-12-24T12:55:51.095006+09:00",
-  "generated_at_jst": "2026-12-24 12:55 JST",
+  "generated_at": "2026-12-25T02:59:59.361193+09:00",
+  "generated_at_jst": "2026-12-25 02:59 JST",
   "update_interval_hours": 12,
   "sources": [
     {
@@ -18,145 +18,62 @@
       "icon": "🎀"
     },
     {
-      "key": "anime",
-      "label": "アニメ・映画",
-      "count": 1,
-      "icon": "🎬"
-    },
-    {
       "key": "event",
       "label": "イベント",
-      "count": 1,
+      "count": 3,
       "icon": "🌟"
     },
     {
       "key": "other",
       "label": "そのほか",
-      "count": 3,
+      "count": 2,
       "icon": "🌱"
     }
   ],
   "items": [
     {
-      "title": "神戸風月堂「ちいかわミニゴーフル」に新デザイン3種 ちいかわ・ハチワレ・うさぎがエンボス缶に（リアルサウンド） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iWW5xWE1qN1Etdk1HVDVsbWFBWVRneXF5VW1OWDRBNUlEZUJTQXFxdVEteFdkYzBGN1M0NTBEV1dOQmVOZ1RmZnNlTTBMRmFVTEhsYnVSYW1YTWJXa0VXNnB1SGhEeUd3RUlVLVE0ZGZKZ25WTG5IM3Q5cGhTTXc?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "神戸風月堂「ちいかわミニゴーフル」に新デザイン3種 ちいかわ・ハチワレ・うさぎがエンボス缶に（リアルサウンド） Yahoo!ニュース",
-      "summary": "神戸風月堂「ちいかわミニゴーフル」に新デザイン3種 ちいかわ・ハチワレ・うさぎがエンボス缶に（リアルサウンド） Yahoo!ニュース",
+      "title": "『ちいかわ』クリスマス更新（12/24）。島二郎からのプレゼント、でも相手が… - 電撃オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FT2FCWFpPSENmbmFWRlhaNGt4TDV4Wl91M2lFVy1YNWllZm9rQ295aGNrMkRzcHcyUVhUNk9nLVBNN2t6Z1lKZm8wcnZXS0l6U2FacVdjVEdsUQ?oc=5",
+      "source": "電撃オンライン",
+      "snippet": "『ちいかわ』クリスマス更新（12/24）。島二郎からのプレゼント、でも相手が… 電撃オンライン",
+      "summary": "『ちいかわ』クリスマス更新（12/24）。島二郎からのプレゼント、でも相手が… 電撃オンライン",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2026-12-24T12:30:09+09:00",
-      "published_display": "2026-12-24 12:30 JST"
+      "published_at": "2026-12-25T02:07:00+09:00",
+      "published_display": "2026-12-25 02:07 JST"
     },
     {
-      "title": "ふわふわで手触り抜群！「ちいかわ」マスコット付きしっぽシュシュがカプセルトイ展開、モモンガやあの子含む全5種ラインナップ - インサイド",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xMHJTX1VfckI3NWluVHltbGF5YjN4M0w0MWViNkJPdlV5b3pKSjRmVi1iNHpybHRacmpOMTBzblVSWjZVY2xPZ0VYQ1JzbDZSdy0xQV96NFZnVDJVRG9BMk5hTTBSWkpXa0E?oc=5",
-      "source": "インサイド",
-      "snippet": "ふわふわで手触り抜群！「ちいかわ」マスコット付きしっぽシュシュがカプセルトイ展開、モモンガやあの子含む全5種ラインナップ インサイド",
-      "summary": "ふわふわで手触り抜群！「ちいかわ」マスコット付きしっぽシュシュがカプセルトイ展開、モモンガやあの子含む全5種ラインナップ インサイド",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-24T12:25:02+09:00",
-      "published_display": "2026-12-24 12:25 JST"
-    },
-    {
-      "title": "ちいかわ、アリババ・サムスンも動かす 初の海外ベーカリー・遊園地、アジアで商機拡大 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HT1djeEVnOWlMTE9SelRlS1A4Ykx2SzRMYW43cnF6QWpmWFpyV1U1YWxBVmhPa3dobi1QVFdLS2hCT3psSExQSE1lLXhTY0xyb0p5and6ZzBlTEpNWWFHeU9ydFlqYlY0eFFzNg?oc=5",
-      "source": "日本経済新聞",
-      "snippet": "ちいかわ、アリババ・サムスンも動かす 初の海外ベーカリー・遊園地、アジアで商機拡大 日本経済新聞",
-      "summary": "ちいかわ、アリババ・サムスンも動かす 初の海外ベーカリー・遊園地、アジアで商機拡大 日本経済新聞",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-24T12:20:15+09:00",
-      "published_display": "2026-12-24 12:20 JST"
-    },
-    {
-      "title": "ちいかわクリスマスマーケット「ちいかわまん」が異物混入を受け販売停止 - Excite エキサイト",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DNEhYc1ZBMW02YWxlelpvMGJNWkc0d24wREVHeW1XVzlSRnl3REhGWU9pcTQ5c3ZJZVdLeE1IVGxYMXdMMndkQ0lqaDFnOHV4cldwcWFxRWhmWUlXY0pwWUtmNDREM3hvbUVCeW03SWdENTRPYWow?oc=5",
-      "source": "Excite エキサイト",
-      "snippet": "ちいかわクリスマスマーケット「ちいかわまん」が異物混入を受け販売停止 Excite エキサイト",
-      "summary": "ちいかわクリスマスマーケット「ちいかわまん」が異物混入を受け販売停止 Excite エキサイト",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-24T12:04:00+09:00",
-      "published_display": "2026-12-24 12:04 JST"
-    },
-    {
-      "title": "「ちいかわベーカリー」が北海道初出店 大丸札幌店で期間限定ポップアップショップ開催へ（リアルサウンド） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWR2pJWUx0Qjh4Q0Q3aDMxdWQ0MUhVWnEzNTRBZkR6a3ZhbDRqQjZBd0ZjMldpcTZlQVBKZURJTWtoZUdkT2ZlaVNUVENhWXJacGdTTUhGUk5vdWx3Rm0tWWdKTUoxaWhYNUhxRWk4LUkyTFZGLU9hdjY4XzhhNXM?oc=5",
+      "title": "「ちいかわ」のプラキット「ちいプラ」より「ちいかわと自転車」＆「ハチワレと自転車」本日発売！（HOBBY Watch） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rbk9vbkRyT05UT19wVzJTbEg0dkhHU28yLUhoZ3Zlc1ZXOHNHN2Y3OGxLXzZSRkxPQUNodE5BYW5NQ0w1OElsbXBxMFhqZ2g4M0N6SHJsUFNiV3h6NmxyR3pPWWxfSXZtdnRGdGpCZk9XNFRvbzVjSFpZdE9qTk0?oc=5",
       "source": "Yahoo!ニュース",
-      "snippet": "「ちいかわベーカリー」が北海道初出店 大丸札幌店で期間限定ポップアップショップ開催へ（リアルサウンド） Yahoo!ニュース",
-      "summary": "「ちいかわベーカリー」が北海道初出店 大丸札幌店で期間限定ポップアップショップ開催へ（リアルサウンド） Yahoo!ニュース",
+      "snippet": "「ちいかわ」のプラキット「ちいプラ」より「ちいかわと自転車」＆「ハチワレと自転車」本日発売！（HOBBY Watch） Yahoo!ニュース",
+      "summary": "「ちいかわ」のプラキット「ちいプラ」より「ちいかわと自転車」＆「ハチワレと自転車」本日発売！（HOBBY Watch） Yahoo!ニュース",
       "category_key": "goods",
       "category_label": "グッズ",
-      "published_at": "2026-12-24T12:01:24+09:00",
-      "published_display": "2026-12-24 12:01 JST"
+      "published_at": "2026-12-25T00:10:48+09:00",
+      "published_display": "2026-12-25 00:10 JST"
     },
     {
-      "title": "『ちいかわ』バレンタイン限定衣装のちいかわたちが登場♪ ちいかわパークで1月14日から期間限定イベント開催 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yX0pqdWZzUV9tRmpGb2pBcHdDWkV2RFhwV1ZaZ20wMHpFVmN4bDg2S09qenZRdTdXbGpLMUNadzZGWDFKUFkxUkE4Zl9Ua0lpMlVUZXQ0UjYwZzZ4T0pQd21WUTFYTWFv?oc=5",
-      "source": "ニコニコニュース",
-      "snippet": "『ちいかわ』バレンタイン限定衣装のちいかわたちが登場♪ ちいかわパークで1月14日から期間限定イベント開催 ニコニコニュース",
-      "summary": "『ちいかわ』バレンタイン限定衣装のちいかわたちが登場♪ ちいかわパークで1月14日から期間限定イベント開催 ニコニコニュース",
+      "title": "「ちいかわ」のプラキット「ちいプラ」より「ちいかわと自転車」＆「ハチワレと自転車」本日発売！ - ライブドアニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MRjVUeDJ0d0twcFlwNWZDWWZFbjdtam9zdWpBWm1xQ2hjb25CaUQ1ZlVrZU5WcENBUVRfV0licUVZVmhqNG5XVUZhd0d2QnZIVFBsQVk2c2doZzlFZGFv?oc=5",
+      "source": "ライブドアニュース",
+      "snippet": "「ちいかわ」のプラキット「ちいプラ」より「ちいかわと自転車」＆「ハチワレと自転車」本日発売！ ライブドアニュース",
+      "summary": "「ちいかわ」のプラキット「ちいプラ」より「ちいかわと自転車」＆「ハチワレと自転車」本日発売！ ライブドアニュース",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-25T00:00:00+09:00",
+      "published_display": "2026-12-25 00:00 JST"
+    },
+    {
+      "title": "【ちいかわ】予約なしで買えるセブンちいかわふわふわクリスマスケーキをレポ！#スイーツ部｜＠BAILA（バイラ） - BAILA（バイラ）",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwT0Mwbkw5dGV4cmthOTZMdWFIYkhrazFNQUlRdmJZUWcxaWtuNl93VmZTNkdSUmxNc3dKZnRaLUpyTUlMSFlzNnlDbW1JLUppaVowNVlzSE5NSS1jbFJN?oc=5",
+      "source": "BAILA（バイラ）",
+      "snippet": "【ちいかわ】予約なしで買えるセブンちいかわふわふわクリスマスケーキをレポ！#スイーツ部｜＠BAILA（バイラ） BAILA（バイラ）",
+      "summary": "【ちいかわ】予約なしで買えるセブンちいかわふわふわクリスマスケーキをレポ！#スイーツ部｜＠BAILA（バイラ） BAILA（バイラ）",
       "category_key": "event",
       "category_label": "イベント",
-      "published_at": "2026-12-24T12:00:28+09:00",
-      "published_display": "2026-12-24 12:00 JST"
-    },
-    {
-      "title": "ちいかわクリスマスマーケット「ちいかわまん」販売停止 - 肉あんからプラスチック片 - マイナビニュース",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Od2FjeGpmeDVzU3E0X2hvWlRsWDNLR0RqYUFYOXlMS09iRERNRTFpUmkzRFdiZDYyaFMyLTdSMXlIVmxYYnpObFFFR1pfYXNfMEFVNjBFR3UwRnJz?oc=5",
-      "source": "マイナビニュース",
-      "snippet": "ちいかわクリスマスマーケット「ちいかわまん」販売停止 - 肉あんからプラスチック片 マイナビニュース",
-      "summary": "ちいかわクリスマスマーケット「ちいかわまん」販売停止 - 肉あんからプラスチック片 マイナビニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-24T12:00:24+09:00",
-      "published_display": "2026-12-24 12:00 JST"
-    },
-    {
-      "title": "『ちいかわ』新たな特典発表でネットざわつく 第17弾フィナーレに「エグイって」 - オリコンニュース",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tdVBNeE93SzFnZFpUY2lxQTdnUEVfRkV6cFcxNjh0Y2ZtQkwybzFmaGhoRHhRMy0xWDk4YlFWWXU5TTRwSW5Ka2MteG1JTkU?oc=5",
-      "source": "オリコンニュース",
-      "snippet": "『ちいかわ』新たな特典発表でネットざわつく 第17弾フィナーレに「エグイって」 オリコンニュース",
-      "summary": "『ちいかわ』新たな特典発表でネットざわつく 第17弾フィナーレに「エグイって」 オリコンニュース",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-24T11:50:00+09:00",
-      "published_display": "2026-12-24 11:50 JST"
-    },
-    {
-      "title": "『ちいかわ』新たな特典発表でネットざわつく 第17弾フィナーレに「エグイって」 - ｄメニューニュース",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVjg1TVNZbHpEOWxfbDRaYWozSGItQTBsaTNmX1UyWER4MHVlck5ZekFmd3UyQU9oWW15U1lsdUF2eVhrTXg0Wi0xdlltN3ROa1E2Q01pWC1MMlpFcjhFYWpnRkNrNHNrMk82MXIyeVQ4bDdaSVNwN2hzQ3VkT2stMtIBhgFBVV95cUxNWE5ReEtOSDF1SVdNNVpRcVZnUFppUzVSVHZmZ3kzeXBaa1FQcWE3Tzg2QmpwU2QtdFNlSi1sN3JTNGxlcmVYN09KamVrNlVGbFNCLW9mQ2FYX05DRVJfX3hEZWNrdnd2QlpmTm9tUlJ3WlFPT3VQbXMyRjNyTzhZdE54WFpyUQ?oc=5",
-      "source": "ｄメニューニュース",
-      "snippet": "『ちいかわ』新たな特典発表でネットざわつく 第17弾フィナーレに「エグイって」 ｄメニューニュース",
-      "summary": "『ちいかわ』新たな特典発表でネットざわつく 第17弾フィナーレに「エグイって」 ｄメニューニュース",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-24T11:50:00+09:00",
-      "published_display": "2026-12-24 11:50 JST"
-    },
-    {
-      "title": "ちいかわクリスマスマーケット「ちいかわまん」が異物混入を受け販売停止 - GAME Watch",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wWU4wNnEtcHViNmIwVzRTQ084QjczNnAwNmp3Mkd0dG1rTXE2bENOMmh5V3FUUkwyclVWTklSRjNfUVk3aFptMGt6b0NoS3p0SnpJamZDT09uUC1nRXc0NVJ0Z1lCUQ?oc=5",
-      "source": "GAME Watch",
-      "snippet": "ちいかわクリスマスマーケット「ちいかわまん」が異物混入を受け販売停止 GAME Watch",
-      "summary": "ちいかわクリスマスマーケット「ちいかわまん」が異物混入を受け販売停止 GAME Watch",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-24T11:45:26+09:00",
-      "published_display": "2026-12-24 11:45 JST"
-    },
-    {
-      "title": "「ちいかわ」ハチワレ、うさぎがむちゃでかッ!!約30cmの大きなルームライトが登場☆ - アニメ！アニメ！",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xM3ctUVVielpsRF9SeUloQlVmRTNPZ01uTy1CUkJtYk4wcUJ4WjRLUDZuU0JmZ0ZTQVpxNHYzYXZTVGZjcTM3ZnB4TVBKRzJBYWl0ako3LVhJLW1UVjZEV1dn?oc=5",
-      "source": "アニメ！アニメ！",
-      "snippet": "「ちいかわ」ハチワレ、うさぎがむちゃでかッ!!約30cmの大きなルームライトが登場☆ アニメ！アニメ！",
-      "summary": "「ちいかわ」ハチワレ、うさぎがむちゃでかッ!!約30cmの大きなルームライトが登場☆ アニメ！アニメ！",
-      "category_key": "anime",
-      "category_label": "アニメ・映画",
-      "published_at": "2026-12-24T11:45:03+09:00",
-      "published_display": "2026-12-24 11:45 JST"
+      "published_at": "2026-12-24T23:15:00+09:00",
+      "published_display": "2026-12-24 23:15 JST"
     },
     {
       "title": "ちいかわクリスマスマーケット【公式】X(@chiikawa_xmas）から - スポニチ Sponichi Annex",
@@ -166,8 +83,85 @@
       "summary": "ちいかわクリスマスマーケット【公式】X(@chiikawa_xmas）から スポニチ Sponichi Annex",
       "category_key": "goods",
       "category_label": "グッズ",
-      "published_at": "2026-12-24T11:44:54+09:00",
-      "published_display": "2026-12-24 11:44 JST"
+      "published_at": "2026-12-24T22:50:41+09:00",
+      "published_display": "2026-12-24 22:50 JST"
+    },
+    {
+      "title": "『ちいかわ』デザインのマルチカラーパウダーが販売中。“ちいかわピンク”や“ハチワレブルー”など全6色！ - 電撃オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RRS1LVEs3T1VhOHd4dE01MHdpSTNHd1FSbWl5Y0ZxY093ZmE5Uy1GODUzQklXRGJacGV3S00zb0JkWjhlRkVRYzNfQU5tekFkZVFYUDlIVHJYdw?oc=5",
+      "source": "電撃オンライン",
+      "snippet": "『ちいかわ』デザインのマルチカラーパウダーが販売中。“ちいかわピンク”や“ハチワレブルー”など全6色！ 電撃オンライン",
+      "summary": "『ちいかわ』デザインのマルチカラーパウダーが販売中。“ちいかわピンク”や“ハチワレブルー”など全6色！ 電撃オンライン",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-24T20:52:00+09:00",
+      "published_display": "2026-12-24 20:52 JST"
+    },
+    {
+      "title": "「戦犯ちゃん」がプライズ化！ちいかわバレンタインがまぐちポーチなど駆け込み新作ラッシュ (2026年12月24日掲載) - ライブドアニュース",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HeVJQYlNULUxfbGdFdmxGS3RoR2Znc0s5VTBvT1FvQW9tcmxGT2Frbk5ITTYwMnRRRkJSR1hlWHlvRVlLZ0dleFJRcVNBbTJ0alVqOXpJU2NQRUV1X0E?oc=5",
+      "source": "ライブドアニュース",
+      "snippet": "「戦犯ちゃん」がプライズ化！ちいかわバレンタインがまぐちポーチなど駆け込み新作ラッシュ (2026年12月24日掲載) ライブドアニュース",
+      "summary": "「戦犯ちゃん」がプライズ化！ちいかわバレンタインがまぐちポーチなど駆け込み新作ラッシュ (2026年12月24日掲載) ライブドアニュース",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-24T20:43:17+09:00",
+      "published_display": "2026-12-24 20:43 JST"
+    },
+    {
+      "title": "「最後の最後までとんでもない」 トラブル続いた「ちいかわ」イベント最終日直前にもまさかのアナウンス - au Webポータル",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aS3ozOXVYMENXNDVhVlhHdjlJUU9DbUFoNHFRSHFLRFREbG5sWG16OVhQWTJSVmIzcWx2YXdOamtKY1BxMGtuaThKOUFUSWc5SWxWclJHUjFrVjdzcHFoUXBJaElYRHlyRmVlNzlR?oc=5",
+      "source": "au Webポータル",
+      "snippet": "「最後の最後までとんでもない」 トラブル続いた「ちいかわ」イベント最終日直前にもまさかのアナウンス au Webポータル",
+      "summary": "「最後の最後までとんでもない」 トラブル続いた「ちいかわ」イベント最終日直前にもまさかのアナウンス au Webポータル",
+      "category_key": "event",
+      "category_label": "イベント",
+      "published_at": "2026-12-24T19:22:31+09:00",
+      "published_display": "2026-12-24 19:22 JST"
+    },
+    {
+      "title": "「最後の最後までとんでもない」 トラブル続いた「ちいかわ」イベント最終日直前にもまさかのアナウンス - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oZUNicmQzRGFJRlBrbGpXRVpmTV96ZklENWtEMm5XU2xETzFZMHhDVEV3MnJqM3FmZWhhbXBTMmxBc2xmajJISTdwVXRKaVgtc0VwSDF1WEs4NWMzeE9nck1PSzVKUlN2aEE3N0FyaDJBYkQxSE43cFNYODRsUzQ?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "「最後の最後までとんでもない」 トラブル続いた「ちいかわ」イベント最終日直前にもまさかのアナウンス Yahoo!ニュース",
+      "summary": "「最後の最後までとんでもない」 トラブル続いた「ちいかわ」イベント最終日直前にもまさかのアナウンス Yahoo!ニュース",
+      "category_key": "event",
+      "category_label": "イベント",
+      "published_at": "2026-12-24T19:00:00+09:00",
+      "published_display": "2026-12-24 19:00 JST"
+    },
+    {
+      "title": "「ちいかわクリスマスマーケット」最終日前日に「ちいかわまん」販売停止 (2026年12月24日掲載) - ライブドアニュース",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5URThPR2RzMVRLSnBHOFFTcDE0aGNseDRQUEhPcFdabm1NbkxSTGNLT2tzSGtpV1dhT3pER04wNzBTSFpzcFVJM2UyTkRRMDBBQkRJWlRSSlludE5wR0E?oc=5",
+      "source": "ライブドアニュース",
+      "snippet": "「ちいかわクリスマスマーケット」最終日前日に「ちいかわまん」販売停止 (2026年12月24日掲載) ライブドアニュース",
+      "summary": "「ちいかわクリスマスマーケット」最終日前日に「ちいかわまん」販売停止 (2026年12月24日掲載) ライブドアニュース",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-24T19:00:00+09:00",
+      "published_display": "2026-12-24 19:00 JST"
+    },
+    {
+      "title": "『ちいかわ』のプラキット「ちいプラ」がついに登場！第1弾の「ちいかわと自転車」「ハチワレと自転車」を発売直前レビュー！ふたつのキットをあわせればふたり乗り自転車も再現可能！ - 電撃ホビーウェブ",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwUmd6NGo2cVoyMUxmUXI4WllWZVo5QUZDa0NNUl95NXdIZTZteWZtcGx6b3h4dTVwYTJFUkJ3T0kwUlZWZ2hpYm1UWXJuV0NNSmNKYg?oc=5",
+      "source": "電撃ホビーウェブ",
+      "snippet": "『ちいかわ』のプラキット「ちいプラ」がついに登場！第1弾の「ちいかわと自転車」「ハチワレと自転車」を発売直前レビュー！ふたつのキットをあわせればふたり乗り自転車も再現可能！ 電撃ホビーウェブ",
+      "summary": "『ちいかわ』のプラキット「ちいプラ」がついに登場！第1弾の「ちいかわと自転車」「ハチワレと自転車」を発売直前レビュー！ふたつのキットをあわせればふたり乗り自転車も再現可能！ 電撃ホビーウェブ",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-24T19:00:00+09:00",
+      "published_display": "2026-12-24 19:00 JST"
+    },
+    {
+      "title": "「お年玉無くなっちゃうッッッ!!!」映画「ちいかわ」第13弾～第17弾までの入プレ一挙公開…怒涛のグッズ配布に歓喜の声 - WEBザテレビジョン",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5XWkZLdGJMYlI2TDd4d0tlQW1mQ0RUMjVqY3RQQ0hCa2I1RVBXUnRHSVFETmlyZkJRaWhSX0todU1XcVhOblpTeXBJblE5QQ?oc=5",
+      "source": "WEBザテレビジョン",
+      "snippet": "「お年玉無くなっちゃうッッッ!!!」映画「ちいかわ」第13弾～第17弾までの入プレ一挙公開…怒涛のグッズ配布に歓喜の声 WEBザテレビジョン",
+      "summary": "「お年玉無くなっちゃうッッッ!!!」映画「ちいかわ」第13弾～第17弾までの入プレ一挙公開…怒涛のグッズ配布に歓喜の声 WEBザテレビジョン",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-24T18:27:02+09:00",
+      "published_display": "2026-12-24 18:27 JST"
     }
   ]
 }
