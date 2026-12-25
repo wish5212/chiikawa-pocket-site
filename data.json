@@ -1,8 +1,8 @@
 {
   "site_title": "ちいかわぽけっと",
   "query": "ちいかわ",
-  "generated_at": "2026-12-25T02:59:59.361193+09:00",
-  "generated_at_jst": "2026-12-25 02:59 JST",
+  "generated_at": "2026-12-25T12:41:35.012927+09:00",
+  "generated_at_jst": "2026-12-25 12:41 JST",
   "update_interval_hours": 12,
   "sources": [
     {
@@ -14,154 +14,160 @@
     {
       "key": "goods",
       "label": "グッズ",
-      "count": 7,
+      "count": 1,
       "icon": "🎀"
     },
     {
-      "key": "event",
-      "label": "イベント",
+      "key": "collab",
+      "label": "コラボ",
+      "count": 1,
+      "icon": "🍰"
+    },
+    {
+      "key": "anime",
+      "label": "アニメ・映画",
       "count": 3,
-      "icon": "🌟"
+      "icon": "🎬"
     },
     {
       "key": "other",
       "label": "そのほか",
-      "count": 2,
+      "count": 7,
       "icon": "🌱"
     }
   ],
   "items": [
     {
-      "title": "『ちいかわ』クリスマス更新（12/24）。島二郎からのプレゼント、でも相手が… - 電撃オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FT2FCWFpPSENmbmFWRlhaNGt4TDV4Wl91M2lFVy1YNWllZm9rQ295aGNrMkRzcHcyUVhUNk9nLVBNN2t6Z1lKZm8wcnZXS0l6U2FacVdjVEdsUQ?oc=5",
-      "source": "電撃オンライン",
-      "snippet": "『ちいかわ』クリスマス更新（12/24）。島二郎からのプレゼント、でも相手が… 電撃オンライン",
-      "summary": "『ちいかわ』クリスマス更新（12/24）。島二郎からのプレゼント、でも相手が… 電撃オンライン",
+      "title": "『ちいかわ』台湾の2026年トレンド調査で1位 懸命に働く姿がアジア圏の共感を呼ぶ - KAI-YOU",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBpeE5uNC0xRDdNUWxEQndIUjhmWnZSZDVWOTRDZmhJUHVoTWJsTDU5aExodDRaakZKLUY5OERBbVFZOGoyMy1SeA?oc=5",
+      "source": "KAI-YOU",
+      "snippet": "『ちいかわ』台湾の2026年トレンド調査で1位 懸命に働く姿がアジア圏の共感を呼ぶ KAI-YOU",
+      "summary": "『ちいかわ』台湾の2026年トレンド調査で1位 懸命に働く姿がアジア圏の共感を呼ぶ KAI-YOU",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2026-12-25T02:07:00+09:00",
-      "published_display": "2026-12-25 02:07 JST"
+      "published_at": "2026-12-25T12:32:00+09:00",
+      "published_display": "2026-12-25 12:32 JST"
     },
     {
-      "title": "「ちいかわ」のプラキット「ちいプラ」より「ちいかわと自転車」＆「ハチワレと自転車」本日発売！（HOBBY Watch） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rbk9vbkRyT05UT19wVzJTbEg0dkhHU28yLUhoZ3Zlc1ZXOHNHN2Y3OGxLXzZSRkxPQUNodE5BYW5NQ0w1OElsbXBxMFhqZ2g4M0N6SHJsUFNiV3h6NmxyR3pPWWxfSXZtdnRGdGpCZk9XNFRvbzVjSFpZdE9qTk0?oc=5",
+      "title": "「ちいかわ」島二郎、「コナン」哀ちゃん、「フリーレン」断頭台のアウラ、「花子くん」源光、「夏目」ニャンコ先生たちとメリークリスマス！ 【アニメ・マンガイラストまとめ】 - アニメ！アニメ！",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hdkZSZ1Z2V2Mxb2JFeUQ2SjBOWGpuMHIwMy1HeExTQV85NmMwSGpjcHFYMkQ5Mnpta0FxR01kT284S29SSjlIWkk1T2J5S2pPZ3dzOHNmdTZUYkRMQTFNcTdB?oc=5",
+      "source": "アニメ！アニメ！",
+      "snippet": "「ちいかわ」島二郎、「コナン」哀ちゃん、「フリーレン」断頭台のアウラ、「花子くん」源光、「夏目」ニャンコ先生たちとメリークリスマス！ 【アニメ・マンガイラストまとめ】 アニメ！アニメ！",
+      "summary": "「ちいかわ」島二郎、「コナン」哀ちゃん、「フリーレン」断頭台のアウラ、「花子くん」源光、「夏目」ニャンコ先生たちとメリークリスマス！ 【アニメ・マンガイラストまとめ】 アニメ！アニメ！",
+      "category_key": "anime",
+      "category_label": "アニメ・映画",
+      "published_at": "2026-12-25T12:22:37+09:00",
+      "published_display": "2026-12-25 12:22 JST"
+    },
+    {
+      "title": "定番神戸土産が「ちいかわ」仕様に！前回は“5分で完売”の大盛況だったコラボ「ミニゴーフル」が新登場（オタク総研） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyZk9KdGdzU3QxTkdDcnk5Y1BfUnE0dEF4bHZLWmNWbndVNnJnS0paSzBEc3JNT3pxazVFZFZMVkNpMERvcm52MkxZTHRSOEQtaXVxZ3g3QmxleXJKX0thSWtkZHUzN2RPNGYwdUR5QXdRbXBwQUVRZnYxTFBDOUE?oc=5",
       "source": "Yahoo!ニュース",
-      "snippet": "「ちいかわ」のプラキット「ちいプラ」より「ちいかわと自転車」＆「ハチワレと自転車」本日発売！（HOBBY Watch） Yahoo!ニュース",
-      "summary": "「ちいかわ」のプラキット「ちいプラ」より「ちいかわと自転車」＆「ハチワレと自転車」本日発売！（HOBBY Watch） Yahoo!ニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-25T00:10:48+09:00",
-      "published_display": "2026-12-25 00:10 JST"
+      "snippet": "定番神戸土産が「ちいかわ」仕様に！前回は“5分で完売”の大盛況だったコラボ「ミニゴーフル」が新登場（オタク総研） Yahoo!ニュース",
+      "summary": "定番神戸土産が「ちいかわ」仕様に！前回は“5分で完売”の大盛況だったコラボ「ミニゴーフル」が新登場（オタク総研） Yahoo!ニュース",
+      "category_key": "collab",
+      "category_label": "コラボ",
+      "published_at": "2026-12-25T12:20:00+09:00",
+      "published_display": "2026-12-25 12:20 JST"
     },
     {
-      "title": "「ちいかわ」のプラキット「ちいプラ」より「ちいかわと自転車」＆「ハチワレと自転車」本日発売！ - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MRjVUeDJ0d0twcFlwNWZDWWZFbjdtam9zdWpBWm1xQ2hjb25CaUQ1ZlVrZU5WcENBUVRfV0licUVZVmhqNG5XVUZhd0d2QnZIVFBsQVk2c2doZzlFZGFv?oc=5",
-      "source": "ライブドアニュース",
-      "snippet": "「ちいかわ」のプラキット「ちいプラ」より「ちいかわと自転車」＆「ハチワレと自転車」本日発売！ ライブドアニュース",
-      "summary": "「ちいかわ」のプラキット「ちいプラ」より「ちいかわと自転車」＆「ハチワレと自転車」本日発売！ ライブドアニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-25T00:00:00+09:00",
-      "published_display": "2026-12-25 00:00 JST"
-    },
-    {
-      "title": "【ちいかわ】予約なしで買えるセブンちいかわふわふわクリスマスケーキをレポ！#スイーツ部｜＠BAILA（バイラ） - BAILA（バイラ）",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwT0Mwbkw5dGV4cmthOTZMdWFIYkhrazFNQUlRdmJZUWcxaWtuNl93VmZTNkdSUmxNc3dKZnRaLUpyTUlMSFlzNnlDbW1JLUppaVowNVlzSE5NSS1jbFJN?oc=5",
-      "source": "BAILA（バイラ）",
-      "snippet": "【ちいかわ】予約なしで買えるセブンちいかわふわふわクリスマスケーキをレポ！#スイーツ部｜＠BAILA（バイラ） BAILA（バイラ）",
-      "summary": "【ちいかわ】予約なしで買えるセブンちいかわふわふわクリスマスケーキをレポ！#スイーツ部｜＠BAILA（バイラ） BAILA（バイラ）",
-      "category_key": "event",
-      "category_label": "イベント",
-      "published_at": "2026-12-24T23:15:00+09:00",
-      "published_display": "2026-12-24 23:15 JST"
-    },
-    {
-      "title": "ちいかわクリスマスマーケット【公式】X(@chiikawa_xmas）から - スポニチ Sponichi Annex",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUFXb0N0SHZZa1pzQnQ5MTZ0ZFU0OGEwSnpxX3NqS3NCTXRyWEp0aFhCanJsNGh0NGVzRVBHdnA2ZzFoNVdPcW1IUUZIWVl6VVRkYlM5QXRHbEUxZGNISktlSnhubXNKTVM0OXJjUUxIN19HZUxkc1BmdlFVX1hqLVBvY2ktdnNSUl8tSkhlbEhwVDI2ZEE?oc=5",
-      "source": "スポニチ Sponichi Annex",
-      "snippet": "ちいかわクリスマスマーケット【公式】X(@chiikawa_xmas）から スポニチ Sponichi Annex",
-      "summary": "ちいかわクリスマスマーケット【公式】X(@chiikawa_xmas）から スポニチ Sponichi Annex",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-24T22:50:41+09:00",
-      "published_display": "2026-12-24 22:50 JST"
-    },
-    {
-      "title": "『ちいかわ』デザインのマルチカラーパウダーが販売中。“ちいかわピンク”や“ハチワレブルー”など全6色！ - 電撃オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RRS1LVEs3T1VhOHd4dE01MHdpSTNHd1FSbWl5Y0ZxY093ZmE5Uy1GODUzQklXRGJacGV3S00zb0JkWjhlRkVRYzNfQU5tekFkZVFYUDlIVHJYdw?oc=5",
-      "source": "電撃オンライン",
-      "snippet": "『ちいかわ』デザインのマルチカラーパウダーが販売中。“ちいかわピンク”や“ハチワレブルー”など全6色！ 電撃オンライン",
-      "summary": "『ちいかわ』デザインのマルチカラーパウダーが販売中。“ちいかわピンク”や“ハチワレブルー”など全6色！ 電撃オンライン",
+      "title": "「ちいかわ紅白SPステージ」で「島のうた」「うさぎラップ」「くつずれ」など4曲披露（コミックナタリー） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yaEowdWRmN283WEdCWngzQ2htR3NSMGlINU5waGlyNndZQndENWNoMi1HeFlTVlhraWJoMjRral9rN25PSlR4TXJWS3FONG1xYkxSYUdvb3hSWVdSV1VDN0VoOTlwQ2JFTVVBVk5sWmtNd3NodUZnUjhkSGNxQVk?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "「ちいかわ紅白SPステージ」で「島のうた」「うさぎラップ」「くつずれ」など4曲披露（コミックナタリー） Yahoo!ニュース",
+      "summary": "「ちいかわ紅白SPステージ」で「島のうた」「うさぎラップ」「くつずれ」など4曲披露（コミックナタリー） Yahoo!ニュース",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2026-12-24T20:52:00+09:00",
-      "published_display": "2026-12-24 20:52 JST"
+      "published_at": "2026-12-25T12:06:11+09:00",
+      "published_display": "2026-12-25 12:06 JST"
     },
     {
-      "title": "「戦犯ちゃん」がプライズ化！ちいかわバレンタインがまぐちポーチなど駆け込み新作ラッシュ (2026年12月24日掲載) - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HeVJQYlNULUxfbGdFdmxGS3RoR2Znc0s5VTBvT1FvQW9tcmxGT2Frbk5ITTYwMnRRRkJSR1hlWHlvRVlLZ0dleFJRcVNBbTJ0alVqOXpJU2NQRUV1X0E?oc=5",
-      "source": "ライブドアニュース",
-      "snippet": "「戦犯ちゃん」がプライズ化！ちいかわバレンタインがまぐちポーチなど駆け込み新作ラッシュ (2026年12月24日掲載) ライブドアニュース",
-      "summary": "「戦犯ちゃん」がプライズ化！ちいかわバレンタインがまぐちポーチなど駆け込み新作ラッシュ (2026年12月24日掲載) ライブドアニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-24T20:43:17+09:00",
-      "published_display": "2026-12-24 20:43 JST"
+      "title": "「ちいかわ紅白SPステージ」で「島のうた」「うさぎラップ」「くつずれ」など4曲披露 - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZdGY1Qk1kcVRjTnlnXzdOUERBMXVob2QtOUFJalJTaFZuRThabVl2bXN1OTdRVzFDZHBBQjI1N1RNQnlCWWtLLWhHNGw?oc=5",
+      "source": "ナタリー",
+      "snippet": "「ちいかわ紅白SPステージ」で「島のうた」「うさぎラップ」「くつずれ」など4曲披露 ナタリー",
+      "summary": "「ちいかわ紅白SPステージ」で「島のうた」「うさぎラップ」「くつずれ」など4曲披露 ナタリー",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-25T12:05:00+09:00",
+      "published_display": "2026-12-25 12:05 JST"
     },
     {
-      "title": "「最後の最後までとんでもない」 トラブル続いた「ちいかわ」イベント最終日直前にもまさかのアナウンス - au Webポータル",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aS3ozOXVYMENXNDVhVlhHdjlJUU9DbUFoNHFRSHFLRFREbG5sWG16OVhQWTJSVmIzcWx2YXdOamtKY1BxMGtuaThKOUFUSWc5SWxWclJHUjFrVjdzcHFoUXBJaElYRHlyRmVlNzlR?oc=5",
-      "source": "au Webポータル",
-      "snippet": "「最後の最後までとんでもない」 トラブル続いた「ちいかわ」イベント最終日直前にもまさかのアナウンス au Webポータル",
-      "summary": "「最後の最後までとんでもない」 トラブル続いた「ちいかわ」イベント最終日直前にもまさかのアナウンス au Webポータル",
-      "category_key": "event",
-      "category_label": "イベント",
-      "published_at": "2026-12-24T19:22:31+09:00",
-      "published_display": "2026-12-24 19:22 JST"
+      "title": "アニメ「ちいかわ」新作が1月5日から 2027年の幕開けは甘酒＆酒まんじゅう回 - おたくま経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SZWlyQmJZSkZySDNBVWJKMlFjYmMzazlsd2R0b0pSQjBuaUtST3p0aGFUdHNsUjRHa1ZZOU5qSzd5OTd0SERodjMxRVlZOVZ4V0VlX3kyMA?oc=5",
+      "source": "おたくま経済新聞",
+      "snippet": "アニメ「ちいかわ」新作が1月5日から 2027年の幕開けは甘酒＆酒まんじゅう回 おたくま経済新聞",
+      "summary": "アニメ「ちいかわ」新作が1月5日から 2027年の幕開けは甘酒＆酒まんじゅう回 おたくま経済新聞",
+      "category_key": "anime",
+      "category_label": "アニメ・映画",
+      "published_at": "2026-12-25T11:57:00+09:00",
+      "published_display": "2026-12-25 11:57 JST"
     },
     {
-      "title": "「最後の最後までとんでもない」 トラブル続いた「ちいかわ」イベント最終日直前にもまさかのアナウンス - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oZUNicmQzRGFJRlBrbGpXRVpmTV96ZklENWtEMm5XU2xETzFZMHhDVEV3MnJqM3FmZWhhbXBTMmxBc2xmajJISTdwVXRKaVgtc0VwSDF1WEs4NWMzeE9nck1PSzVKUlN2aEE3N0FyaDJBYkQxSE43cFNYODRsUzQ?oc=5",
+      "title": "『ちいかわ』島二郎のクリスマス絵にネットざわつく「色々と気になる場所ある！」（オリコン） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xeHRfNW1wU3NQNkRiQUlsNEc2c2FOTGVlcmRRMEYtQlNLWDktMVEyMGFXWkFXYlF2dzA5NlJBbFM1WFVYb2RyOVgwb09hUnhTeDg2TnBRZlVwUVRxUVo3Tk1PRGg3ajhCZTVhZVJYYTZvcUNiU0ROLUVKSmIzNzA?oc=5",
       "source": "Yahoo!ニュース",
-      "snippet": "「最後の最後までとんでもない」 トラブル続いた「ちいかわ」イベント最終日直前にもまさかのアナウンス Yahoo!ニュース",
-      "summary": "「最後の最後までとんでもない」 トラブル続いた「ちいかわ」イベント最終日直前にもまさかのアナウンス Yahoo!ニュース",
-      "category_key": "event",
-      "category_label": "イベント",
-      "published_at": "2026-12-24T19:00:00+09:00",
-      "published_display": "2026-12-24 19:00 JST"
+      "snippet": "『ちいかわ』島二郎のクリスマス絵にネットざわつく「色々と気になる場所ある！」（オリコン） Yahoo!ニュース",
+      "summary": "『ちいかわ』島二郎のクリスマス絵にネットざわつく「色々と気になる場所ある！」（オリコン） Yahoo!ニュース",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-25T11:50:00+09:00",
+      "published_display": "2026-12-25 11:50 JST"
     },
     {
-      "title": "「ちいかわクリスマスマーケット」最終日前日に「ちいかわまん」販売停止 (2026年12月24日掲載) - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5URThPR2RzMVRLSnBHOFFTcDE0aGNseDRQUEhPcFdabm1NbkxSTGNLT2tzSGtpV1dhT3pER04wNzBTSFpzcFVJM2UyTkRRMDBBQkRJWlRSSlludE5wR0E?oc=5",
-      "source": "ライブドアニュース",
-      "snippet": "「ちいかわクリスマスマーケット」最終日前日に「ちいかわまん」販売停止 (2026年12月24日掲載) ライブドアニュース",
-      "summary": "「ちいかわクリスマスマーケット」最終日前日に「ちいかわまん」販売停止 (2026年12月24日掲載) ライブドアニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-24T19:00:00+09:00",
-      "published_display": "2026-12-24 19:00 JST"
+      "title": "『ちいかわ』島二郎のクリスマス絵にネットざわつく「色々と気になる場所ある！」 - オリコンニュース",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKUVpFb05rTW9hWGNzRV9hX1Fyc1JidEk5NE13NjF1czQxX0Z3ODh5QVBicTVnbVJOMk1GSmk4a29hN3hqOFhEUWNjR0xOaFU?oc=5",
+      "source": "オリコンニュース",
+      "snippet": "『ちいかわ』島二郎のクリスマス絵にネットざわつく「色々と気になる場所ある！」 オリコンニュース",
+      "summary": "『ちいかわ』島二郎のクリスマス絵にネットざわつく「色々と気になる場所ある！」 オリコンニュース",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-25T11:50:00+09:00",
+      "published_display": "2026-12-25 11:50 JST"
     },
     {
-      "title": "『ちいかわ』のプラキット「ちいプラ」がついに登場！第1弾の「ちいかわと自転車」「ハチワレと自転車」を発売直前レビュー！ふたつのキットをあわせればふたり乗り自転車も再現可能！ - 電撃ホビーウェブ",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwUmd6NGo2cVoyMUxmUXI4WllWZVo5QUZDa0NNUl95NXdIZTZteWZtcGx6b3h4dTVwYTJFUkJ3T0kwUlZWZ2hpYm1UWXJuV0NNSmNKYg?oc=5",
-      "source": "電撃ホビーウェブ",
-      "snippet": "『ちいかわ』のプラキット「ちいプラ」がついに登場！第1弾の「ちいかわと自転車」「ハチワレと自転車」を発売直前レビュー！ふたつのキットをあわせればふたり乗り自転車も再現可能！ 電撃ホビーウェブ",
-      "summary": "『ちいかわ』のプラキット「ちいプラ」がついに登場！第1弾の「ちいかわと自転車」「ハチワレと自転車」を発売直前レビュー！ふたつのキットをあわせればふたり乗り自転車も再現可能！ 電撃ホビーウェブ",
+      "title": "「ちいかわクリニック」よりフィギュア第2弾が1月8日発売！ナースになったうさぎ、モモンガたち全4種（インサイド） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tY1U2TGIwZ2U4WnZHUm9CQXQzRTFGdlpwRFozZHdrUFFnWk8wOWZfd3E0OUJ5cU1uNHBGd25UQnRQTmIxVnNOb09qYi1DTmsxcTFjZ0pINWczVVQxbGxBRDNmU0p6cFhtTXNab3dGa0R3ck91MVh1VE5xemhPbnc?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "「ちいかわクリニック」よりフィギュア第2弾が1月8日発売！ナースになったうさぎ、モモンガたち全4種（インサイド） Yahoo!ニュース",
+      "summary": "「ちいかわクリニック」よりフィギュア第2弾が1月8日発売！ナースになったうさぎ、モモンガたち全4種（インサイド） Yahoo!ニュース",
       "category_key": "goods",
       "category_label": "グッズ",
-      "published_at": "2026-12-24T19:00:00+09:00",
-      "published_display": "2026-12-24 19:00 JST"
+      "published_at": "2026-12-25T11:40:02+09:00",
+      "published_display": "2026-12-25 11:40 JST"
     },
     {
-      "title": "「お年玉無くなっちゃうッッッ!!!」映画「ちいかわ」第13弾～第17弾までの入プレ一挙公開…怒涛のグッズ配布に歓喜の声 - WEBザテレビジョン",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5XWkZLdGJMYlI2TDd4d0tlQW1mQ0RUMjVqY3RQQ0hCa2I1RVBXUnRHSVFETmlyZkJRaWhSX0todU1XcVhOblpTeXBJblE5QQ?oc=5",
-      "source": "WEBザテレビジョン",
-      "snippet": "「お年玉無くなっちゃうッッッ!!!」映画「ちいかわ」第13弾～第17弾までの入プレ一挙公開…怒涛のグッズ配布に歓喜の声 WEBザテレビジョン",
-      "summary": "「お年玉無くなっちゃうッッッ!!!」映画「ちいかわ」第13弾～第17弾までの入プレ一挙公開…怒涛のグッズ配布に歓喜の声 WEBザテレビジョン",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-24T18:27:02+09:00",
-      "published_display": "2026-12-24 18:27 JST"
+      "title": "『ちいかわ』島二郎がクリスマスチキンを食べさせた相手にSNS騒然「ナガノ怖すぎる」「困惑」 - ハフポスト",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlVVBObWJuUmRjYzhoUkRjRlVnb21TLVY2Um9WeE1naEVtUEFaOVRjdTRtb1l5ZktjQ0h6Sk4zbjRYUVU0UDljRDBFOW5XWTVqczNwaUVtcHlpYzViMy1zTXUzZVFWZWNvRE1Yb2VEWnRvYjhmRG5jSQ?oc=5",
+      "source": "ハフポスト",
+      "snippet": "『ちいかわ』島二郎がクリスマスチキンを食べさせた相手にSNS騒然「ナガノ怖すぎる」「困惑」 ハフポスト",
+      "summary": "『ちいかわ』島二郎がクリスマスチキンを食べさせた相手にSNS騒然「ナガノ怖すぎる」「困惑」 ハフポスト",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-25T11:35:02+09:00",
+      "published_display": "2026-12-25 11:35 JST"
+    },
+    {
+      "title": "TVアニメ『ちいかわ』2027年1月5日から放送再開が決定！ ちいかわたちが甘酒を飲んだり…初回は「甘酒／酒まんじゅう回」 - eeo",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Qcnkwa1F1MVA4bjZVR19mSG5fTll6dUNnRXU4NVNJQk51cGJZUTBPMEs1Ry1rVWxwY09CSEVGazZXZk5UelFGMGVUdWtOVW1UZ0p3Ng?oc=5",
+      "source": "eeo",
+      "snippet": "TVアニメ『ちいかわ』2027年1月5日から放送再開が決定！ ちいかわたちが甘酒を飲んだり…初回は「甘酒／酒まんじゅう回」 eeo",
+      "summary": "TVアニメ『ちいかわ』2027年1月5日から放送再開が決定！ ちいかわたちが甘酒を飲んだり…初回は「甘酒／酒まんじゅう回」 eeo",
+      "category_key": "anime",
+      "category_label": "アニメ・映画",
+      "published_at": "2026-12-25T10:52:30+09:00",
+      "published_display": "2026-12-25 10:52 JST"
+    },
+    {
+      "title": "『ちいかわ』×セブン‐イレブンのLINEスタンプラリーが12月26日スタート！スタンプ2個でスマホ壁紙が必ずもらえる - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HLTVWb1ZJM1JGYkhVM2RJd3FzUWtHR2hSc0lrMEVFVi15b2l4M244MFN1U2QzeEx6X3hWYlpNQjViYzBUeC1TcTdtbmpsd0VweDRaNWk5YnBYNG5VT3FGT3M2Y3lMN0twUk1Hd0x2SkJGWEE?oc=5",
+      "source": "ニコニコニュース",
+      "snippet": "『ちいかわ』×セブン‐イレブンのLINEスタンプラリーが12月26日スタート！スタンプ2個でスマホ壁紙が必ずもらえる ニコニコニュース",
+      "summary": "『ちいかわ』×セブン‐イレブンのLINEスタンプラリーが12月26日スタート！スタンプ2個でスマホ壁紙が必ずもらえる ニコニコニュース",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-25T10:42:40+09:00",
+      "published_display": "2026-12-25 10:42 JST"
     }
   ]
 }
