@@ -1,8 +1,8 @@
 {
   "site_title": "ちいかわぽけっと",
   "query": "ちいかわ",
-  "generated_at": "2026-12-27T02:02:59.944112+09:00",
-  "generated_at_jst": "2026-12-27 02:02 JST",
+  "generated_at": "2026-12-27T12:10:26.414105+09:00",
+  "generated_at_jst": "2026-12-27 12:10 JST",
   "update_interval_hours": 12,
   "sources": [
     {
@@ -20,148 +20,148 @@
     {
       "key": "anime",
       "label": "アニメ・映画",
-      "count": 2,
+      "count": 1,
       "icon": "🎬"
     },
     {
       "key": "other",
       "label": "そのほか",
-      "count": 5,
+      "count": 6,
       "icon": "🌱"
     }
   ],
   "items": [
     {
-      "title": "元天才子役・小林星蘭（22）、ちいかわのクリスマスマーケットを楽しむ最新ショットを公開「久しぶりの星蘭ちゃん、うれしい」 - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iUUNxNm5BMHY5WXhyY0w4QnE1OUxRSDVmNHdMa3pudVVDcU90V2d6U1Zkd1NBeFotTHFCMlRvT2g0bXU4eXpFbFVaeklYZm1Wc2NSdGMtRzdPZHU5bDFCWnVjTlo2LWvSAWxBVV95cUxPT204MUlUcm42X19pRGExX3pfMmoxc0VvbnEtdEU4WElrdUlFaDh4OTZGTFRYWVRHYU1nSjN1WUNHQTREazNsVjlFUEdUbWhSNVVwdGpvdlNtZHVma2dFSUdWQUhaWDVEQloxOXg?oc=5",
+      "title": "「ちいかわ」光るアクセサリーピン「ぽわっとも」に新たな仲間！モモンガやくりまんじゅうたち全5種がやってくる（インサイド） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TMjNnUDdFaFFVWGwxMlNIMkE1WGU2OFdJbHVmV0FHZ0RnbXFaLXk1RUc5bWR5UWx4akRFME5rQktGVU95bzFiNm9FVmIyMnZ4Y0hGWXUxUnlHeTBJTE9QdHl0TjhTV3lSMGU0OEFYeFAwVmZ3TlF2bHg4ZWJZSjQ?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "「ちいかわ」光るアクセサリーピン「ぽわっとも」に新たな仲間！モモンガやくりまんじゅうたち全5種がやってくる（インサイド） Yahoo!ニュース",
+      "summary": "「ちいかわ」光るアクセサリーピン「ぽわっとも」に新たな仲間！モモンガやくりまんじゅうたち全5種がやってくる（インサイド） Yahoo!ニュース",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-27T11:30:02+09:00",
+      "published_display": "2026-12-27 11:30 JST"
+    },
+    {
+      "title": "「ちいかわ」光るアクセサリーピン「ぽわっとも」に新たな仲間！モモンガやくりまんじゅうたち全5種がやってくる - Infoseek",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KalpKeFY3YUphWVQ0Qi1sY282dDBhaXdzdVVKZ0Q3aWQxc1VPV2h1cE5fQkNvaW9salFITWNZMTExc05UVS1majZmRy1HaDd2bkJlM04xbTc2a3VHNl9B?oc=5",
       "source": "Infoseek",
-      "snippet": "元天才子役・小林星蘭（22）、ちいかわのクリスマスマーケットを楽しむ最新ショットを公開「久しぶりの星蘭ちゃん、うれしい」 Infoseek",
-      "summary": "元天才子役・小林星蘭（22）、ちいかわのクリスマスマーケットを楽しむ最新ショットを公開「久しぶりの星蘭ちゃん、うれしい」 Infoseek",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-26T23:30:00+09:00",
-      "published_display": "2026-12-26 23:30 JST"
+      "snippet": "「ちいかわ」光るアクセサリーピン「ぽわっとも」に新たな仲間！モモンガやくりまんじゅうたち全5種がやってくる Infoseek",
+      "summary": "「ちいかわ」光るアクセサリーピン「ぽわっとも」に新たな仲間！モモンガやくりまんじゅうたち全5種がやってくる Infoseek",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-27T11:30:02+09:00",
+      "published_display": "2026-12-27 11:30 JST"
     },
     {
-      "title": "セブンの「ちいかわ」恵方巻、中身は？……子どもに人気の具を巻いたサラダと、海老好きにうれしい「海老カツタルタル」（LIMO） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50MllRSmJLdG9WUmFMNVUzU0JESlJBbE55Smxwc2xQVmF3cGJObW1LRWRkdk4wV1Q1Q0NQT2RkMFc0WWVySjFxUWFNLTRVTVRPNlo5M1ZnakJ1azRySlhJYmxlRHVmRGk4b2xXelpvNW95X1dzQnBBSkpBWG0xSkE?oc=5",
+      "title": "中国では“鎮痛剤”代わり？ 「ちいかわ」が海外でもヒットした意外な背景（オトナンサー） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5abVF4R0dNUFA5Wlg1YndZSVlybTZEMTBtSDNsUW04MGJMa093Rl9BcEhaeWhtb2pleWRQRGpBY1dnb3FRM2ZSNFBzMVZjX1NsWU5kUHk2Q01iZGVIZUlTSGVqcWFRTjZybjYyNFJ4dGJXdTNHNjVSelFDWkxvUkU?oc=5",
       "source": "Yahoo!ニュース",
-      "snippet": "セブンの「ちいかわ」恵方巻、中身は？……子どもに人気の具を巻いたサラダと、海老好きにうれしい「海老カツタルタル」（LIMO） Yahoo!ニュース",
-      "summary": "セブンの「ちいかわ」恵方巻、中身は？……子どもに人気の具を巻いたサラダと、海老好きにうれしい「海老カツタルタル」（LIMO） Yahoo!ニュース",
+      "snippet": "中国では“鎮痛剤”代わり？ 「ちいかわ」が海外でもヒットした意外な背景（オトナンサー） Yahoo!ニュース",
+      "summary": "中国では“鎮痛剤”代わり？ 「ちいかわ」が海外でもヒットした意外な背景（オトナンサー） Yahoo!ニュース",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2026-12-26T21:04:00+09:00",
-      "published_display": "2026-12-26 21:04 JST"
+      "published_at": "2026-12-27T11:22:53+09:00",
+      "published_display": "2026-12-27 11:22 JST"
     },
     {
-      "title": "話題の【ちいかわクリニック】巾着ポーチガチャを発見したので回してみました【カプセルトイ】 - LEE",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rM2pQZ3NEWDRuM1FWbFVFd3d0bGJwYkhZRV9FMklsRmNOTFVLcW1wQU9IMzZVSXcwTElhenZHOVhFb0xRVVpWZ2hZNEJmeFJjaEE?oc=5",
-      "source": "LEE",
-      "snippet": "話題の【ちいかわクリニック】巾着ポーチガチャを発見したので回してみました【カプセルトイ】 LEE",
-      "summary": "話題の【ちいかわクリニック】巾着ポーチガチャを発見したので回してみました【カプセルトイ】 LEE",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-26T20:12:43+09:00",
-      "published_display": "2026-12-26 20:12 JST"
-    },
-    {
-      "title": "“ちいかわ好き芸人”ミルクボーイ内海、今年も“ちいかわツリー”を披露「セイレーンと人魚の歌声でツリーの様子がおかしいです!」 - オリコンニュース",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkVEdGcWlJZFJGUGlqVGNfanVrY1ZheG54cEtPSEFBeHA2VklBeVJ3V0NrSHlmV2J5eWxFNWNQZjdFdlpicHROMWhwTFdMYU00ekF2ZkJB?oc=5",
-      "source": "オリコンニュース",
-      "snippet": "“ちいかわ好き芸人”ミルクボーイ内海、今年も“ちいかわツリー”を披露「セイレーンと人魚の歌声でツリーの様子がおかしいです!」 オリコンニュース",
-      "summary": "“ちいかわ好き芸人”ミルクボーイ内海、今年も“ちいかわツリー”を披露「セイレーンと人魚の歌声でツリーの様子がおかしいです!」 オリコンニュース",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-26T19:01:00+09:00",
-      "published_display": "2026-12-26 19:01 JST"
-    },
-    {
-      "title": "行列必至の「ちいかわラーメン」が初の中国進出 上海中心地に開業、パン屋など出店加速（オタク総研） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zdnQtdG43c3FQdnJMN0JhZ2V4YjBXb05xeW45TEpCVXJHQjlvbnIwYmVkUEJtbC1wMk83MWRVVFZDelJmTFZFNmszR3Z6MzVWVnh5QnhnV2ZWdGxFTUJUdF9yYk1DTWo3aTlkdVJsejEzUXN2cFFSTDZ2TVItc2s?oc=5",
+      "title": "ちいかわ「トイレッ」駆け込み。新スタンプ制作に追われるナガノさん、人気グッズシリーズに9文字でコメント（ハフポスト日本版） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VdXAzSGEwakgtczI1N084clh4UkRRdU5EOF9MUDREN3lZQTlvaWJDREFUWE9uOU96VkY1WFltWVpxVWVCZlJVcThldWJLY2NzX2hkX091VHdRUmZ5SXUySUJsZkNVRjcyM2V3bWNTaFdCWHNOWkVvZ1FKOElIMmc?oc=5",
       "source": "Yahoo!ニュース",
-      "snippet": "行列必至の「ちいかわラーメン」が初の中国進出 上海中心地に開業、パン屋など出店加速（オタク総研） Yahoo!ニュース",
-      "summary": "行列必至の「ちいかわラーメン」が初の中国進出 上海中心地に開業、パン屋など出店加速（オタク総研） Yahoo!ニュース",
+      "snippet": "ちいかわ「トイレッ」駆け込み。新スタンプ制作に追われるナガノさん、人気グッズシリーズに9文字でコメント（ハフポスト日本版） Yahoo!ニュース",
+      "summary": "ちいかわ「トイレッ」駆け込み。新スタンプ制作に追われるナガノさん、人気グッズシリーズに9文字でコメント（ハフポスト日本版） Yahoo!ニュース",
       "category_key": "goods",
       "category_label": "グッズ",
-      "published_at": "2026-12-26T17:02:00+09:00",
-      "published_display": "2026-12-26 17:02 JST"
+      "published_at": "2026-12-27T10:40:01+09:00",
+      "published_display": "2026-12-27 10:40 JST"
     },
     {
-      "title": "行列必至の「ちいかわラーメン」が初の中国進出 上海中心地に開業、パン屋など出店加速 - オタク総研",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xLUs2UFA4dld1SjhPUHJ2YjludnppRWhOeUpkSUlQUzZmOFVmRFZKNW5sMm5aZTAtN3pOTzI0ZnhJMEhUbTlKa1RKWQ?oc=5",
-      "source": "オタク総研",
-      "snippet": "行列必至の「ちいかわラーメン」が初の中国進出 上海中心地に開業、パン屋など出店加速 オタク総研",
-      "summary": "行列必至の「ちいかわラーメン」が初の中国進出 上海中心地に開業、パン屋など出店加速 オタク総研",
+      "title": "ちいかわ「トイレッ」駆け込み。新スタンプ制作に追われるナガノさん、人気グッズシリーズに9文字でコメント - au Webポータル",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVNWk0ei1OZnQwdUhxMXdNWnNld0FMV3BLdTNFMjhUbXNGXzE2b1QxdFFXSGxmRXlSM1JZTHFVSnAzQWtfUmp2RXNqQmNZOFUzR1puUWZLRDV0YXlXWUp5N3dja05nZElHc1Z0RTRR?oc=5",
+      "source": "au Webポータル",
+      "snippet": "ちいかわ「トイレッ」駆け込み。新スタンプ制作に追われるナガノさん、人気グッズシリーズに9文字でコメント au Webポータル",
+      "summary": "ちいかわ「トイレッ」駆け込み。新スタンプ制作に追われるナガノさん、人気グッズシリーズに9文字でコメント au Webポータル",
       "category_key": "goods",
       "category_label": "グッズ",
-      "published_at": "2026-12-26T16:30:37+09:00",
-      "published_display": "2026-12-26 16:30 JST"
+      "published_at": "2026-12-27T10:30:14+09:00",
+      "published_display": "2026-12-27 10:30 JST"
     },
     {
-      "title": "『ジョジョ』『ちいかわ』『葬送のフリーレン』、人気漫画家が“別キャラ”を描くとこうなる⇨レアすぎる傑作に「違和感ない」「素敵すぎ」 - ハフポスト",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wTExOU0FPZ2tfdm9FNmEwSWZGV1lRTDQ1QnM1NHV4SDE5QVB3VEd6UXhXM0NjWEFseFVtZlUxeVppcWZubklOZkJ4ZFRzcXZ3OHZQa29WeUNWMGYzd1RhTlBzSHpDREJBY2ZVNEktcllFMmQyaU0tUA?oc=5",
-      "source": "ハフポスト",
-      "snippet": "『ジョジョ』『ちいかわ』『葬送のフリーレン』、人気漫画家が“別キャラ”を描くとこうなる⇨レアすぎる傑作に「違和感ない」「素敵すぎ」 ハフポスト",
-      "summary": "『ジョジョ』『ちいかわ』『葬送のフリーレン』、人気漫画家が“別キャラ”を描くとこうなる⇨レアすぎる傑作に「違和感ない」「素敵すぎ」 ハフポスト",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-26T14:54:16+09:00",
-      "published_display": "2026-12-26 14:54 JST"
-    },
-    {
-      "title": "紅白歌合戦2026タイムテーブル（曲順・順番・曲目・出演者一覧）ちいかわやSixTONES、＝LOVEが勢揃い。見どころは？ - ハフポスト",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3QWJVZXpsZFZTV19peVo5TlZfTG1PYmpDN2wzMjVSVFdvTFdzWmhqTTU3T0FsSXhYRVNNQkFzdzBLT2ZJdmJvajFGYVVRRWIzdXlBZnFydjlDaEZNZHo5amU3Unc2X3VMWVJsWDRhRWgwOWVQb0ZOcg?oc=5",
-      "source": "ハフポスト",
-      "snippet": "紅白歌合戦2026タイムテーブル（曲順・順番・曲目・出演者一覧）ちいかわやSixTONES、＝LOVEが勢揃い。見どころは？ ハフポスト",
-      "summary": "紅白歌合戦2026タイムテーブル（曲順・順番・曲目・出演者一覧）ちいかわやSixTONES、＝LOVEが勢揃い。見どころは？ ハフポスト",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-26T13:41:06+09:00",
-      "published_display": "2026-12-26 13:41 JST"
-    },
-    {
-      "title": "「ちいかわ」パンの焼き色まで再現！ “ちいかわベーカリー”のミニチュアチャームが登場♪ 郎パン・モモンガなど全10種 - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN0h2ZTJ3dV9UcUhQTi1fRG5uTFBrazRjdVVPU2hMNmdrWGN3UDlNVlNUQTlUMFF5c0loeDJmWFNjZ2FRWllnZGFiOThkOFFaNVgtVnAweHFUSFFhZ0Y2X1QxUEdnVU5ZUlFYZjd1eU1vZWUzajJMcFFKVlBaeldURlJoaEhKcGduaEVCWkRB?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "「ちいかわ」パンの焼き色まで再現！ “ちいかわベーカリー”のミニチュアチャームが登場♪ 郎パン・モモンガなど全10種 Yahoo!ニュース",
-      "summary": "「ちいかわ」パンの焼き色まで再現！ “ちいかわベーカリー”のミニチュアチャームが登場♪ 郎パン・モモンガなど全10種 Yahoo!ニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-26T12:52:45+09:00",
-      "published_display": "2026-12-26 12:52 JST"
-    },
-    {
-      "title": "2026年を代表する『映画ちいかわ』の話題はどう広がったのか - 朝日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xSzVyNXJVX0NBWjhaS0RnRDYxSkVFZW11VmF5LUs3SDBnUm5CZzJtamFpbUN2MjNGcWJTSFpVYk1aak9iTTY4eUozUU5PVHpEd3VQVWZKYndqVlBX?oc=5",
-      "source": "朝日新聞",
-      "snippet": "2026年を代表する『映画ちいかわ』の話題はどう広がったのか 朝日新聞",
-      "summary": "2026年を代表する『映画ちいかわ』の話題はどう広がったのか 朝日新聞",
+      "title": "中国では「鎮痛剤」代わりに？アニメ「ちいかわ」がヒットした背景 (2026年12月27日掲載) - ライブドアニュース",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xNlQ2WFFJUFdHWS1UNTBlTWpFbWdoSjlCSUc0RzFJYWE3cTFxakhDcmY5YThiMmRRWHplaUYydHBXWnV1SFhCQTFicEw5a0FIMGNmenRneUxybTZsdkE?oc=5",
+      "source": "ライブドアニュース",
+      "snippet": "中国では「鎮痛剤」代わりに？アニメ「ちいかわ」がヒットした背景 (2026年12月27日掲載) ライブドアニュース",
+      "summary": "中国では「鎮痛剤」代わりに？アニメ「ちいかわ」がヒットした背景 (2026年12月27日掲載) ライブドアニュース",
       "category_key": "anime",
       "category_label": "アニメ・映画",
-      "published_at": "2026-12-26T12:15:03+09:00",
-      "published_display": "2026-12-26 12:15 JST"
+      "published_at": "2026-12-27T08:15:00+09:00",
+      "published_display": "2026-12-27 08:15 JST"
     },
     {
-      "title": "2026年を代表する『映画ちいかわ』の話題はどう広がったのか - cinemacafe.net",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yT096T0hWOUdvUFh0UFBnWkE2RWxjZjFLZTh3bjgtVC12c1BOSGpyaUVtcTdLTjNSQ3ROX1o1TE1QdWRKWXJQeWJwaklyMXpUUHVLT1R5UmxQWjNCbW1KUm81RXRzcm1B?oc=5",
-      "source": "cinemacafe.net",
-      "snippet": "2026年を代表する『映画ちいかわ』の話題はどう広がったのか cinemacafe.net",
-      "summary": "2026年を代表する『映画ちいかわ』の話題はどう広がったのか cinemacafe.net",
-      "category_key": "anime",
-      "category_label": "アニメ・映画",
-      "published_at": "2026-12-26T12:15:03+09:00",
-      "published_display": "2026-12-26 12:15 JST"
-    },
-    {
-      "title": "「ちいかわ」パンの焼き色まで再現！ “ちいかわベーカリー”のミニチュアチャームが登場♪ 郎パン・モモンガなど全10種 1枚目の写真・画像 - アニメ！アニメ！",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GcXpYblFOY0dSYmxjLURjOEFqcGhMV09CeXMxN2RkQ1UzemE4eVBrS1JFSUdyMThhckhSZnZUSnB4LWR5VkthMGpEZEhyU0E1eXMyTjlnbnhvTnE2YnB5bFdEN3hvMkpRNHdyVTNlNWg?oc=5",
-      "source": "アニメ！アニメ！",
-      "snippet": "「ちいかわ」パンの焼き色まで再現！ “ちいかわベーカリー”のミニチュアチャームが登場♪ 郎パン・モモンガなど全10種 1枚目の写真・画像 アニメ！アニメ！",
-      "summary": "「ちいかわ」パンの焼き色まで再現！ “ちいかわベーカリー”のミニチュアチャームが登場♪ 郎パン・モモンガなど全10種 1枚目の写真・画像 アニメ！アニメ！",
+      "title": "「ちいかわベーカリー」がチャームになった！パンの質感や焼き色までこだわって再現した「うさぎパン」など全10種 - インサイド",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44MlNpTS11cmcyblhkbFJPMFB4c1JvUTJ2UGxqS3llbjdkMW5RdlJNanpJRm1vMTVteEt3bm1ybE9LblpwWlBCcFdkX09xZUxBd2hJTU52ZU5OR01nWGhLT0hkY291cWM5cWc?oc=5",
+      "source": "インサイド",
+      "snippet": "「ちいかわベーカリー」がチャームになった！パンの質感や焼き色までこだわって再現した「うさぎパン」など全10種 インサイド",
+      "summary": "「ちいかわベーカリー」がチャームになった！パンの質感や焼き色までこだわって再現した「うさぎパン」など全10種 インサイド",
       "category_key": "goods",
       "category_label": "グッズ",
-      "published_at": "2026-12-26T12:00:03+09:00",
-      "published_display": "2026-12-26 12:00 JST"
+      "published_at": "2026-12-27T08:10:02+09:00",
+      "published_display": "2026-12-27 08:10 JST"
+    },
+    {
+      "title": "なぜ海外でも「ちいかわ」に熱狂？ 中国では“鎮痛剤”、米国では“労働風刺”として話題 - オトナンサー",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBZeS1sdmV5bEFMYWp3Skd6M0I3XzdfYlVXakRHX2VZU3lNbHAxZkpqMk5WSThLUXZNeTcwSk1VWUlTUlZaTWMyWkpR?oc=5",
+      "source": "オトナンサー",
+      "snippet": "なぜ海外でも「ちいかわ」に熱狂？ 中国では“鎮痛剤”、米国では“労働風刺”として話題 オトナンサー",
+      "summary": "なぜ海外でも「ちいかわ」に熱狂？ 中国では“鎮痛剤”、米国では“労働風刺”として話題 オトナンサー",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-27T08:01:52+09:00",
+      "published_display": "2026-12-27 08:01 JST"
+    },
+    {
+      "title": "週刊ちいかわ恋占い 2026年12月27日（日）～2027年1月2日（土） - au Webポータル",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MbnRPTDhxQmt4YXVidUl4NUNrWHprT3lQNXA2aDdsdURhRl9reWVXU0JBaVJBWEhoT0F1RDdzNF8ya3EzdUQxa1VGRlg0NUp6ZzBaSFFwWnZ5RU1oOEJjV001Wi16bklHQzZxUmV3?oc=5",
+      "source": "au Webポータル",
+      "snippet": "週刊ちいかわ恋占い 2026年12月27日（日）～2027年1月2日（土） au Webポータル",
+      "summary": "週刊ちいかわ恋占い 2026年12月27日（日）～2027年1月2日（土） au Webポータル",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-27T07:12:12+09:00",
+      "published_display": "2026-12-27 07:12 JST"
+    },
+    {
+      "title": "【有馬世相馬券】勝ちすぎて滅！の武豊騎手に注目 母の名前に隠された重要サイン ちいかわ馬券で、なんとかなれーッ！ - 馬トク",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82eGVKZzI0R0xkU0hpczlHQlNZeUtLVWc2Ulo3UTJmNnZRSmZKY200bVlxNGRlVEtINUhQSkw2QnFZOUo4VUMxWElaMW5ZVkpNU2xzR3BaVS0xWjg1MWtvWDA0UnlyUl9ORFExWE53?oc=5",
+      "source": "馬トク",
+      "snippet": "【有馬世相馬券】勝ちすぎて滅！の武豊騎手に注目 母の名前に隠された重要サイン ちいかわ馬券で、なんとかなれーッ！ 馬トク",
+      "summary": "【有馬世相馬券】勝ちすぎて滅！の武豊騎手に注目 母の名前に隠された重要サイン ちいかわ馬券で、なんとかなれーッ！ 馬トク",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-27T06:48:23+09:00",
+      "published_display": "2026-12-27 06:48 JST"
+    },
+    {
+      "title": "ちいかわ もぐもぐ本舗 鎌倉限定 紫陽花アフロなマスコット ハチワレ by メルカリ - Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9oZW5TYkpWZG5RT1VlaWs3cW03NGVJYTVHVkdzN3FPeEM0bkd5bEg1bTNRZGl6MGVXaWVv?oc=5",
+      "source": "Howl.link",
+      "snippet": "ちいかわ もぐもぐ本舗 鎌倉限定 紫陽花アフロなマスコット ハチワレ by メルカリ Howl.link",
+      "summary": "ちいかわ もぐもぐ本舗 鎌倉限定 紫陽花アフロなマスコット ハチワレ by メルカリ Howl.link",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-27T01:21:29+09:00",
+      "published_display": "2026-12-27 01:21 JST"
+    },
+    {
+      "title": "元天才子役・小林星蘭（22）、ちいかわのクリスマスマーケットを楽しむ最新ショットを公開「久しぶりの星蘭ちゃん、うれしい」 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmhmWFZLSGh4UElua1pfcERwTnlIWW5VSWZweUNhX3U4Tm1mcy1CRlZVTWs4TG1Mek5KYTR0ak1uckJlX2duVFBGb0hKZlVaeVdPZ0ZVNUNrYy10TDNDbnNhLTk5LW40eWcwQ1luQUozZ1ctb3gzcWZQS0pJSUJkekREQTVSUEYtYUZLbXln?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "元天才子役・小林星蘭（22）、ちいかわのクリスマスマーケットを楽しむ最新ショットを公開「久しぶりの星蘭ちゃん、うれしい」 Yahoo!ニュース",
+      "summary": "元天才子役・小林星蘭（22）、ちいかわのクリスマスマーケットを楽しむ最新ショットを公開「久しぶりの星蘭ちゃん、うれしい」 Yahoo!ニュース",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-27T00:20:50+09:00",
+      "published_display": "2026-12-27 00:20 JST"
     }
   ]
 }
