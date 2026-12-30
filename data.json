@@ -1,8 +1,8 @@
 {
   "site_title": "ちいかわぽけっと",
   "query": "ちいかわ",
-  "generated_at": "2026-12-30T04:19:10.545185+09:00",
-  "generated_at_jst": "2026-12-30 04:19 JST",
+  "generated_at": "2026-12-30T12:57:39.332448+09:00",
+  "generated_at_jst": "2026-12-30 12:57 JST",
   "update_interval_hours": 12,
   "sources": [
     {
@@ -18,19 +18,146 @@
       "icon": "🎀"
     },
     {
+      "key": "collab",
+      "label": "コラボ",
+      "count": 3,
+      "icon": "🍰"
+    },
+    {
       "key": "anime",
       "label": "アニメ・映画",
-      "count": 4,
+      "count": 2,
       "icon": "🎬"
     },
     {
       "key": "other",
       "label": "そのほか",
-      "count": 6,
+      "count": 5,
       "icon": "🌱"
     }
   ],
   "items": [
+    {
+      "title": "うさぎ＆モモンガが黄色い光をまとう♪ ちいかわ「ビーズライト②」が2027年1月のプライズ新情報で発表 - Excite エキサイト",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02QmJQempWOXNDdi1uX1MwSmVWUDFVSnQ4c2lZMDdyLVNPYkZnT1AzdkpBckI5bDZDa3U2dU9fSktqNzlRTHlYUThmM0hvV3dIVmF2X3BwbFZJZ3NOSS10OTFUYjhQREpwNTVoZDh1aw?oc=5",
+      "source": "Excite エキサイト",
+      "snippet": "うさぎ＆モモンガが黄色い光をまとう♪ ちいかわ「ビーズライト②」が2027年1月のプライズ新情報で発表 Excite エキサイト",
+      "summary": "うさぎ＆モモンガが黄色い光をまとう♪ ちいかわ「ビーズライト②」が2027年1月のプライズ新情報で発表 Excite エキサイト",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-30T12:16:00+09:00",
+      "published_display": "2026-12-30 12:16 JST"
+    },
+    {
+      "title": "日本中が「ちいかわ」に夢中になった2026年…46歳“古参ちいかわおじさん”は正直ちょっと寂しかった そんな心をほぐしてくれた「あるキャラの言葉」（デイリー新潮） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxYVYxaWhiSW1HLXNENGwwakZ0SjNoYS1VMnEyZGdpSnllZVdiTlQxNk9uM1VYdDBvdnNDZTVmVVN1Vkc2RGZKMENFV21jU0tyM3JDZFNvN3gwclBkODJnOGs0TW13bjcwemNYaXktUmxqcnZGNm9keFZMZVNSTEk?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "日本中が「ちいかわ」に夢中になった2026年…46歳“古参ちいかわおじさん”は正直ちょっと寂しかった そんな心をほぐしてくれた「あるキャラの言葉」（デイリー新潮） Yahoo!ニュース",
+      "summary": "日本中が「ちいかわ」に夢中になった2026年…46歳“古参ちいかわおじさん”は正直ちょっと寂しかった そんな心をほぐしてくれた「あるキャラの言葉」（デイリー新潮） Yahoo!ニュース",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-30T11:00:34+09:00",
+      "published_display": "2026-12-30 11:00 JST"
+    },
+    {
+      "title": "日本中が「ちいかわ」に夢中になった2026年…46歳“古参ちいかわおじさん”は正直ちょっと寂しかった そんな心をほぐしてくれた「あるキャラの言葉」（デイリー新潮） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNGJ4VHFVQlVHYnp1OTVZQ29HQ2VjX0EtTXg4UTlqdVZOZmxQQ1dlUzRISkJfSDdEXzdvNFM0ek8taFoxc0FSNGYzb3RHcUNMSVJnS2pMM3VnMXRvQ2lNd3VQWFlqTHd6Y3N6Q01vaXNIVmJ5RTNXUXF5MGhpS3JnbVdXMlVqLTBsU0FSaFR3?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "日本中が「ちいかわ」に夢中になった2026年…46歳“古参ちいかわおじさん”は正直ちょっと寂しかった そんな心をほぐしてくれた「あるキャラの言葉」（デイリー新潮） Yahoo!ニュース",
+      "summary": "日本中が「ちいかわ」に夢中になった2026年…46歳“古参ちいかわおじさん”は正直ちょっと寂しかった そんな心をほぐしてくれた「あるキャラの言葉」（デイリー新潮） Yahoo!ニュース",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-30T11:00:34+09:00",
+      "published_display": "2026-12-30 11:00 JST"
+    },
+    {
+      "title": "2026年に検索が急増した映画、世界1位は「オデュッセイア」 日本は「ちいかわ」 : 映画ニュース - 映画.com",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9JRldfN1VYeklPZEJnUjNFczBwS1Iwbk1zVEs2OU5QTzFfYWJud1hyUUJPRzRHZ2FtdUI4NjUzM0UtV0ZsRkRGTQ?oc=5",
+      "source": "映画.com",
+      "snippet": "2026年に検索が急増した映画、世界1位は「オデュッセイア」 日本は「ちいかわ」 : 映画ニュース 映画.com",
+      "summary": "2026年に検索が急増した映画、世界1位は「オデュッセイア」 日本は「ちいかわ」 : 映画ニュース 映画.com",
+      "category_key": "anime",
+      "category_label": "アニメ・映画",
+      "published_at": "2026-12-30T10:30:00+09:00",
+      "published_display": "2026-12-30 10:30 JST"
+    },
+    {
+      "title": "2026年に検索が急増した映画、世界1位は「オデュッセイア」 日本は「ちいかわ」（映画.com） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TUjhhdFlRMVk2d3FYMHFwNFNGbkgxVlU1MzZvVUJ1MjVZSzlyTzRROEFIZlZxRlFwbGtpMHVtdjhNV3E2NGYyRmV4Q2pCQ0dObDBOU21PUEVDblNDVUFiWE1hajNBZE80RzRfUzQzNVVnTnlVWDgzQXEtSUxJTjQ?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "2026年に検索が急増した映画、世界1位は「オデュッセイア」 日本は「ちいかわ」（映画.com） Yahoo!ニュース",
+      "summary": "2026年に検索が急増した映画、世界1位は「オデュッセイア」 日本は「ちいかわ」（映画.com） Yahoo!ニュース",
+      "category_key": "anime",
+      "category_label": "アニメ・映画",
+      "published_at": "2026-12-30T10:30:00+09:00",
+      "published_display": "2026-12-30 10:30 JST"
+    },
+    {
+      "title": "「ちいかわ」バレンタインがまぐちポーチが可愛い過ぎ！ハート＆リボンを身に着けた全9種の新作プライズ（インサイド） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xZ0FGZDdpTGk1dUgtQlRWaUtKZ0sxZkVWZlRvZWNCSE1JbUZmUW5qYjh1a1FaS1N1R083S0VmZEFIMjY2MEZTY0J1czhKZFpZckw4M0hNczlLSEtESEpQSno3bllhSy1qbHltX3daZWZBOUFNMFllRHhEUUJydUU?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "「ちいかわ」バレンタインがまぐちポーチが可愛い過ぎ！ハート＆リボンを身に着けた全9種の新作プライズ（インサイド） Yahoo!ニュース",
+      "summary": "「ちいかわ」バレンタインがまぐちポーチが可愛い過ぎ！ハート＆リボンを身に着けた全9種の新作プライズ（インサイド） Yahoo!ニュース",
+      "category_key": "goods",
+      "category_label": "グッズ",
+      "published_at": "2026-12-30T10:10:03+09:00",
+      "published_display": "2026-12-30 10:10 JST"
+    },
+    {
+      "title": "日本中が「ちいかわ」に夢中になった2026年…46歳“古参ちいかわおじさん”は正直ちょっと寂しかった そんな心をほぐしてくれた「あるキャラの言葉」 - デイリー新潮",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93VS0xUUFvZTl0ZG9nM3gtNURwX1ZTMjdCTkRJUlRpNVFqMVd2OVpiWDBSNFU2MXdrSW9CV2otTDFPZUw5VkhFZ0hObHZSOWFzTkdjMFY5dGNUSlVmNW1V?oc=5",
+      "source": "デイリー新潮",
+      "snippet": "日本中が「ちいかわ」に夢中になった2026年…46歳“古参ちいかわおじさん”は正直ちょっと寂しかった そんな心をほぐしてくれた「あるキャラの言葉」 デイリー新潮",
+      "summary": "日本中が「ちいかわ」に夢中になった2026年…46歳“古参ちいかわおじさん”は正直ちょっと寂しかった そんな心をほぐしてくれた「あるキャラの言葉」 デイリー新潮",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-30T10:00:34+09:00",
+      "published_display": "2026-12-30 10:00 JST"
+    },
+    {
+      "title": "くら寿司「ちいかわ」騒動のその後、4億5400万円の巨額損失…不正に関わった従業員への対応を聞いた - 千葉テレビ放送株式会社",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RaGJaV1BjM0lYX3lDTDk3WGxNYnMxQ25NMTZHdDhwbXEyYUpkS3paalFMc3BNNXZhVVliX3JNaHpWbUZCLXltOHAtcXRydmFndzdteFZQaF9PS0RPLThB?oc=5",
+      "source": "千葉テレビ放送株式会社",
+      "snippet": "くら寿司「ちいかわ」騒動のその後、4億5400万円の巨額損失…不正に関わった従業員への対応を聞いた 千葉テレビ放送株式会社",
+      "summary": "くら寿司「ちいかわ」騒動のその後、4億5400万円の巨額損失…不正に関わった従業員への対応を聞いた 千葉テレビ放送株式会社",
+      "category_key": "collab",
+      "category_label": "コラボ",
+      "published_at": "2026-12-30T09:57:17+09:00",
+      "published_display": "2026-12-30 09:57 JST"
+    },
+    {
+      "title": "くら寿司「ちいかわ」騒動のその後、4億5400万円の巨額損失…不正に関わった従業員への対応を聞いた - 弁護士ドットコム",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10amZ5RzJZT1dndUpHcTN5SjF2OVN1RGtvc0dWUEN0ODh3MDhIdFBSUlllZXVqOGdTVk5sa3p2cVRFaVJYQ3pQYWRZYzlMMGF1SWNlZG9iQm9LR3Zhd0g5ZjBB?oc=5",
+      "source": "弁護士ドットコム",
+      "snippet": "くら寿司「ちいかわ」騒動のその後、4億5400万円の巨額損失…不正に関わった従業員への対応を聞いた 弁護士ドットコム",
+      "summary": "くら寿司「ちいかわ」騒動のその後、4億5400万円の巨額損失…不正に関わった従業員への対応を聞いた 弁護士ドットコム",
+      "category_key": "collab",
+      "category_label": "コラボ",
+      "published_at": "2026-12-30T09:48:00+09:00",
+      "published_display": "2026-12-30 09:48 JST"
+    },
+    {
+      "title": "くら寿司「ちいかわ」騒動のその後、不正に関わった従業員への対応は？ (2026年12月30日掲載) - ライブドアニュース",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41ek5kZzRaNm9oenZWTGJWY1R3Y19iQVlmMGllaGtaZ1V5Z2pyTFVUZ0tzQzlKSmhRbzJOUnljQlc4MGlTT2RCb1hFaUxlMHlUTEg5Q0FucDR1cTBBcEE?oc=5",
+      "source": "ライブドアニュース",
+      "snippet": "くら寿司「ちいかわ」騒動のその後、不正に関わった従業員への対応は？ (2026年12月30日掲載) ライブドアニュース",
+      "summary": "くら寿司「ちいかわ」騒動のその後、不正に関わった従業員への対応は？ (2026年12月30日掲載) ライブドアニュース",
+      "category_key": "collab",
+      "category_label": "コラボ",
+      "published_at": "2026-12-30T09:48:00+09:00",
+      "published_display": "2026-12-30 09:48 JST"
+    },
+    {
+      "title": "91歳おばあちゃん→GUのセーターを着たら…… まさかの姿に「ハードル高いなぁ」「世界一似合っとるやん」（1/3） | ライフスタイル ねとらぼ - ねとらぼ",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vZlVXM3FmWFJ3LVVNQnJOcEFlY0F4YVNsNjVLM3lQLW5xYXJUODB2YW94NzhwdHQ2QWx0UUVMb0x4UXV5VS0xNW9Qa1JmOVJ4M3RpaHBNNFJyOTZoTEHSAWNBVV95cUxPV19hUUxyTG1ySnk0ZDU1UmxvVkhiYTJBdjdiWEkxd2dSb2RnZGw0QVhZR3VTYVgxVFdXSHRZeXJYcXZSZWsyeW5FeHhiTlplMWh6VF84Tk5HTy1SSExuVi1XZlU?oc=5",
+      "source": "ねとらぼ",
+      "snippet": "91歳おばあちゃん→GUのセーターを着たら…… まさかの姿に「ハードル高いなぁ」「世界一似合っとるやん」（1/3） | ライフスタイル ねとらぼ ねとらぼ",
+      "summary": "91歳おばあちゃん→GUのセーターを着たら…… まさかの姿に「ハードル高いなぁ」「世界一似合っとるやん」（1/3） | ライフスタイル ねとらぼ ねとらぼ",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2026-12-30T08:30:00+09:00",
+      "published_display": "2026-12-30 08:30 JST"
+    },
     {
       "title": "『ちいかわ』くりまんじゅう多め＆年末年始にピッタリのイラストも！ LINEスタンプ『ちいかわ(くりまんじゅう多)』が配信 - PASH! PLUS",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ea2F0ZmpGVXpQeXZaMHk1RWdnQ1FQa0lJSjV2WTFza3FsaFN3MEdZZ3lfSTBpVHZCRmxzLWxGX1VaRFc2aDZzQ011R2gxak95aHc?oc=5",
@@ -39,129 +166,8 @@
       "summary": "『ちいかわ』くりまんじゅう多め＆年末年始にピッタリのイラストも！ LINEスタンプ『ちいかわ(くりまんじゅう多)』が配信 PASH! PLUS",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2026-12-29T22:52:54+09:00",
-      "published_display": "2026-12-29 22:52 JST"
-    },
-    {
-      "title": "【映画ちいかわ】残り3日、入場者特典第12弾を開封！2027年の第13弾〜第17弾の特典情報もまとめてご紹介！ - BAILA（バイラ）",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52ZkkxT0tfeGtiZm1paEZmaEtNYVQwTUttdFZSOVp1OU5yX2hpdHkyMzJEamdYVHhtdVpNa2lMUGwta0VYSlBrTW8zeXBZdlp4RXR0VWFIblRZdkhidEow?oc=5",
-      "source": "BAILA（バイラ）",
-      "snippet": "【映画ちいかわ】残り3日、入場者特典第12弾を開封！2027年の第13弾〜第17弾の特典情報もまとめてご紹介！ BAILA（バイラ）",
-      "summary": "【映画ちいかわ】残り3日、入場者特典第12弾を開封！2027年の第13弾〜第17弾の特典情報もまとめてご紹介！ BAILA（バイラ）",
-      "category_key": "anime",
-      "category_label": "アニメ・映画",
-      "published_at": "2026-12-29T21:02:00+09:00",
-      "published_display": "2026-12-29 21:02 JST"
-    },
-    {
-      "title": "セリーヌバッグにちいかわ→「ハイブランドが台無し」塚地武雅 心ない指摘に長文反論「ダサいダサくないの前に自分がテンション上がるかどうか」（デイリースポーツ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12R1c1NGdqNVJKUmJGeVB3dzBOb0paOHlmMVJZdlRDSFVGbEIxMjYyRHd4a3FrcGZlanFycjJwcFYwM0doaXctUGNQbkg1VE9nb3VMdHBpWEwyQkpPcUtFS0ZQc1d4d2lpUFg0R3ZYSzNjM2luMkI2VmZPeFhZcTg?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "セリーヌバッグにちいかわ→「ハイブランドが台無し」塚地武雅 心ない指摘に長文反論「ダサいダサくないの前に自分がテンション上がるかどうか」（デイリースポーツ） Yahoo!ニュース",
-      "summary": "セリーヌバッグにちいかわ→「ハイブランドが台無し」塚地武雅 心ない指摘に長文反論「ダサいダサくないの前に自分がテンション上がるかどうか」（デイリースポーツ） Yahoo!ニュース",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-29T20:38:32+09:00",
-      "published_display": "2026-12-29 20:38 JST"
-    },
-    {
-      "title": "セリーヌバッグにちいかわ→「ハイブランドが台無し」塚地武雅 心ない指摘に長文反論「ダサいダサくないの前に自分がテンション上がるかどうか」 - デイリースポーツ",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9INHpwQkNLMnpQZG96aUNwVDUzQVUxVzQxSTF6Z2p6cDNFZEtLOUVEWjRXRFE4RXFwSy1EWnpOdl8wbXNpLUtCQU9qRERYa2VBeTU2dTJEdGpUVU1hMkJOU2dPZ2IydkxFYXc?oc=5",
-      "source": "デイリースポーツ",
-      "snippet": "セリーヌバッグにちいかわ→「ハイブランドが台無し」塚地武雅 心ない指摘に長文反論「ダサいダサくないの前に自分がテンション上がるかどうか」 デイリースポーツ",
-      "summary": "セリーヌバッグにちいかわ→「ハイブランドが台無し」塚地武雅 心ない指摘に長文反論「ダサいダサくないの前に自分がテンション上がるかどうか」 デイリースポーツ",
-      "category_key": "goods",
-      "category_label": "グッズ",
-      "published_at": "2026-12-29T20:38:00+09:00",
-      "published_display": "2026-12-29 20:38 JST"
-    },
-    {
-      "title": "『映画ちいかわ 人魚の島のひみつ』累計興収198.5億円に到達 - AppBank",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yR1NsaHFWNlpnSk5PbVBKbmkySU9oZWVBa01aenEtQXY2cDJ6enpuOEsyRUozbm9YV0pJWUd6M1R1aWttOUZEcURaWU9NVVRmQzJZdmlnSzFSOWh5aTc2TXBad0d4MWNCRV82ckJKTFpxQjgt?oc=5",
-      "source": "AppBank",
-      "snippet": "『映画ちいかわ 人魚の島のひみつ』累計興収198.5億円に到達 AppBank",
-      "summary": "『映画ちいかわ 人魚の島のひみつ』累計興収198.5億円に到達 AppBank",
-      "category_key": "anime",
-      "category_label": "アニメ・映画",
-      "published_at": "2026-12-29T17:30:00+09:00",
-      "published_display": "2026-12-29 17:30 JST"
-    },
-    {
-      "title": "ガシャポン「ちいかわ マカロンミラーチャーム」が登場！かわいいスイーツ風チャームにミラーを搭載 - 玩具人 TOY PEOPLE",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LZUphWmQ1dGF3LWY3SVdvSEFUWUNRNExKMmRZX0dBaWpzMXpwZTBkamIyVGJDTEFWY05ZWmMxbHNueUl3WDJKS1JEcEJFa2Nq?oc=5",
-      "source": "玩具人 TOY PEOPLE",
-      "snippet": "ガシャポン「ちいかわ マカロンミラーチャーム」が登場！かわいいスイーツ風チャームにミラーを搭載 玩具人 TOY PEOPLE",
-      "summary": "ガシャポン「ちいかわ マカロンミラーチャーム」が登場！かわいいスイーツ風チャームにミラーを搭載 玩具人 TOY PEOPLE",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-29T17:22:51+09:00",
-      "published_display": "2026-12-29 17:22 JST"
-    },
-    {
-      "title": "【映画ちいかわ・興収197億円突破！】奈良監獄・大ゴッホ展も…2026年に心を持っていかれた大ヒットカルチャー振り返り『ヒットモノ大賞』 (MonoMax Web) - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQW1VRUVSNFdJOTlQc2xTd1loaE1wUEJFSnM5OWRMWVZRdTc4Yzd4ZjNsWUlVb2p5LU43ZDBVSXdra3pNT3U1Q2UyNlIyZGtTc3dIc0l5MjhqVXZLaVN0YXR1ckIyQkJWRUhwLVlzT24xaEZZLUJSNlp3TURDVTktNXBkQ21YY2FQeWMycE5R?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "【映画ちいかわ・興収197億円突破！】奈良監獄・大ゴッホ展も…2026年に心を持っていかれた大ヒットカルチャー振り返り『ヒットモノ大賞』 (MonoMax Web) Yahoo!ニュース",
-      "summary": "【映画ちいかわ・興収197億円突破！】奈良監獄・大ゴッホ展も…2026年に心を持っていかれた大ヒットカルチャー振り返り『ヒットモノ大賞』 (MonoMax Web) Yahoo!ニュース",
-      "category_key": "anime",
-      "category_label": "アニメ・映画",
-      "published_at": "2026-12-29T15:57:44+09:00",
-      "published_display": "2026-12-29 15:57 JST"
-    },
-    {
-      "title": "【映画ちいかわ・興収197億円突破！】奈良監獄・大ゴッホ展も…2026年に心を持っていかれた大ヒットカルチャー振り返り『ヒットモノ大賞』（MonoMax Web） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0ZXM2MlhuOHVzM0lQUF94TTFEaThVVWZ0UG4zaGxYb1p3VTVsQnBNaTVpNFBxOE1HTDY4aEZQOUpoVjBRSGs1cV9aeGxIMW1iN013QUJYbXJnMjFtdXkwME01S1VXYlR3REtxcEE4NHlVOGJyMFU0bVpqSW50VUE?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "【映画ちいかわ・興収197億円突破！】奈良監獄・大ゴッホ展も…2026年に心を持っていかれた大ヒットカルチャー振り返り『ヒットモノ大賞』（MonoMax Web） Yahoo!ニュース",
-      "summary": "【映画ちいかわ・興収197億円突破！】奈良監獄・大ゴッホ展も…2026年に心を持っていかれた大ヒットカルチャー振り返り『ヒットモノ大賞』（MonoMax Web） Yahoo!ニュース",
-      "category_key": "anime",
-      "category_label": "アニメ・映画",
-      "published_at": "2026-12-29T15:00:41+09:00",
-      "published_display": "2026-12-29 15:00 JST"
-    },
-    {
-      "title": "「とうとうリアルちいかわに…」22歳フィギュア男子が突如\"変身\"で笑撃「どういう気持ちで選んだんだろ」 - the-ans.jp",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9lMjZsV0RQY291ZWlGamhuTHRwZXRQNlprUzlOMm8yTFZTTlF0TmptWUhndUt4NDEzRlZ3T3BqMmZXYjR5UGdWXw?oc=5",
-      "source": "the-ans.jp",
-      "snippet": "「とうとうリアルちいかわに…」22歳フィギュア男子が突如\"変身\"で笑撃「どういう気持ちで選んだんだろ」 the-ans.jp",
-      "summary": "「とうとうリアルちいかわに…」22歳フィギュア男子が突如\"変身\"で笑撃「どういう気持ちで選んだんだろ」 the-ans.jp",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-29T14:09:52+09:00",
-      "published_display": "2026-12-29 14:09 JST"
-    },
-    {
-      "title": "「とうとうリアルちいかわに…」22歳フィギュア男子が突如“変身”で笑撃「どういう気持ちで選んだんだろ」（THE ANSWER） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ec05qTElHTGhBbnFNWGpBME4tbFpkRDdFUXdQekZISVZZYTZkZGc5LWUzeDVsZ29wYzZfQjkxZFlzZmFYOFJZVzVxc29hTTFJdi1VdERUREg1dTZMdHdfVk5PbU92MGNHZ0pKSlp2aXpyUEVtOUJrSVpHSEtabVE?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "「とうとうリアルちいかわに…」22歳フィギュア男子が突如“変身”で笑撃「どういう気持ちで選んだんだろ」（THE ANSWER） Yahoo!ニュース",
-      "summary": "「とうとうリアルちいかわに…」22歳フィギュア男子が突如“変身”で笑撃「どういう気持ちで選んだんだろ」（THE ANSWER） Yahoo!ニュース",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-29T14:03:00+09:00",
-      "published_display": "2026-12-29 14:03 JST"
-    },
-    {
-      "title": "「とうとうリアルちいかわに…」22歳フィギュア男子が突如“変身”で笑撃「どういう気持ちで選んだんだろ」 - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yTy1EZEJGNlpIcURpaHJ6U2YxOV9ldm14bkxUX29WR1F2VklpUXc2LW55ajNraXFVa3VESXNWZTEtTG5jWmItM2wxRkhXdXFocC1fZzl6djJqb2NLVm1j?oc=5",
-      "source": "ライブドアニュース",
-      "snippet": "「とうとうリアルちいかわに…」22歳フィギュア男子が突如“変身”で笑撃「どういう気持ちで選んだんだろ」 ライブドアニュース",
-      "summary": "「とうとうリアルちいかわに…」22歳フィギュア男子が突如“変身”で笑撃「どういう気持ちで選んだんだろ」 ライブドアニュース",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-29T14:03:00+09:00",
-      "published_display": "2026-12-29 14:03 JST"
-    },
-    {
-      "title": "「とうとうリアルちいかわに…」22歳フィギュア男子が突如“変身”で笑撃「どういう気持ちで選んだんだろ」 (THE ANSWER) - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZU9qcV9xd2tCWFAzU1pwaWlWeXNRNlB3bGNiNDJXTHRKSnVlY2FZMDN2WXFGNDY3SUJjZndscGZka0FPdnZHSkpWMGxRUFF5TVdMWlRiVHlDTHU2WHlCdnBQYzRDSFBRVk05SmFiZC13S3k0Zmp0UGtQdTZOTVQyN3NiV3A4bTRPNVZ2WEt3?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "「とうとうリアルちいかわに…」22歳フィギュア男子が突如“変身”で笑撃「どういう気持ちで選んだんだろ」 (THE ANSWER) Yahoo!ニュース",
-      "summary": "「とうとうリアルちいかわに…」22歳フィギュア男子が突如“変身”で笑撃「どういう気持ちで選んだんだろ」 (THE ANSWER) Yahoo!ニュース",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2026-12-29T14:03:00+09:00",
-      "published_display": "2026-12-29 14:03 JST"
+      "published_at": "2026-12-30T08:23:47+09:00",
+      "published_display": "2026-12-30 08:23 JST"
     }
   ]
 }
