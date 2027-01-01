@@ -1,8 +1,8 @@
 {
   "site_title": "ちいかわぽけっと",
   "query": "ちいかわ",
-  "generated_at": "2027-01-01T13:24:02.836563+09:00",
-  "generated_at_jst": "2027-01-01 13:24 JST",
+  "generated_at": "2027-01-02T04:10:42.740462+09:00",
+  "generated_at_jst": "2027-01-02 04:10 JST",
   "update_interval_hours": 12,
   "sources": [
     {
@@ -12,84 +12,35 @@
   ],
   "categories": [
     {
+      "key": "collab",
+      "label": "コラボ",
+      "count": 3,
+      "icon": "🍰"
+    },
+    {
       "key": "anime",
       "label": "アニメ・映画",
-      "count": 8,
+      "count": 3,
       "icon": "🎬"
     },
     {
       "key": "other",
       "label": "そのほか",
-      "count": 4,
+      "count": 6,
       "icon": "🌱"
     }
   ],
   "items": [
     {
-      "title": "『映画ちいかわ』「机さする」ノンクレジットED映像公開 音楽の制作秘話も明らかに「靴擦れしているため3拍子です。ただ…」 - 産経ニュース",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56VkJoUjU5UTV3WDZ2ekNBeDIwUVRNazA0RHhlV0J5WTFaZXdSRzQyem96b2NTNFZYWHdhOUwwSFVQQWVKMDY2MzJ6VGh0Wm9aY2RZaDA5TEN3RnNoci1FcUY4d0xBVno1UnlPVG9PLThud3E5REE?oc=5",
-      "source": "産経ニュース",
-      "snippet": "『映画ちいかわ』「机さする」ノンクレジットED映像公開 音楽の制作秘話も明らかに「靴擦れしているため3拍子です。ただ…」 産経ニュース",
-      "summary": "『映画ちいかわ』「机さする」ノンクレジットED映像公開 音楽の制作秘話も明らかに「靴擦れしているため3拍子です。ただ…」 産経ニュース",
-      "category_key": "anime",
-      "category_label": "アニメ・映画",
-      "published_at": "2027-01-01T13:01:15+09:00",
-      "published_display": "2027-01-01 13:01 JST"
-    },
-    {
-      "title": "映画「ちいかわ」トクマルシューゴが明かす“音楽のひみつ”「机さする」ノンクレジットエンディング＆ほっこりする姿の場面カットも公開（モデルプレス） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vQm1NeXFGbks0dnRGVDYzbXgtNk13aFJPNEVXaFE4dk1kTDRnclBEUC1IeXFLR0c5X0xRaVJoUF92QnlTdDFTVTlyV2RsX1drbG5kZGw5RnNYZG1PYTJtTnFoYjhPa25OR1pNUEVEUUpDQlZwNU5mRlB5bmdqTDA?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "映画「ちいかわ」トクマルシューゴが明かす“音楽のひみつ”「机さする」ノンクレジットエンディング＆ほっこりする姿の場面カットも公開（モデルプレス） Yahoo!ニュース",
-      "summary": "映画「ちいかわ」トクマルシューゴが明かす“音楽のひみつ”「机さする」ノンクレジットエンディング＆ほっこりする姿の場面カットも公開（モデルプレス） Yahoo!ニュース",
-      "category_key": "anime",
-      "category_label": "アニメ・映画",
-      "published_at": "2027-01-01T12:58:50+09:00",
-      "published_display": "2027-01-01 12:58 JST"
-    },
-    {
-      "title": "映画「ちいかわ」トクマルシューゴが明かす“音楽のひみつ”「机さする」ノンクレジットエンディング＆ほっこりする姿の場面カットも公開 - モデルプレス",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xZE1vdXd1Wm1WQmdIaS1SVThpUXVfTGdfU3lreVNoZENrN0RTWS1jQ1kwQXZMeTVHTjg1Um9tRG9CNzc0T3dKa2MzNFhPZ9IBSkFVX3lxTFBoaFZuOUtkOFZOVnF1czRkYnpOaWZaVnVNNGdiMC10RFJuWXJ1Ym5nNG1CMmc1Z1RxZE9kOXl6MXVKRUZOQktYSjJ3?oc=5",
-      "source": "モデルプレス",
-      "snippet": "映画「ちいかわ」トクマルシューゴが明かす“音楽のひみつ”「机さする」ノンクレジットエンディング＆ほっこりする姿の場面カットも公開 モデルプレス",
-      "summary": "映画「ちいかわ」トクマルシューゴが明かす“音楽のひみつ”「机さする」ノンクレジットエンディング＆ほっこりする姿の場面カットも公開 モデルプレス",
-      "category_key": "anime",
-      "category_label": "アニメ・映画",
-      "published_at": "2027-01-01T12:58:49+09:00",
-      "published_display": "2027-01-01 12:58 JST"
-    },
-    {
-      "title": "NHK紅白、「ちいかわ」と共演の鈴木雅之、胸ポケットに意外な私物 「気付いちゃいましたか」ネット驚喜 - au Webポータル",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iam1aeE9DYnVSTDJYdmhtX2FtQk5sNmFFcFc4QVlHeF9icEs3bEdYVEpjVEtVVTJKNlZEcW41WEp2bmg5MUVfU1dEaHNSNW1hckFGalE5cTJXQTZDVmtySXBzT2lIXzczVUxHR0RB?oc=5",
-      "source": "au Webポータル",
-      "snippet": "NHK紅白、「ちいかわ」と共演の鈴木雅之、胸ポケットに意外な私物 「気付いちゃいましたか」ネット驚喜 au Webポータル",
-      "summary": "NHK紅白、「ちいかわ」と共演の鈴木雅之、胸ポケットに意外な私物 「気付いちゃいましたか」ネット驚喜 au Webポータル",
+      "title": "ちいかわ作者が描いた両津勘吉に反響「お眉クソかわ」「同じ世界線……ってコト!?」 - 西スポWEB OTTO!",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ldDFnYmw5aFhqT2FRVElvU3ljX3ZjODBxaHgxSEJ5dVlDdjdqQlduWm4xVHlfb3A0QTN6OXJzLUVWYkhTb3NidXI4eDl5Zi1lNjAtc21iRjFWM29lU1Nr?oc=5",
+      "source": "西スポWEB OTTO!",
+      "snippet": "ちいかわ作者が描いた両津勘吉に反響「お眉クソかわ」「同じ世界線……ってコト!?」 西スポWEB OTTO!",
+      "summary": "ちいかわ作者が描いた両津勘吉に反響「お眉クソかわ」「同じ世界線……ってコト!?」 西スポWEB OTTO!",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2027-01-01T12:52:30+09:00",
-      "published_display": "2027-01-01 12:52 JST"
-    },
-    {
-      "title": "『映画ちいかわ 人魚の島のひみつ』ED主題歌『机さする』ノンクレジット映像が初解禁！ トクマルシューゴさんによる“音楽のひみつ”や場面カットも公開 - PASH! PLUS",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1M1FaeXppVk10RVB3YUt6V3VUalhLNzlyX2R6SlRUMFNvVzRCZHl6cXhxSVRBbnZkU3o3b3cxY200S2xQaXJYSGpmbzI2dw?oc=5",
-      "source": "PASH! PLUS",
-      "snippet": "『映画ちいかわ 人魚の島のひみつ』ED主題歌『机さする』ノンクレジット映像が初解禁！ トクマルシューゴさんによる“音楽のひみつ”や場面カットも公開 PASH! PLUS",
-      "summary": "『映画ちいかわ 人魚の島のひみつ』ED主題歌『机さする』ノンクレジット映像が初解禁！ トクマルシューゴさんによる“音楽のひみつ”や場面カットも公開 PASH! PLUS",
-      "category_key": "anime",
-      "category_label": "アニメ・映画",
-      "published_at": "2027-01-01T12:44:39+09:00",
-      "published_display": "2027-01-01 12:44 JST"
-    },
-    {
-      "title": "NHK紅白、「ちいかわ」と共演の鈴木雅之、胸ポケットに意外な私物 「気付いちゃいましたか」ネット驚喜 - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KN2wxblV6c3RGOFRIeHVSY21CWGJ2cDVUOUozN1ZtUHdwMm1fRUtFbXVnLXJEbkxWaU05djdMY19ael9MVUZIcEtCWk9mS1Q2SENxU2NtVzJ1UHBUMEs5QXoyUW8tMEJBWW9EelpiRXlpTURzNkt5OUJ6STA5ZGc?oc=5",
-      "source": "Yahoo!ニュース",
-      "snippet": "NHK紅白、「ちいかわ」と共演の鈴木雅之、胸ポケットに意外な私物 「気付いちゃいましたか」ネット驚喜 Yahoo!ニュース",
-      "summary": "NHK紅白、「ちいかわ」と共演の鈴木雅之、胸ポケットに意外な私物 「気付いちゃいましたか」ネット驚喜 Yahoo!ニュース",
-      "category_key": "other",
-      "category_label": "そのほか",
-      "published_at": "2027-01-01T12:30:00+09:00",
-      "published_display": "2027-01-01 12:30 JST"
+      "published_at": "2027-01-02T04:02:22+09:00",
+      "published_display": "2027-01-02 04:02 JST"
     },
     {
       "title": "NHK紅白、「ちいかわ」と共演の鈴木雅之、胸ポケットに意外な私物 「気付いちゃいましたか」ネット驚喜 - ライブドアニュース",
@@ -99,63 +50,118 @@
       "summary": "NHK紅白、「ちいかわ」と共演の鈴木雅之、胸ポケットに意外な私物 「気付いちゃいましたか」ネット驚喜 ライブドアニュース",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2027-01-01T12:30:00+09:00",
-      "published_display": "2027-01-01 12:30 JST"
+      "published_at": "2027-01-02T03:13:11+09:00",
+      "published_display": "2027-01-02 03:13 JST"
     },
     {
-      "title": "ちいかわの次はいらすとや 中国の若者が行列する理由 (2026年12月31日掲載) - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zTnBkb1Fjci1maVJwOEZ0dnJtRzlfVXdyaHdyem5WVUgzU0xuVHZ6NC1IenhLbDNIdER6Q1lFOW5uVlhBaGxSZkpYMzl4Yi1kUTgzNjhDN3lKaGNOa3c?oc=5",
-      "source": "ライブドアニュース",
-      "snippet": "ちいかわの次はいらすとや 中国の若者が行列する理由 (2026年12月31日掲載) ライブドアニュース",
-      "summary": "ちいかわの次はいらすとや 中国の若者が行列する理由 (2026年12月31日掲載) ライブドアニュース",
+      "title": "『ちいかわ』紅白出場記念イラスト、まさかのキャラが“センター”でネットざわつく「かわいすぎッ」「いつ見てもおもろい」 ナガノ氏がコラボも予告 - オリコンニュース",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91ckVPc2ZrZEs5Nm5NMlR1U3gyZ04zYXpaYXh3anBCQVZCUkFjWHVfNGROUnYxbFI0RHlGYmFlNXB0M3RscDU4bUM5NDh3Wlcwc0dTYnNIalB3Zw?oc=5",
+      "source": "オリコンニュース",
+      "snippet": "『ちいかわ』紅白出場記念イラスト、まさかのキャラが“センター”でネットざわつく「かわいすぎッ」「いつ見てもおもろい」 ナガノ氏がコラボも予告 オリコンニュース",
+      "summary": "『ちいかわ』紅白出場記念イラスト、まさかのキャラが“センター”でネットざわつく「かわいすぎッ」「いつ見てもおもろい」 ナガノ氏がコラボも予告 オリコンニュース",
+      "category_key": "collab",
+      "category_label": "コラボ",
+      "published_at": "2027-01-02T01:49:32+09:00",
+      "published_display": "2027-01-02 01:49 JST"
+    },
+    {
+      "title": "『ちいかわ』紅白出場記念イラスト、まさかのキャラが“センター”でネットざわつく「かわいすぎッ」「いつ見てもおもろい」 ナガノ氏がコラボも予告 - オリコンニュース",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jVzdBb05aYTd6Z2tDd0xlWnY3REZMUkVCQnduSTRsTFQ2RUVsUUVxem5YNXhUOVBvRGViMmFuVy15RlF3T0lCWHFKRjkydXFSUWQwQndwd19sZw?oc=5",
+      "source": "オリコンニュース",
+      "snippet": "『ちいかわ』紅白出場記念イラスト、まさかのキャラが“センター”でネットざわつく「かわいすぎッ」「いつ見てもおもろい」 ナガノ氏がコラボも予告 オリコンニュース",
+      "summary": "『ちいかわ』紅白出場記念イラスト、まさかのキャラが“センター”でネットざわつく「かわいすぎッ」「いつ見てもおもろい」 ナガノ氏がコラボも予告 オリコンニュース",
+      "category_key": "collab",
+      "category_label": "コラボ",
+      "published_at": "2027-01-01T23:43:24+09:00",
+      "published_display": "2027-01-01 23:43 JST"
+    },
+    {
+      "title": "紅白歌合戦でちいかわたちが特別ステージを披露 - X",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hX3lEcHZxT2pRTjctR0xJY1NyT1VGS1hkS0NpTjFLWUVvMW11WXk5bXFOVmpQUVZ3cXdKN1VVWXo5T1BZX3ZOVDlFQjF1dGtFcU16Q1Q4UQ?oc=5",
+      "source": "X",
+      "snippet": "紅白歌合戦でちいかわたちが特別ステージを披露 X",
+      "summary": "紅白歌合戦でちいかわたちが特別ステージを披露 X",
       "category_key": "other",
       "category_label": "そのほか",
-      "published_at": "2027-01-01T12:24:19+09:00",
-      "published_display": "2027-01-01 12:24 JST"
+      "published_at": "2027-01-01T23:25:14+09:00",
+      "published_display": "2027-01-01 23:25 JST"
     },
     {
-      "title": "『映画ちいかわ』「机さする」エンディング映像公開 トクマルシューゴが語る音楽のひみつ - CINEMAS＋ -",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PcGZRVjl4bDdiLTQxWHNnR2xnMkpYbFpZUDJxZGlUZ2xJS2x4VEVnZVA1WVVYdUdiaVRFRl95cmp1SUlpWVI3MnRGN25qYU1VUWRCaA?oc=5",
-      "source": "CINEMAS＋ -",
-      "snippet": "『映画ちいかわ』「机さする」エンディング映像公開 トクマルシューゴが語る音楽のひみつ CINEMAS＋ -",
-      "summary": "『映画ちいかわ』「机さする」エンディング映像公開 トクマルシューゴが語る音楽のひみつ CINEMAS＋ -",
+      "title": "『紅白』ちいかわステージでコラボした鈴木雅之の胸に…気付いた視聴者騒然→本人も反応「正真正銘私物です」 - ENCOUNT",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2QmRqbmpaRjlxcFdLZmQxMGZaZzcxMnRROEJyTTJKQlZqX3VnRVNtSUNuU2ZIeVFVSWN5cmJLZGpmRXpwRXE3SDVrWkVyV2U5?oc=5",
+      "source": "ENCOUNT",
+      "snippet": "『紅白』ちいかわステージでコラボした鈴木雅之の胸に…気付いた視聴者騒然→本人も反応「正真正銘私物です」 ENCOUNT",
+      "summary": "『紅白』ちいかわステージでコラボした鈴木雅之の胸に…気付いた視聴者騒然→本人も反応「正真正銘私物です」 ENCOUNT",
+      "category_key": "collab",
+      "category_label": "コラボ",
+      "published_at": "2027-01-01T21:14:17+09:00",
+      "published_display": "2027-01-01 21:14 JST"
+    },
+    {
+      "title": "『映画ちいかわ 人魚の島のひみつ』ED主題歌『机さする』ノンクレジット映像が初解禁！ トクマルシューゴさんによる“音楽のひみつ”や場面カットも公開 - PASH! PLUS",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1M1FaeXppVk10RVB3YUt6V3VUalhLNzlyX2R6SlRUMFNvVzRCZHl6cXhxSVRBbnZkU3o3b3cxY200S2xQaXJYSGpmbzI2dw?oc=5",
+      "source": "PASH! PLUS",
+      "snippet": "『映画ちいかわ 人魚の島のひみつ』ED主題歌『机さする』ノンクレジット映像が初解禁！ トクマルシューゴさんによる“音楽のひみつ”や場面カットも公開 PASH! PLUS",
+      "summary": "『映画ちいかわ 人魚の島のひみつ』ED主題歌『机さする』ノンクレジット映像が初解禁！ トクマルシューゴさんによる“音楽のひみつ”や場面カットも公開 PASH! PLUS",
       "category_key": "anime",
       "category_label": "アニメ・映画",
-      "published_at": "2027-01-01T12:13:00+09:00",
-      "published_display": "2027-01-01 12:13 JST"
+      "published_at": "2027-01-01T19:15:57+09:00",
+      "published_display": "2027-01-01 19:15 JST"
     },
     {
-      "title": "えっ『ちいかわ』で4位？ 2026年アニメ映画「親子の満足度ランキング」圧倒的トップ2の「洋画」作品とは - ｄメニューニュース",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPandUU1hva2lUMmFlclFHOWpudG1zQkp4WVlES3YzZnhUYXZkc3gtVnV5Njd0eExTRkVXUjJZeFBLeGs2WVM4Qnc3SHBXZC1iTkg0RGh0cXlhQ2xmWE1wc3N5NUdZWVpUbkMxQV9Pa3hRUG9TS1VSbFZsemdOQ2pmWWZVQjFrdnlkaEV5RTJLQVA1aVVXVS1FQ255emhaell2YmNoSGlLZEhCR3R6UUtnQ1k0S3hxSmpPb1RIVnRCWXFXWjhQVjU5Ri02OVByMlRJSkYwY9IBhAFBVV95cUxPQlkxU2ZhU2xzc3QzV0diSkV6dUhyVUp6LVJ0RDllQlpVWXNTVXpJM1hCRXJRdDJpTjhVWGhaeXhtNnNiU2dsV3c3TG93RGJrdGNpLWNnOW5GMzlNNVhpUkZWcmNOZVpjazNDckFRUDNDN0poY0VmSjBjNDN0RzFGeEpTUlc?oc=5",
-      "source": "ｄメニューニュース",
-      "snippet": "えっ『ちいかわ』で4位？ 2026年アニメ映画「親子の満足度ランキング」圧倒的トップ2の「洋画」作品とは ｄメニューニュース",
-      "summary": "えっ『ちいかわ』で4位？ 2026年アニメ映画「親子の満足度ランキング」圧倒的トップ2の「洋画」作品とは ｄメニューニュース",
+      "title": "『紅白』書き下ろしの『ちいかわ』新イラスト、\"異変\"に気付いたファン騒然「不穏」「ナガノ先生は裏切らない…」 - ENCOUNT",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5eXFXVVNBQnVBQTZZRzZndy1lRWg1U2ZuODhmVS1SMVc1anR2NU9ZVVJCQllDQkxhamwyTVBxTk0zTk1zeHhvUFRNTjFFQ0hM?oc=5",
+      "source": "ENCOUNT",
+      "snippet": "『紅白』書き下ろしの『ちいかわ』新イラスト、\"異変\"に気付いたファン騒然「不穏」「ナガノ先生は裏切らない…」 ENCOUNT",
+      "summary": "『紅白』書き下ろしの『ちいかわ』新イラスト、\"異変\"に気付いたファン騒然「不穏」「ナガノ先生は裏切らない…」 ENCOUNT",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2027-01-01T19:14:16+09:00",
+      "published_display": "2027-01-01 19:14 JST"
+    },
+    {
+      "title": "【入場特典リスト 27年1月最新版】「映画ちいかわ」元日から新特典 怒涛の新アイテム“特典ラッシュ”はじまる - アニメハック",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52ZmFiUzktUjZCUzNtaWhFeTZ3dW1DQnRHd2ZlNFFFYS00cDZMMGRKb3dtaTRZejkzZ3QtY2JDZjc2eHdXRUR3UGlOZ3g2WHpLQU1ocUNQTFdsYmM2MTNIanFjbUFrdw?oc=5",
+      "source": "アニメハック",
+      "snippet": "【入場特典リスト 27年1月最新版】「映画ちいかわ」元日から新特典 怒涛の新アイテム“特典ラッシュ”はじまる アニメハック",
+      "summary": "【入場特典リスト 27年1月最新版】「映画ちいかわ」元日から新特典 怒涛の新アイテム“特典ラッシュ”はじまる アニメハック",
       "category_key": "anime",
       "category_label": "アニメ・映画",
-      "published_at": "2027-01-01T12:10:00+09:00",
-      "published_display": "2027-01-01 12:10 JST"
+      "published_at": "2027-01-01T19:00:00+09:00",
+      "published_display": "2027-01-01 19:00 JST"
     },
     {
-      "title": "えっ『ちいかわ』で4位？ 2026年アニメ映画「親子の満足度ランキング」圧倒的トップ2の「洋画」作品とは（マグミクス） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yMk5na3I4N3pjMTN3LWdpOGJvR3pPZG5IUnRoU3VtU29vc0wwb1h3YVlvS0JqX0xhclhRVENFNlBiZ1JTTXRRWGY2NnJ4eWpYaTl6Umx3cWFHN1dKeWtyTEVhU0wwQ2EwYmZfYjVwSzBPUklCZlk5OXRuMDVNZmc?oc=5",
+      "title": "戦闘力がすごすぎる…『ちいかわ』最強キャラランキング（4位）ちいかわたちが憧れる…総合力の高いキャラクター - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xOUZqTWNGUmxBc1U5TnNLLThIVXNGNktocXRBQkRnRkZ4QXZmRjNIWnltQTVqRURZNG41cU82LUkwSjJnWE1ldXg5aFhVNUt1RW40LVk5UnlUV1g2aHQ4eDgxS0NibU91QWd3R3AtTktzYm9JNTA5NG9wSkpBRHM?oc=5",
       "source": "Yahoo!ニュース",
-      "snippet": "えっ『ちいかわ』で4位？ 2026年アニメ映画「親子の満足度ランキング」圧倒的トップ2の「洋画」作品とは（マグミクス） Yahoo!ニュース",
-      "summary": "えっ『ちいかわ』で4位？ 2026年アニメ映画「親子の満足度ランキング」圧倒的トップ2の「洋画」作品とは（マグミクス） Yahoo!ニュース",
-      "category_key": "anime",
-      "category_label": "アニメ・映画",
-      "published_at": "2027-01-01T12:10:00+09:00",
-      "published_display": "2027-01-01 12:10 JST"
+      "snippet": "戦闘力がすごすぎる…『ちいかわ』最強キャラランキング（4位）ちいかわたちが憧れる…総合力の高いキャラクター Yahoo!ニュース",
+      "summary": "戦闘力がすごすぎる…『ちいかわ』最強キャラランキング（4位）ちいかわたちが憧れる…総合力の高いキャラクター Yahoo!ニュース",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2027-01-01T18:50:09+09:00",
+      "published_display": "2027-01-01 18:50 JST"
     },
     {
-      "title": "えっ『ちいかわ』で4位？ 2026年アニメ映画「親子の満足度ランキング」圧倒的トップ2の「洋画」作品とは - au Webポータル",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40cG93UTN0T3NRUHZXeDJqZG50VXpmVXpqdmtTSGVCdG5iSGlQS09xNzcwTzVYNEk0VmNsVW9TNlAzLXNvWWhES1Ffa1hrMk13VUpyV3JJUGJzQy0weVdrNUswU1JOUlNhTXU2T29R?oc=5",
-      "source": "au Webポータル",
-      "snippet": "えっ『ちいかわ』で4位？ 2026年アニメ映画「親子の満足度ランキング」圧倒的トップ2の「洋画」作品とは au Webポータル",
-      "summary": "えっ『ちいかわ』で4位？ 2026年アニメ映画「親子の満足度ランキング」圧倒的トップ2の「洋画」作品とは au Webポータル",
+      "title": "戦闘力がすごすぎる…『ちいかわ』最強キャラランキング（4位）ちいかわたちが憧れる…総合力の高いキャラクター - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLUtnYm5lTFA1SFBaaUtUOWFYYVd6MTRWMTN3VXFzUVdISThETTlXRUsxUnRyeFpGTVpUeDFDRnh3eTB2bWtRWG1TOWo2emNRaEwyNnZiYmZpV0Q5d29HWl9RYkJaenpjM0JlejdLZC15X3hMVGNZRDcwNFRCdm9fV3AzRXZ0VUhDWnNnTmxn?oc=5",
+      "source": "Yahoo!ニュース",
+      "snippet": "戦闘力がすごすぎる…『ちいかわ』最強キャラランキング（4位）ちいかわたちが憧れる…総合力の高いキャラクター Yahoo!ニュース",
+      "summary": "戦闘力がすごすぎる…『ちいかわ』最強キャラランキング（4位）ちいかわたちが憧れる…総合力の高いキャラクター Yahoo!ニュース",
+      "category_key": "other",
+      "category_label": "そのほか",
+      "published_at": "2027-01-01T18:50:09+09:00",
+      "published_display": "2027-01-01 18:50 JST"
+    },
+    {
+      "title": "入場者特典はドーピングなのか？興収約200億円の『映画ちいかわ 人魚の島のひみつ』から考える、映画館の“主役”(画像2/11) - MOVIE WALKER PRESS",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CYXU0Nmo5emF1WEJCM2VzTHlHS0dmTkxCSjZOWXppZDdSTlZYUVBKNjZqSWVpaXZBWWd6RjBLdFl0d1p1Vm9DYWlxTnBBMTBQWjFiLUU5ZVdKRmZVVklYMHBVS1RXMzJKZHhRSVNxVS1MQQ?oc=5",
+      "source": "MOVIE WALKER PRESS",
+      "snippet": "入場者特典はドーピングなのか？興収約200億円の『映画ちいかわ 人魚の島のひみつ』から考える、映画館の“主役”(画像2/11) MOVIE WALKER PRESS",
+      "summary": "入場者特典はドーピングなのか？興収約200億円の『映画ちいかわ 人魚の島のひみつ』から考える、映画館の“主役”(画像2/11) MOVIE WALKER PRESS",
       "category_key": "anime",
       "category_label": "アニメ・映画",
-      "published_at": "2027-01-01T12:10:00+09:00",
-      "published_display": "2027-01-01 12:10 JST"
+      "published_at": "2027-01-01T17:42:22+09:00",
+      "published_display": "2027-01-01 17:42 JST"
     }
   ]
 }
